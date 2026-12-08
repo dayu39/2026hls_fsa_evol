@@ -1,0 +1,121 @@
+
+****** vitis-run v2024.2 (64-bit)
+  **** SW Build 5239630 on 2024-11-10-11:19:46
+  **** Start of session at: Tue Dec  8 15:26:39 2026
+    ** Copyright 1986-2022 Xilinx, Inc. All Rights Reserved.
+    ** Copyright 2022-2024 Advanced Micro Devices, Inc. All Rights Reserved.
+
+  **** HLS Build v2024.2 5238294
+Sourcing Tcl script '/home/xiexinyu/FSA_four_20261208/H1H2/hls/fsa_stream_split_d/run_regression.tcl'
+INFO: [HLS 200-1510] Running: open_project -reset /home/xiexinyu/FSA_four_20261208/H1H2/hls/fsa_stream_split_d/regression_build 
+INFO: [HLS 200-10] Creating and opening project '/home/xiexinyu/FSA_four_20261208/H1H2/hls/fsa_stream_split_d/regression_build'.
+INFO: [HLS 200-1510] Running: set_top fsa_stream_split_d 
+INFO: [HLS 200-1510] Running: add_files /home/xiexinyu/FSA_four_20261208/H1H2/src/stream/split_d/fsa_stream_split_d.cpp -cflags -std=c++14 -I/home/xiexinyu/FSA_four_20261208/H1H2/include -DFSA_SPLIT_D_PE_DIM=16 -DFSA_SPLIT_D_HEAD_DIM=128 -DFSA_MAX_SEQUENCE_LENGTH=4096 -DFSA_SPLIT_D_DMA_AXI_QKV_DEPTH=131072 -DFSA_SPLIT_D_DMA_AXI_O_DEPTH=262144 
+INFO: [HLS 200-10] Adding design file '/home/xiexinyu/FSA_four_20261208/H1H2/src/stream/split_d/fsa_stream_split_d.cpp' to the project
+INFO: [HLS 200-1510] Running: add_files /home/xiexinyu/FSA_four_20261208/H1H2/src/stream/split_d/split_d_controller.cpp -cflags -std=c++14 -I/home/xiexinyu/FSA_four_20261208/H1H2/include -DFSA_SPLIT_D_PE_DIM=16 -DFSA_SPLIT_D_HEAD_DIM=128 -DFSA_MAX_SEQUENCE_LENGTH=4096 -DFSA_SPLIT_D_DMA_AXI_QKV_DEPTH=131072 -DFSA_SPLIT_D_DMA_AXI_O_DEPTH=262144 
+INFO: [HLS 200-10] Adding design file '/home/xiexinyu/FSA_four_20261208/H1H2/src/stream/split_d/split_d_controller.cpp' to the project
+INFO: [HLS 200-1510] Running: add_files /home/xiexinyu/FSA_four_20261208/H1H2/src/stream/split_d/split_d_compute.cpp -cflags -std=c++14 -I/home/xiexinyu/FSA_four_20261208/H1H2/include -DFSA_SPLIT_D_PE_DIM=16 -DFSA_SPLIT_D_HEAD_DIM=128 -DFSA_MAX_SEQUENCE_LENGTH=4096 -DFSA_SPLIT_D_DMA_AXI_QKV_DEPTH=131072 -DFSA_SPLIT_D_DMA_AXI_O_DEPTH=262144 
+INFO: [HLS 200-10] Adding design file '/home/xiexinyu/FSA_four_20261208/H1H2/src/stream/split_d/split_d_compute.cpp' to the project
+INFO: [HLS 200-1510] Running: add_files /home/xiexinyu/FSA_four_20261208/H1H2/src/stream/split_d/split_d_dma.cpp -cflags -std=c++14 -I/home/xiexinyu/FSA_four_20261208/H1H2/include -DFSA_SPLIT_D_PE_DIM=16 -DFSA_SPLIT_D_HEAD_DIM=128 -DFSA_MAX_SEQUENCE_LENGTH=4096 -DFSA_SPLIT_D_DMA_AXI_QKV_DEPTH=131072 -DFSA_SPLIT_D_DMA_AXI_O_DEPTH=262144 
+INFO: [HLS 200-10] Adding design file '/home/xiexinyu/FSA_four_20261208/H1H2/src/stream/split_d/split_d_dma.cpp' to the project
+INFO: [HLS 200-1510] Running: add_files /home/xiexinyu/FSA_four_20261208/H1H2/src/stream/arithmetic.cpp -cflags -std=c++14 -I/home/xiexinyu/FSA_four_20261208/H1H2/include -DFSA_SPLIT_D_PE_DIM=16 -DFSA_SPLIT_D_HEAD_DIM=128 -DFSA_MAX_SEQUENCE_LENGTH=4096 -DFSA_SPLIT_D_DMA_AXI_QKV_DEPTH=131072 -DFSA_SPLIT_D_DMA_AXI_O_DEPTH=262144 
+INFO: [HLS 200-10] Adding design file '/home/xiexinyu/FSA_four_20261208/H1H2/src/stream/arithmetic.cpp' to the project
+INFO: [HLS 200-1510] Running: add_files /home/xiexinyu/FSA_four_20261208/H1H2/src/stream/fp32_raw_fma.cpp -cflags -std=c++14 -I/home/xiexinyu/FSA_four_20261208/H1H2/include -DFSA_SPLIT_D_PE_DIM=16 -DFSA_SPLIT_D_HEAD_DIM=128 -DFSA_MAX_SEQUENCE_LENGTH=4096 -DFSA_SPLIT_D_DMA_AXI_QKV_DEPTH=131072 -DFSA_SPLIT_D_DMA_AXI_O_DEPTH=262144 
+INFO: [HLS 200-10] Adding design file '/home/xiexinyu/FSA_four_20261208/H1H2/src/stream/fp32_raw_fma.cpp' to the project
+INFO: [HLS 200-1510] Running: add_files /home/xiexinyu/FSA_four_20261208/H1H2/src/stream/pe_raw_fma.cpp -cflags -std=c++14 -I/home/xiexinyu/FSA_four_20261208/H1H2/include -DFSA_SPLIT_D_PE_DIM=16 -DFSA_SPLIT_D_HEAD_DIM=128 -DFSA_MAX_SEQUENCE_LENGTH=4096 -DFSA_SPLIT_D_DMA_AXI_QKV_DEPTH=131072 -DFSA_SPLIT_D_DMA_AXI_O_DEPTH=262144 
+INFO: [HLS 200-10] Adding design file '/home/xiexinyu/FSA_four_20261208/H1H2/src/stream/pe_raw_fma.cpp' to the project
+INFO: [HLS 200-1510] Running: add_files /home/xiexinyu/FSA_four_20261208/H1H2/src/stream/dma.cpp -cflags -std=c++14 -I/home/xiexinyu/FSA_four_20261208/H1H2/include -DFSA_SPLIT_D_PE_DIM=16 -DFSA_SPLIT_D_HEAD_DIM=128 -DFSA_MAX_SEQUENCE_LENGTH=4096 -DFSA_SPLIT_D_DMA_AXI_QKV_DEPTH=131072 -DFSA_SPLIT_D_DMA_AXI_O_DEPTH=262144 
+INFO: [HLS 200-10] Adding design file '/home/xiexinyu/FSA_four_20261208/H1H2/src/stream/dma.cpp' to the project
+INFO: [HLS 200-1510] Running: add_files /home/xiexinyu/FSA_four_20261208/H1H2/src/stream/accumulator.cpp -cflags -std=c++14 -I/home/xiexinyu/FSA_four_20261208/H1H2/include -DFSA_SPLIT_D_PE_DIM=16 -DFSA_SPLIT_D_HEAD_DIM=128 -DFSA_MAX_SEQUENCE_LENGTH=4096 -DFSA_SPLIT_D_DMA_AXI_QKV_DEPTH=131072 -DFSA_SPLIT_D_DMA_AXI_O_DEPTH=262144 
+INFO: [HLS 200-10] Adding design file '/home/xiexinyu/FSA_four_20261208/H1H2/src/stream/accumulator.cpp' to the project
+INFO: [HLS 200-1510] Running: add_files -tb /home/xiexinyu/FSA_four_20261208/H1H2/tests/stream/test_fsa_stream_split_d.cpp -cflags -std=c++14 -I/home/xiexinyu/FSA_four_20261208/H1H2/include -DFSA_SPLIT_D_PE_DIM=16 -DFSA_SPLIT_D_HEAD_DIM=128 -DFSA_MAX_SEQUENCE_LENGTH=4096 -DFSA_SPLIT_D_DMA_AXI_QKV_DEPTH=131072 -DFSA_SPLIT_D_DMA_AXI_O_DEPTH=262144 
+INFO: [HLS 200-10] Adding test bench file '/home/xiexinyu/FSA_four_20261208/H1H2/tests/stream/test_fsa_stream_split_d.cpp' to the project
+INFO: [HLS 200-1510] Running: open_solution -reset solution1 -flow_target vivado 
+INFO: [HLS 200-10] Creating and opening solution '/home/xiexinyu/FSA_four_20261208/H1H2/hls/fsa_stream_split_d/regression_build/solution1'.
+INFO: [HLS 200-10] Cleaning up the solution database.
+INFO: [HLS 200-1505] Using flow_target 'vivado'
+Resolution: For help on HLS 200-1505 see docs.xilinx.com/access/sources/dita/topic?Doc_Version=2024.2%20English&url=ug1448-hls-guidance&resourceid=200-1505.html
+INFO: [HLS 200-1510] Running: set_part xcvu37p_CIV-fsvh2892-2-e 
+INFO: [HLS 200-1611] Setting target device to 'xcvu37p_CIV-fsvh2892-2-e'
+INFO: [HLS 200-1510] Running: create_clock -period 10 -name default 
+INFO: [SYN 201-201] Setting up clock 'default' with a period of 10ns.
+INFO: [HLS 200-1510] Running: set_clock_uncertainty 2.7 
+INFO: [SYN 201-201] Setting up clock 'default' with an uncertainty of 2.7ns.
+INFO: [HLS 200-1510] Running: csim_design 
+INFO: [SIM 211-2] *************** CSIM start ***************
+INFO: [SIM 211-4] CSIM will launch CLANG as the compiler.
+INFO: [HLS 200-2036] Building debug C Simulation binaries
+   Compiling ../../../../../../tests/stream/test_fsa_stream_split_d.cpp in debug mode
+   Compiling ../../../../../../src/stream/accumulator.cpp in debug mode
+   Compiling ../../../../../../src/stream/dma.cpp in debug mode
+   Compiling ../../../../../../src/stream/pe_raw_fma.cpp in debug mode
+   Compiling ../../../../../../src/stream/fp32_raw_fma.cpp in debug mode
+   Compiling ../../../../../../src/stream/arithmetic.cpp in debug mode
+   Compiling ../../../../../../src/stream/split_d/split_d_dma.cpp in debug mode
+   Compiling ../../../../../../src/stream/split_d/split_d_compute.cpp in debug mode
+   Compiling ../../../../../../src/stream/split_d/split_d_controller.cpp in debug mode
+   Compiling ../../../../../../src/stream/split_d/fsa_stream_split_d.cpp in debug mode
+   Generating csim.exe
+non-finite output: case=self-test-nan L=1 causal=0 at=[0][0] actual=nan actual_bits=0x7fc00000 expected=0 expected_bits=0x0
+non-finite failure: case=self-test-nan first_at=[0][0]
+non-finite output: case=self-test-inf L=1 causal=0 at=[0][0] actual=inf actual_bits=0x7f800000 expected=inf expected_bits=0x7ff0000000000000
+non-finite failure: case=self-test-inf first_at=[0][0]
+[rescale-probe] omitted-alpha gap=0.455276
+[rescale-probe] omitted-alpha gap=0.455276
+[PWL-probe] boundary=1/8 side=-1 key_bits=0xbbd6 x_bits=0xafff x=-0.124939 piece=0
+[PWL-probe] boundary=1/8 side=0 key_bits=0xbbd7 x_bits=0xb000 x=-0.125 piece=1
+[PWL-probe] boundary=1/8 side=1 key_bits=0xbbd8 x_bits=0xb001 x=-0.125122 piece=1
+[PWL-probe] boundary=2/8 side=-1 key_bits=0xbfd6 x_bits=0xb3ff x=-0.249878 piece=1
+[PWL-probe] boundary=2/8 side=0 key_bits=0xbfd7 x_bits=0xb400 x=-0.25 piece=2
+[PWL-probe] boundary=2/8 side=1 key_bits=0xbfd8 x_bits=0xb401 x=-0.250244 piece=2
+[PWL-probe] boundary=3/8 side=-1 key_bits=0xc1e0 x_bits=0xb5ff x=-0.374756 piece=2
+[PWL-probe] boundary=3/8 side=0 key_bits=0xc1e1 x_bits=0xb600 x=-0.375 piece=3
+[PWL-probe] boundary=3/8 side=1 key_bits=0xc1e2 x_bits=0xb601 x=-0.375244 piece=3
+[PWL-probe] boundary=4/8 side=-1 key_bits=0xc3d6 x_bits=0xb7ff x=-0.499756 piece=3
+[PWL-probe] boundary=4/8 side=0 key_bits=0xc3d7 x_bits=0xb800 x=-0.5 piece=4
+[PWL-probe] boundary=4/8 side=1 key_bits=0xc3d8 x_bits=0xb801 x=-0.500488 piece=4
+[PWL-probe] boundary=5/8 side=-1 key_bits=0xc4e5 x_bits=0xb8ff x=-0.624512 piece=4
+[PWL-probe] boundary=5/8 side=0 key_bits=0xc4e6 x_bits=0xb900 x=-0.625 piece=5
+[PWL-probe] boundary=5/8 side=1 key_bits=0xc4e7 x_bits=0xb901 x=-0.625488 piece=5
+[PWL-probe] boundary=6/8 side=-1 key_bits=0xc5e0 x_bits=0xb9ff x=-0.749512 piece=5
+[PWL-probe] boundary=6/8 side=0 key_bits=0xc5e1 x_bits=0xba00 x=-0.75 piece=6
+[PWL-probe] boundary=6/8 side=1 key_bits=0xc5e2 x_bits=0xba01 x=-0.750488 piece=6
+[PWL-probe] boundary=7/8 side=-1 key_bits=0xc6db x_bits=0xbaff x=-0.874512 piece=6
+[PWL-probe] boundary=7/8 side=0 key_bits=0xc6dc x_bits=0xbb00 x=-0.875 piece=7
+[PWL-probe] boundary=7/8 side=1 key_bits=0xc6dd x_bits=0xbb01 x=-0.875488 piece=7
+[PWL-probe] boundary=8/8 side=-1 key_bits=0xc7d6 x_bits=0xbbff x=-0.999512 piece=7
+[PWL-probe] boundary=8/8 side=0 key_bits=0xc7d7 x_bits=0xbc00 x=-1 piece=0
+[PWL-probe] boundary=8/8 side=1 key_bits=0xc7d8 x_bits=0xbc01 x=-1.00098 piece=0
+[PWL-probe] boundary=1/8 side=-1 key_bits=0xbbd6 x_bits=0xafff x=-0.124939 piece=0
+[PWL-probe] boundary=1/8 side=0 key_bits=0xbbd7 x_bits=0xb000 x=-0.125 piece=1
+[PWL-probe] boundary=1/8 side=1 key_bits=0xbbd8 x_bits=0xb001 x=-0.125122 piece=1
+[PWL-probe] boundary=2/8 side=-1 key_bits=0xbfd6 x_bits=0xb3ff x=-0.249878 piece=1
+[PWL-probe] boundary=2/8 side=0 key_bits=0xbfd7 x_bits=0xb400 x=-0.25 piece=2
+[PWL-probe] boundary=2/8 side=1 key_bits=0xbfd8 x_bits=0xb401 x=-0.250244 piece=2
+[PWL-probe] boundary=3/8 side=-1 key_bits=0xc1e0 x_bits=0xb5ff x=-0.374756 piece=2
+[PWL-probe] boundary=3/8 side=0 key_bits=0xc1e1 x_bits=0xb600 x=-0.375 piece=3
+[PWL-probe] boundary=3/8 side=1 key_bits=0xc1e2 x_bits=0xb601 x=-0.375244 piece=3
+[PWL-probe] boundary=4/8 side=-1 key_bits=0xc3d6 x_bits=0xb7ff x=-0.499756 piece=3
+[PWL-probe] boundary=4/8 side=0 key_bits=0xc3d7 x_bits=0xb800 x=-0.5 piece=4
+[PWL-probe] boundary=4/8 side=1 key_bits=0xc3d8 x_bits=0xb801 x=-0.500488 piece=4
+[PWL-probe] boundary=5/8 side=-1 key_bits=0xc4e5 x_bits=0xb8ff x=-0.624512 piece=4
+[PWL-probe] boundary=5/8 side=0 key_bits=0xc4e6 x_bits=0xb900 x=-0.625 piece=5
+[PWL-probe] boundary=5/8 side=1 key_bits=0xc4e7 x_bits=0xb901 x=-0.625488 piece=5
+[PWL-probe] boundary=6/8 side=-1 key_bits=0xc5e0 x_bits=0xb9ff x=-0.749512 piece=5
+[PWL-probe] boundary=6/8 side=0 key_bits=0xc5e1 x_bits=0xba00 x=-0.75 piece=6
+[PWL-probe] boundary=6/8 side=1 key_bits=0xc5e2 x_bits=0xba01 x=-0.750488 piece=6
+[PWL-probe] boundary=7/8 side=-1 key_bits=0xc6db x_bits=0xbaff x=-0.874512 piece=6
+[PWL-probe] boundary=7/8 side=0 key_bits=0xc6dc x_bits=0xbb00 x=-0.875 piece=7
+[PWL-probe] boundary=7/8 side=1 key_bits=0xc6dd x_bits=0xbb01 x=-0.875488 piece=7
+[PWL-probe] boundary=8/8 side=-1 key_bits=0xc7d6 x_bits=0xbbff x=-0.999512 piece=7
+[PWL-probe] boundary=8/8 side=0 key_bits=0xc7d7 x_bits=0xbc00 x=-1 piece=0
+[PWL-probe] boundary=8/8 side=1 key_bits=0xc7d8 x_bits=0xbc01 x=-1.00098 piece=0
+[math-summary] 22/22
+[PASS] fsa_stream_split_d: PE=16x16 HEAD_DIM=128 DIM_BLOCKS=8
+INFO [HLS SIM]: The maximum depth reached by any hls::stream() instance in the design is 1536
+INFO: [SIM 211-1] CSim done with 0 errors.
+INFO: [SIM 211-3] *************** CSIM finish ***************
+INFO: [HLS 200-2161] Finished Command csim_design Elapsed time: 00:03:05; Allocated memory: 1.000 MB.
+INFO: [HLS 200-112] Total CPU user time: 189.38 seconds. Total CPU system time: 3.46 seconds. Total elapsed time: 204.11 seconds; peak allocated memory: 642.203 MB.
+INFO: [vitis-run 60-791] Total elapsed time: 0h 3m 25s
+INFO: [vitis-run 60-1662] Stopping dispatch session having empty uuid.

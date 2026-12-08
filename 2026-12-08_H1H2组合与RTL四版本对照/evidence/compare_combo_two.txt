@@ -1,0 +1,6 @@
+﻿B request 1 start 0 done 36178 beats 1088 bursts 17 different_words 0
+B request 2 start 36216 done 47838 beats 1024 bursts 16 different_words 0
+H2 request 1 start 0 done 33130 beats 1088 bursts 17 different_words 0
+H2 request 2 start 33171 done 45454 beats 1024 bursts 16 different_words 0
+H1H2 request 1 start 0 done 28650 beats 1088 bursts 17 different_words 0
+H1H2 request 2 start 28691 done 39854 beats 1024 bursts 16 different_words 0

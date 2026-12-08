@@ -1,0 +1,3 @@
+﻿B_L17_RTL ap_done 36178 W 1088 bursts 17 different_words 0
+H1_L17_RTL ap_done 31698 W 1088 bursts 17 different_words 0
+H1H2_L17_RTL ap_done 28650 W 1088 bursts 17 different_words 0

@@ -1,0 +1,4 @@
+﻿B ap_done 11622 W 1024 AW 16 different_words 0 first_W 10498 last_W 11551 last_B 11617
+H1 ap_done 10502 W 1024 AW 16 different_words 0 first_W 9378 last_W 10431 last_B 10497
+H1H2 ap_done 9443 W 1024 AW 16 different_words 0 first_W 7390 last_W 9372 last_B 9438
+H2 ap_done 10563 W 1024 different_words 0 source archived fixed-input RTL report

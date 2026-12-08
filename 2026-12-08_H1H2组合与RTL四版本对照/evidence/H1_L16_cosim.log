@@ -1,0 +1,1482 @@
+
+****** vitis-run v2024.2 (64-bit)
+  **** SW Build 5239630 on 2024-11-10-11:19:46
+  **** Start of session at: Tue Dec  1 11:21:11 2026
+    ** Copyright 1986-2022 Xilinx, Inc. All Rights Reserved.
+    ** Copyright 2022-2024 Advanced Micro Devices, Inc. All Rights Reserved.
+
+  **** HLS Build v2024.2 5238294
+Sourcing Tcl script '/home/xiexinyu/H1_H2_20261201/H1/hls/fsa_stream_split_d/run_cosim_only.tcl'
+INFO: [HLS 200-1510] Running: open_project /home/xiexinyu/H1_H2_20261201/H1/hls/fsa_stream_split_d/build 
+INFO: [HLS 200-10] Opening project '/home/xiexinyu/H1_H2_20261201/H1/hls/fsa_stream_split_d/build'.
+INFO: [HLS 200-1510] Running: open_solution solution1 
+INFO: [HLS 200-10] Opening solution '/home/xiexinyu/H1_H2_20261201/H1/hls/fsa_stream_split_d/build/solution1'.
+INFO: [SYN 201-201] Setting up clock 'default' with a period of 10ns.
+INFO: [SYN 201-201] Setting up clock 'default' with an uncertainty of 2.7ns.
+INFO: [HLS 200-1611] Setting target device to 'xcvu37p_CIV-fsvh2892-2-e'
+INFO: [HLS 200-1505] Using flow_target 'vivado'
+Resolution: For help on HLS 200-1505 see docs.xilinx.com/access/sources/dita/topic?Doc_Version=2024.2%20English&url=ug1448-hls-guidance&resourceid=200-1505.html
+INFO: [HLS 200-1510] Running: cosim_design -rtl verilog -trace_level all -enable_dataflow_profiling 
+INFO: [COSIM 212-47] Using XSIM for RTL simulation.
+INFO: [COSIM 212-14] Instrumenting C test bench ...
+   Build using "/opt/Xilinx_2024.2/Vitis/2024.2/vcxx/libexec//clang++"
+   Compiling accumulator.cpp_pre.cpp.tb.cpp
+   Compiling apatb_fsa_stream_split_d.cpp
+   Compiling arithmetic.cpp_pre.cpp.tb.cpp
+   Compiling dma.cpp_pre.cpp.tb.cpp
+   Compiling fp32_raw_fma.cpp_pre.cpp.tb.cpp
+   Compiling fsa_stream_split_d.cpp_pre.cpp.tb.cpp
+   Compiling pe_raw_fma.cpp_pre.cpp.tb.cpp
+   Compiling split_d_compute.cpp_pre.cpp.tb.cpp
+   Compiling split_d_controller.cpp_pre.cpp.tb.cpp
+   Compiling split_d_dma.cpp_pre.cpp.tb.cpp
+   Compiling test_fsa_stream_split_d.cpp_pre.cpp.tb.cpp
+   Compiling apatb_fsa_stream_split_d_ir.ll
+   Generating cosim.tv.exe
+INFO: [COSIM 212-302] Starting C TB testing ... 
+[rtl-timeline-input] L=16 causal=0 seed=20261129 hash=0x73c226fe031dd65
+[rtl-timeline-output] words=1024 hash=0xa24e0e102f141790
+[rtl-timeline-result] PASS
+INFO [HLS SIM]: The maximum depth reached by any hls::stream() instance in the design is 1024
+INFO: [COSIM 212-333] Generating C post check test bench ...
+INFO: [COSIM 212-12] Generating RTL test bench ...
+
+****** Vivado v2024.2 (64-bit)
+  **** SW Build 5239630 on Fri Nov 08 22:34:34 MST 2024
+  **** IP Build 5239520 on Sun Nov 10 16:12:51 MST 2024
+  **** SharedData Build 5239561 on Fri Nov 08 14:39:27 MST 2024
+  **** Start of session at: Tue Dec  1 11:52:11 2026
+    ** Copyright 1986-2022 Xilinx, Inc. All Rights Reserved.
+    ** Copyright 2022-2024 Advanced Micro Devices, Inc. All Rights Reserved.
+
+source run_vivado_gen_ip.tcl -notrace
+create_project: Time (s): cpu = 00:00:06 ; elapsed = 00:00:07 . Memory (MB): peak = 1488.070 ; gain = 128.809 ; free physical = 13245 ; free virtual = 50513
+INFO: [IP_Flow 19-234] Refreshing IP repositories
+INFO: [IP_Flow 19-1704] No user IP repositories specified
+INFO: [IP_Flow 19-2313] Loaded Vivado IP repository '/opt/Xilinx_2024.2/Vivado/2024.2/data/ip'.
+INFO: [IP_Flow 19-1686] Generating 'Synthesis' target for IP 'fsa_stream_split_d_fcmp_32ns_32ns_1_1_no_dsp_1_ip'...
+INFO: [IP_Flow 19-1686] Generating 'Simulation' target for IP 'fsa_stream_split_d_fcmp_32ns_32ns_1_1_no_dsp_1_ip'...
+INFO: [IP_Flow 19-1686] Generating 'Synthesis' target for IP 'fsa_stream_split_d_hptosp_16ns_32_1_no_dsp_1_ip'...
+INFO: [IP_Flow 19-1686] Generating 'Simulation' target for IP 'fsa_stream_split_d_hptosp_16ns_32_1_no_dsp_1_ip'...
+INFO: [IP_Flow 19-1686] Generating 'Synthesis' target for IP 'fsa_stream_split_d_sptohp_32ns_16_1_no_dsp_1_ip'...
+INFO: [IP_Flow 19-1686] Generating 'Simulation' target for IP 'fsa_stream_split_d_sptohp_32ns_16_1_no_dsp_1_ip'...
+INFO: [IP_Flow 19-1686] Generating 'Synthesis' target for IP 'fsa_stream_split_d_fsub_32ns_32ns_32_3_full_dsp_1_ip'...
+INFO: [IP_Flow 19-1686] Generating 'Simulation' target for IP 'fsa_stream_split_d_fsub_32ns_32ns_32_3_full_dsp_1_ip'...
+INFO: [Common 17-206] Exiting Vivado at Tue Dec  1 11:52:39 2026...
+INFO: [COSIM 212-1] *** C/RTL co-simulation file generation completed. ***
+INFO: [COSIM 212-323] Starting verilog simulation. 
+INFO: [COSIM 212-15] Starting XSIM ...
+Vivado Simulator v2024.2.0
+Copyright 1986-2022 Xilinx, Inc. All Rights Reserved.
+Copyright 2022-2024 Advanced Micro Devices, Inc. All Rights Reserved.
+Running: /opt/Xilinx_2024.2/Vivado/2024.2/bin/unwrapped/lnx64.o/xelab xil_defaultlib.apatb_fsa_stream_split_d_top glbl -Oenable_linking_all_libraries -prj fsa_stream_split_d.prj -L smartconnect_v1_0 -L axi_protocol_checker_v1_1_12 -L axi_protocol_checker_v1_1_13 -L axis_protocol_checker_v1_1_11 -L axis_protocol_checker_v1_1_12 -L xil_defaultlib -L unisims_ver -L xpm -L floating_point_v7_0_24 -L floating_point_v7_1_19 --lib ieee_proposed=./ieee_proposed -s fsa_stream_split_d -debug all 
+Multi-threading is on. Using 62 slave threads.
+WARNING: [XSIM 43-3431] One or more environment variables have been detected which affect the operation of the C compiler. These are typically not set in standard installations and are not tested by AMD, however they may be appropriate for your system, so the flow will attempt to continue.  If errors occur, try running xelab with the "-mt off -v 1" switches to see more information from the C compiler. The following environment variables have been detected:
+    LIBRARY_PATH
+INFO: [VRFC 10-2263] Analyzing SystemVerilog file "/home/xiexinyu/H1_H2_20261201/H1/hls/fsa_stream_split_d/build/solution1/sim/verilog/ip/xil_defaultlib/fsa_stream_split_d_fcmp_32ns_32ns_1_1_no_dsp_1_ip.v" into library xil_defaultlib
+INFO: [VRFC 10-311] analyzing module fsa_stream_split_d_fcmp_32ns_32ns_1_1_no_dsp_1_ip
+INFO: [VRFC 10-2263] Analyzing SystemVerilog file "/home/xiexinyu/H1_H2_20261201/H1/hls/fsa_stream_split_d/build/solution1/sim/verilog/ip/xil_defaultlib/fsa_stream_split_d_hptosp_16ns_32_1_no_dsp_1_ip.v" into library xil_defaultlib
+INFO: [VRFC 10-311] analyzing module fsa_stream_split_d_hptosp_16ns_32_1_no_dsp_1_ip
+INFO: [VRFC 10-2263] Analyzing SystemVerilog file "/home/xiexinyu/H1_H2_20261201/H1/hls/fsa_stream_split_d/build/solution1/sim/verilog/ip/xil_defaultlib/fsa_stream_split_d_sptohp_32ns_16_1_no_dsp_1_ip.v" into library xil_defaultlib
+INFO: [VRFC 10-311] analyzing module fsa_stream_split_d_sptohp_32ns_16_1_no_dsp_1_ip
+INFO: [VRFC 10-2263] Analyzing SystemVerilog file "/home/xiexinyu/H1_H2_20261201/H1/hls/fsa_stream_split_d/build/solution1/sim/verilog/ip/xil_defaultlib/fsa_stream_split_d_fsub_32ns_32ns_32_3_full_dsp_1_ip.v" into library xil_defaultlib
+INFO: [VRFC 10-311] analyzing module fsa_stream_split_d_fsub_32ns_32ns_32_3_full_dsp_1_ip
+INFO: [VRFC 10-2263] Analyzing SystemVerilog file "/home/xiexinyu/H1_H2_20261201/H1/hls/fsa_stream_split_d/build/solution1/sim/verilog/glbl.v" into library work
+INFO: [VRFC 10-311] analyzing module glbl
+INFO: [VRFC 10-2263] Analyzing SystemVerilog file "/home/xiexinyu/H1_H2_20261201/H1/hls/fsa_stream_split_d/build/solution1/sim/verilog/fsa_stream_split_d_sparsemux_7_2_24_1_1.v" into library xil_defaultlib
+INFO: [VRFC 10-311] analyzing module fsa_stream_split_d_sparsemux_7_2_24_1_1
+INFO: [VRFC 10-2263] Analyzing SystemVerilog file "/home/xiexinyu/H1_H2_20261201/H1/hls/fsa_stream_split_d/build/solution1/sim/verilog/fsa_stream_split_d_runQueryBlock_0_Pipeline_VITIS_LOOP_463_41.v" into library xil_defaultlib
+INFO: [VRFC 10-311] analyzing module fsa_stream_split_d_runQueryBlock_0_Pipeline_VITIS_LOOP_463_41
+INFO: [VRFC 10-2263] Analyzing SystemVerilog file "/home/xiexinyu/H1_H2_20261201/H1/hls/fsa_stream_split_d/build/solution1/sim/verilog/fsa_stream_split_d_sparsemux_7_2_11_1_1.v" into library xil_defaultlib
+INFO: [VRFC 10-311] analyzing module fsa_stream_split_d_sparsemux_7_2_11_1_1
+INFO: [VRFC 10-2263] Analyzing SystemVerilog file "/home/xiexinyu/H1_H2_20261201/H1/hls/fsa_stream_split_d/build/solution1/sim/verilog/fsa_stream_split_d_runQueryBlock_0_Pipeline_VITIS_LOOP_90_1_VITIS_LOOP_91_2.v" into library xil_defaultlib
+INFO: [VRFC 10-311] analyzing module fsa_stream_split_d_runQueryBlock_0_Pipeline_VITIS_LOOP_90_1_VITIS_LOOP_91_2
+INFO: [VRFC 10-2263] Analyzing SystemVerilog file "/home/xiexinyu/H1_H2_20261201/H1/hls/fsa_stream_split_d/build/solution1/sim/verilog/fsa_stream_split_d.v" into library xil_defaultlib
+INFO: [VRFC 10-311] analyzing module fsa_stream_split_d
+INFO: [VRFC 10-2263] Analyzing SystemVerilog file "/home/xiexinyu/H1_H2_20261201/H1/hls/fsa_stream_split_d/build/solution1/sim/verilog/fsa_stream_split_d_runQueryBlock_1_Pipeline_VITIS_LOOP_162_1.v" into library xil_defaultlib
+INFO: [VRFC 10-311] analyzing module fsa_stream_split_d_runQueryBlock_1_Pipeline_VITIS_LOOP_162_1
+INFO: [VRFC 10-2263] Analyzing SystemVerilog file "/home/xiexinyu/H1_H2_20261201/H1/hls/fsa_stream_split_d/build/solution1/sim/verilog/AESL_axi_master_k_gmem.v" into library xil_defaultlib
+INFO: [VRFC 10-311] analyzing module AESL_axi_master_k_gmem
+INFO: [VRFC 10-2263] Analyzing SystemVerilog file "/home/xiexinyu/H1_H2_20261201/H1/hls/fsa_stream_split_d/build/solution1/sim/verilog/fsa_stream_split_d_sparsemux_15_6_32_1_1.v" into library xil_defaultlib
+INFO: [VRFC 10-311] analyzing module fsa_stream_split_d_sparsemux_15_6_32_1_1
+INFO: [VRFC 10-2263] Analyzing SystemVerilog file "/home/xiexinyu/H1_H2_20261201/H1/hls/fsa_stream_split_d/build/solution1/sim/verilog/fsa_stream_split_d_runQueryBlock_1_s_q_tile_RAM_AUTO_1R1W.v" into library xil_defaultlib
+INFO: [VRFC 10-311] analyzing module fsa_stream_split_d_runQueryBlock_1_s_q_tile_RAM_AUTO_1R1W
+INFO: [VRFC 10-2263] Analyzing SystemVerilog file "/home/xiexinyu/H1_H2_20261201/H1/hls/fsa_stream_split_d/build/solution1/sim/verilog/fsa_stream_split_d_sptohp_32ns_16_1_no_dsp_1.v" into library xil_defaultlib
+INFO: [VRFC 10-311] analyzing module fsa_stream_split_d_sptohp_32ns_16_1_no_dsp_1
+INFO: [VRFC 10-2263] Analyzing SystemVerilog file "/home/xiexinyu/H1_H2_20261201/H1/hls/fsa_stream_split_d/build/solution1/sim/verilog/fsa_stream_split_d_sparsemux_19_8_32_1_1.v" into library xil_defaultlib
+INFO: [VRFC 10-311] analyzing module fsa_stream_split_d_sparsemux_19_8_32_1_1
+INFO: [VRFC 10-2263] Analyzing SystemVerilog file "/home/xiexinyu/H1_H2_20261201/H1/hls/fsa_stream_split_d/build/solution1/sim/verilog/fsa_stream_split_d_fcmp_32ns_32ns_1_1_no_dsp_1.v" into library xil_defaultlib
+INFO: [VRFC 10-311] analyzing module fsa_stream_split_d_fcmp_32ns_32ns_1_1_no_dsp_1
+INFO: [VRFC 10-2263] Analyzing SystemVerilog file "/home/xiexinyu/H1_H2_20261201/H1/hls/fsa_stream_split_d/build/solution1/sim/verilog/fsa_stream_split_d_runQueryBlock_1_Pipeline_23.v" into library xil_defaultlib
+INFO: [VRFC 10-311] analyzing module fsa_stream_split_d_runQueryBlock_1_Pipeline_23
+INFO: [VRFC 10-2263] Analyzing SystemVerilog file "/home/xiexinyu/H1_H2_20261201/H1/hls/fsa_stream_split_d/build/solution1/sim/verilog/fsa_stream_split_d_start_for_runQueryBlock_1_U0.v" into library xil_defaultlib
+INFO: [VRFC 10-311] analyzing module fsa_stream_split_d_start_for_runQueryBlock_1_U0
+INFO: [VRFC 10-311] analyzing module fsa_stream_split_d_start_for_runQueryBlock_1_U0_ShiftReg
+INFO: [VRFC 10-2263] Analyzing SystemVerilog file "/home/xiexinyu/H1_H2_20261201/H1/hls/fsa_stream_split_d/build/solution1/sim/verilog/fsa_stream_split_d_sparsemux_13_5_16_1_1.v" into library xil_defaultlib
+INFO: [VRFC 10-311] analyzing module fsa_stream_split_d_sparsemux_13_5_16_1_1
+INFO: [VRFC 10-2263] Analyzing SystemVerilog file "/home/xiexinyu/H1_H2_20261201/H1/hls/fsa_stream_split_d/build/solution1/sim/verilog/fsa_stream_split_d_gatherQueryTile_Pipeline_VITIS_LOOP_538_1_VITIS_LOOP_539_2.v" into library xil_defaultlib
+INFO: [VRFC 10-311] analyzing module fsa_stream_split_d_gatherQueryTile_Pipeline_VITIS_LOOP_538_1_VITIS_LOOP_539_2
+INFO: [VRFC 10-2263] Analyzing SystemVerilog file "/home/xiexinyu/H1_H2_20261201/H1/hls/fsa_stream_split_d/build/solution1/sim/verilog/fsa_stream_split_d_control_s_axi.v" into library xil_defaultlib
+INFO: [VRFC 10-311] analyzing module fsa_stream_split_d_control_s_axi
+INFO: [VRFC 10-2263] Analyzing SystemVerilog file "/home/xiexinyu/H1_H2_20261201/H1/hls/fsa_stream_split_d/build/solution1/sim/verilog/fsa_stream_split_d_runQueryBlock_1_Pipeline_VITIS_LOOP_486_44_VITIS_LOOP_487_45.v" into library xil_defaultlib
+INFO: [VRFC 10-311] analyzing module fsa_stream_split_d_runQueryBlock_1_Pipeline_VITIS_LOOP_486_44_VITIS_LOOP_487_45
+INFO: [VRFC 10-2263] Analyzing SystemVerilog file "/home/xiexinyu/H1_H2_20261201/H1/hls/fsa_stream_split_d/build/solution1/sim/verilog/fsa_stream_split_d_runAccumulatorColumns_fsa_anonymous_namespace_ACC_EXP2_PWL_INTERCEPT_BITS_ROMcud.v" into library xil_defaultlib
+INFO: [VRFC 10-311] analyzing module fsa_stream_split_d_runAccumulatorColumns_fsa_anonymous_namespace_ACC_EXP2_PWL_INTERCEPT_BITS_ROMcud
+INFO: [VRFC 10-2263] Analyzing SystemVerilog file "/home/xiexinyu/H1_H2_20261201/H1/hls/fsa_stream_split_d/build/solution1/sim/verilog/fsa_stream_split_d_sparsemux_7_2_3_1_1.v" into library xil_defaultlib
+INFO: [VRFC 10-311] analyzing module fsa_stream_split_d_sparsemux_7_2_3_1_1
+INFO: [VRFC 10-2263] Analyzing SystemVerilog file "/home/xiexinyu/H1_H2_20261201/H1/hls/fsa_stream_split_d/build/solution1/sim/verilog/fsa_stream_split_d_fifo_w5_d3_S.v" into library xil_defaultlib
+INFO: [VRFC 10-311] analyzing module fsa_stream_split_d_fifo_w5_d3_S
+INFO: [VRFC 10-311] analyzing module fsa_stream_split_d_fifo_w5_d3_S_ShiftReg
+INFO: [VRFC 10-2263] Analyzing SystemVerilog file "/home/xiexinyu/H1_H2_20261201/H1/hls/fsa_stream_split_d/build/solution1/sim/verilog/fsa_stream_split_d_gatherQueryTile_Pipeline_1.v" into library xil_defaultlib
+INFO: [VRFC 10-311] analyzing module fsa_stream_split_d_gatherQueryTile_Pipeline_1
+INFO: [VRFC 10-2263] Analyzing SystemVerilog file "/home/xiexinyu/H1_H2_20261201/H1/hls/fsa_stream_split_d/build/solution1/sim/verilog/fsa_stream_split_d_fsub_32ns_32ns_32_3_full_dsp_1.v" into library xil_defaultlib
+INFO: [VRFC 10-311] analyzing module fsa_stream_split_d_fsub_32ns_32ns_32_3_full_dsp_1
+INFO: [VRFC 10-2263] Analyzing SystemVerilog file "/home/xiexinyu/H1_H2_20261201/H1/hls/fsa_stream_split_d/build/solution1/sim/verilog/fsa_stream_split_d_reciprocalColumns_Pipeline_VITIS_LOOP_369_116.v" into library xil_defaultlib
+INFO: [VRFC 10-311] analyzing module fsa_stream_split_d_reciprocalColumns_Pipeline_VITIS_LOOP_369_116
+INFO: [VRFC 10-2263] Analyzing SystemVerilog file "/home/xiexinyu/H1_H2_20261201/H1/hls/fsa_stream_split_d/build/solution1/sim/verilog/fsa_stream_split_d_q_gmem_m_axi.v" into library xil_defaultlib
+INFO: [VRFC 10-311] analyzing module fsa_stream_split_d_q_gmem_m_axi
+INFO: [VRFC 10-311] analyzing module fsa_stream_split_d_q_gmem_m_axi_load
+INFO: [VRFC 10-311] analyzing module fsa_stream_split_d_q_gmem_m_axi_store
+INFO: [VRFC 10-311] analyzing module fsa_stream_split_d_q_gmem_m_axi_read
+INFO: [VRFC 10-311] analyzing module fsa_stream_split_d_q_gmem_m_axi_write
+INFO: [VRFC 10-311] analyzing module fsa_stream_split_d_q_gmem_m_axi_burst_converter
+INFO: [VRFC 10-311] analyzing module fsa_stream_split_d_q_gmem_m_axi_throttle
+INFO: [VRFC 10-311] analyzing module fsa_stream_split_d_q_gmem_m_axi_reg_slice
+INFO: [VRFC 10-311] analyzing module fsa_stream_split_d_q_gmem_m_axi_fifo
+INFO: [VRFC 10-311] analyzing module fsa_stream_split_d_q_gmem_m_axi_srl
+INFO: [VRFC 10-311] analyzing module fsa_stream_split_d_q_gmem_m_axi_mem
+INFO: [VRFC 10-2263] Analyzing SystemVerilog file "/home/xiexinyu/H1_H2_20261201/H1/hls/fsa_stream_split_d/build/solution1/sim/verilog/AESL_deadlock_report_unit.v" into library xil_defaultlib
+INFO: [VRFC 10-311] analyzing module AESL_deadlock_report_unit
+INFO: [VRFC 10-2263] Analyzing SystemVerilog file "/home/xiexinyu/H1_H2_20261201/H1/hls/fsa_stream_split_d/build/solution1/sim/verilog/fsa_stream_split_d_runQueryBlock_1_Pipeline_4.v" into library xil_defaultlib
+INFO: [VRFC 10-311] analyzing module fsa_stream_split_d_runQueryBlock_1_Pipeline_4
+INFO: [VRFC 10-2263] Analyzing SystemVerilog file "/home/xiexinyu/H1_H2_20261201/H1/hls/fsa_stream_split_d/build/solution1/sim/verilog/AESL_axi_slave_control.v" into library xil_defaultlib
+INFO: [VRFC 10-311] analyzing module AESL_axi_slave_control
+INFO: [VRFC 10-2263] Analyzing SystemVerilog file "/home/xiexinyu/H1_H2_20261201/H1/hls/fsa_stream_split_d/build/solution1/sim/verilog/fsa_stream_split_d_sparsemux_13_5_32_1_1.v" into library xil_defaultlib
+INFO: [VRFC 10-311] analyzing module fsa_stream_split_d_sparsemux_13_5_32_1_1
+INFO: [VRFC 10-2263] Analyzing SystemVerilog file "/home/xiexinyu/H1_H2_20261201/H1/hls/fsa_stream_split_d/build/solution1/sim/verilog/fsa_stream_split_d_v_gmem_m_axi.v" into library xil_defaultlib
+INFO: [VRFC 10-311] analyzing module fsa_stream_split_d_v_gmem_m_axi
+INFO: [VRFC 10-311] analyzing module fsa_stream_split_d_v_gmem_m_axi_load
+INFO: [VRFC 10-311] analyzing module fsa_stream_split_d_v_gmem_m_axi_store
+INFO: [VRFC 10-311] analyzing module fsa_stream_split_d_v_gmem_m_axi_read
+INFO: [VRFC 10-311] analyzing module fsa_stream_split_d_v_gmem_m_axi_write
+INFO: [VRFC 10-311] analyzing module fsa_stream_split_d_v_gmem_m_axi_burst_converter
+INFO: [VRFC 10-311] analyzing module fsa_stream_split_d_v_gmem_m_axi_throttle
+INFO: [VRFC 10-311] analyzing module fsa_stream_split_d_v_gmem_m_axi_reg_slice
+INFO: [VRFC 10-311] analyzing module fsa_stream_split_d_v_gmem_m_axi_fifo
+INFO: [VRFC 10-311] analyzing module fsa_stream_split_d_v_gmem_m_axi_srl
+INFO: [VRFC 10-311] analyzing module fsa_stream_split_d_v_gmem_m_axi_mem
+INFO: [VRFC 10-2263] Analyzing SystemVerilog file "/home/xiexinyu/H1_H2_20261201/H1/hls/fsa_stream_split_d/build/solution1/sim/verilog/fsa_stream_split_d_p_anonymous_namespace_ldexpByBits.v" into library xil_defaultlib
+INFO: [VRFC 10-311] analyzing module fsa_stream_split_d_p_anonymous_namespace_ldexpByBits
+INFO: [VRFC 10-2263] Analyzing SystemVerilog file "/home/xiexinyu/H1_H2_20261201/H1/hls/fsa_stream_split_d/build/solution1/sim/verilog/fsa_stream_split_d_reciprocalColumns_Pipeline_VITIS_LOOP_369_119.v" into library xil_defaultlib
+INFO: [VRFC 10-311] analyzing module fsa_stream_split_d_reciprocalColumns_Pipeline_VITIS_LOOP_369_119
+INFO: [VRFC 10-2263] Analyzing SystemVerilog file "/home/xiexinyu/H1_H2_20261201/H1/hls/fsa_stream_split_d/build/solution1/sim/verilog/fsa_stream_split_d_runAccumulatorColumns.v" into library xil_defaultlib
+INFO: [VRFC 10-311] analyzing module fsa_stream_split_d_runAccumulatorColumns
+INFO: [VRFC 10-2263] Analyzing SystemVerilog file "/home/xiexinyu/H1_H2_20261201/H1/hls/fsa_stream_split_d/build/solution1/sim/verilog/fsa_stream_split_d_reciprocalColumns_Pipeline_VITIS_LOOP_369_120.v" into library xil_defaultlib
+INFO: [VRFC 10-311] analyzing module fsa_stream_split_d_reciprocalColumns_Pipeline_VITIS_LOOP_369_120
+INFO: [VRFC 10-2263] Analyzing SystemVerilog file "/home/xiexinyu/H1_H2_20261201/H1/hls/fsa_stream_split_d/build/solution1/sim/verilog/fsa_stream_split_d_runQueryBlock_1_Pipeline_2.v" into library xil_defaultlib
+INFO: [VRFC 10-311] analyzing module fsa_stream_split_d_runQueryBlock_1_Pipeline_2
+INFO: [VRFC 10-2263] Analyzing SystemVerilog file "/home/xiexinyu/H1_H2_20261201/H1/hls/fsa_stream_split_d/build/solution1/sim/verilog/fsa_stream_split_d_runQueryBlock_1_Pipeline_VITIS_LOOP_190_122.v" into library xil_defaultlib
+INFO: [VRFC 10-311] analyzing module fsa_stream_split_d_runQueryBlock_1_Pipeline_VITIS_LOOP_190_122
+INFO: [VRFC 10-2263] Analyzing SystemVerilog file "/home/xiexinyu/H1_H2_20261201/H1/hls/fsa_stream_split_d/build/solution1/sim/verilog/fsa_stream_split_d_p_anonymous_namespace_divider_tick.v" into library xil_defaultlib
+INFO: [VRFC 10-311] analyzing module fsa_stream_split_d_p_anonymous_namespace_divider_tick
+INFO: [VRFC 10-2263] Analyzing SystemVerilog file "/home/xiexinyu/H1_H2_20261201/H1/hls/fsa_stream_split_d/build/solution1/sim/verilog/fsa_stream_split_d_runQueryBlock_1_Pipeline_VITIS_LOOP_190_125.v" into library xil_defaultlib
+INFO: [VRFC 10-311] analyzing module fsa_stream_split_d_runQueryBlock_1_Pipeline_VITIS_LOOP_190_125
+INFO: [VRFC 10-2263] Analyzing SystemVerilog file "/home/xiexinyu/H1_H2_20261201/H1/hls/fsa_stream_split_d/build/solution1/sim/verilog/fsa_stream_split_d_reciprocalColumns_Pipeline_VITIS_LOOP_369_121.v" into library xil_defaultlib
+INFO: [VRFC 10-311] analyzing module fsa_stream_split_d_reciprocalColumns_Pipeline_VITIS_LOOP_369_121
+INFO: [VRFC 10-2263] Analyzing SystemVerilog file "/home/xiexinyu/H1_H2_20261201/H1/hls/fsa_stream_split_d/build/solution1/sim/verilog/fsa_stream_split_d_runQueryBlock_0_Pipeline_VITIS_LOOP_242_15.v" into library xil_defaultlib
+INFO: [VRFC 10-311] analyzing module fsa_stream_split_d_runQueryBlock_0_Pipeline_VITIS_LOOP_242_15
+INFO: [VRFC 10-2263] Analyzing SystemVerilog file "/home/xiexinyu/H1_H2_20261201/H1/hls/fsa_stream_split_d/build/solution1/sim/verilog/fsa_stream_split_d_sparsemux_9_2_16_1_1_x.v" into library xil_defaultlib
+INFO: [VRFC 10-311] analyzing module fsa_stream_split_d_sparsemux_9_2_16_1_1_x
+INFO: [VRFC 10-2263] Analyzing SystemVerilog file "/home/xiexinyu/H1_H2_20261201/H1/hls/fsa_stream_split_d/build/solution1/sim/verilog/fsa_stream_split_d_runQueryBlock_0_s_output_acc_RAM_AUTO_1R1W.v" into library xil_defaultlib
+INFO: [VRFC 10-311] analyzing module fsa_stream_split_d_runQueryBlock_0_s_output_acc_RAM_AUTO_1R1W
+INFO: [VRFC 10-2263] Analyzing SystemVerilog file "/home/xiexinyu/H1_H2_20261201/H1/hls/fsa_stream_split_d/build/solution1/sim/verilog/fsa_stream_split_d_sparsemux_17_5_32_1_1.v" into library xil_defaultlib
+INFO: [VRFC 10-311] analyzing module fsa_stream_split_d_sparsemux_17_5_32_1_1
+INFO: [VRFC 10-2263] Analyzing SystemVerilog file "/home/xiexinyu/H1_H2_20261201/H1/hls/fsa_stream_split_d/build/solution1/sim/verilog/fsa_stream_split_d_runQueryBlock_0_Pipeline_VITIS_LOOP_144_6_VITIS_LOOP_145_7.v" into library xil_defaultlib
+INFO: [VRFC 10-311] analyzing module fsa_stream_split_d_runQueryBlock_0_Pipeline_VITIS_LOOP_144_6_VITIS_LOOP_145_7
+INFO: [VRFC 10-2263] Analyzing SystemVerilog file "/home/xiexinyu/H1_H2_20261201/H1/hls/fsa_stream_split_d/build/solution1/sim/verilog/fsa_stream_split_d_runQueryBlock_1_Outline_VITIS_LOOP_117_5.v" into library xil_defaultlib
+INFO: [VRFC 10-311] analyzing module fsa_stream_split_d_runQueryBlock_1_Outline_VITIS_LOOP_117_5
+INFO: [VRFC 10-2263] Analyzing SystemVerilog file "/home/xiexinyu/H1_H2_20261201/H1/hls/fsa_stream_split_d/build/solution1/sim/verilog/fsa_stream_split_d_runQueryBlock_0_Pipeline_4.v" into library xil_defaultlib
+INFO: [VRFC 10-311] analyzing module fsa_stream_split_d_runQueryBlock_0_Pipeline_4
+INFO: [VRFC 10-2263] Analyzing SystemVerilog file "/home/xiexinyu/H1_H2_20261201/H1/hls/fsa_stream_split_d/build/solution1/sim/verilog/fsa_stream_split_d_runQueryBlock_1_Pipeline_20.v" into library xil_defaultlib
+INFO: [VRFC 10-311] analyzing module fsa_stream_split_d_runQueryBlock_1_Pipeline_20
+INFO: [VRFC 10-2263] Analyzing SystemVerilog file "/home/xiexinyu/H1_H2_20261201/H1/hls/fsa_stream_split_d/build/solution1/sim/verilog/fsa_stream_split_d_runQueryBlock_1_Pipeline_VITIS_LOOP_109_1_VITIS_LOOP_110_2.v" into library xil_defaultlib
+INFO: [VRFC 10-311] analyzing module fsa_stream_split_d_runQueryBlock_1_Pipeline_VITIS_LOOP_109_1_VITIS_LOOP_110_2
+INFO: [VRFC 10-2263] Analyzing SystemVerilog file "/home/xiexinyu/H1_H2_20261201/H1/hls/fsa_stream_split_d/build/solution1/sim/verilog/fsa_stream_split_d_runQueryBlock_1_s_output_acc_RAM_AUTO_1R1W.v" into library xil_defaultlib
+INFO: [VRFC 10-311] analyzing module fsa_stream_split_d_runQueryBlock_1_s_output_acc_RAM_AUTO_1R1W
+INFO: [VRFC 10-2263] Analyzing SystemVerilog file "/home/xiexinyu/H1_H2_20261201/H1/hls/fsa_stream_split_d/build/solution1/sim/verilog/fsa_stream_split_d_runQueryBlock_1_Pipeline_6.v" into library xil_defaultlib
+INFO: [VRFC 10-311] analyzing module fsa_stream_split_d_runQueryBlock_1_Pipeline_6
+INFO: [VRFC 10-2263] Analyzing SystemVerilog file "/home/xiexinyu/H1_H2_20261201/H1/hls/fsa_stream_split_d/build/solution1/sim/verilog/fsa_stream_split_d_runQueryBlock_1_Pipeline_VITIS_LOOP_190_123.v" into library xil_defaultlib
+INFO: [VRFC 10-311] analyzing module fsa_stream_split_d_runQueryBlock_1_Pipeline_VITIS_LOOP_190_123
+INFO: [VRFC 10-2263] Analyzing SystemVerilog file "/home/xiexinyu/H1_H2_20261201/H1/hls/fsa_stream_split_d/build/solution1/sim/verilog/fsa_stream_split_d_runQueryBlock_1_Pipeline_25.v" into library xil_defaultlib
+INFO: [VRFC 10-311] analyzing module fsa_stream_split_d_runQueryBlock_1_Pipeline_25
+INFO: [VRFC 10-2263] Analyzing SystemVerilog file "/home/xiexinyu/H1_H2_20261201/H1/hls/fsa_stream_split_d/build/solution1/sim/verilog/fsa_stream_split_d_reciprocalColumns.v" into library xil_defaultlib
+INFO: [VRFC 10-311] analyzing module fsa_stream_split_d_reciprocalColumns
+INFO: [VRFC 10-2263] Analyzing SystemVerilog file "/home/xiexinyu/H1_H2_20261201/H1/hls/fsa_stream_split_d/build/solution1/sim/verilog/fsa_stream_split_d_start_for_runQueryBlock_0_U0.v" into library xil_defaultlib
+INFO: [VRFC 10-311] analyzing module fsa_stream_split_d_start_for_runQueryBlock_0_U0
+INFO: [VRFC 10-311] analyzing module fsa_stream_split_d_start_for_runQueryBlock_0_U0_ShiftReg
+INFO: [VRFC 10-2263] Analyzing SystemVerilog file "/home/xiexinyu/H1_H2_20261201/H1/hls/fsa_stream_split_d/build/solution1/sim/verilog/fsa_stream_split_d_runQueryBlock_1_Pipeline_8.v" into library xil_defaultlib
+INFO: [VRFC 10-311] analyzing module fsa_stream_split_d_runQueryBlock_1_Pipeline_8
+INFO: [VRFC 10-2263] Analyzing SystemVerilog file "/home/xiexinyu/H1_H2_20261201/H1/hls/fsa_stream_split_d/build/solution1/sim/verilog/fsa_stream_split_d_o_gmem_m_axi.v" into library xil_defaultlib
+INFO: [VRFC 10-311] analyzing module fsa_stream_split_d_o_gmem_m_axi
+INFO: [VRFC 10-311] analyzing module fsa_stream_split_d_o_gmem_m_axi_load
+INFO: [VRFC 10-311] analyzing module fsa_stream_split_d_o_gmem_m_axi_store
+INFO: [VRFC 10-311] analyzing module fsa_stream_split_d_o_gmem_m_axi_read
+INFO: [VRFC 10-311] analyzing module fsa_stream_split_d_o_gmem_m_axi_write
+INFO: [VRFC 10-311] analyzing module fsa_stream_split_d_o_gmem_m_axi_burst_converter
+INFO: [VRFC 10-311] analyzing module fsa_stream_split_d_o_gmem_m_axi_throttle
+INFO: [VRFC 10-311] analyzing module fsa_stream_split_d_o_gmem_m_axi_reg_slice
+INFO: [VRFC 10-311] analyzing module fsa_stream_split_d_o_gmem_m_axi_fifo
+INFO: [VRFC 10-311] analyzing module fsa_stream_split_d_o_gmem_m_axi_srl
+INFO: [VRFC 10-311] analyzing module fsa_stream_split_d_o_gmem_m_axi_mem
+INFO: [VRFC 10-2263] Analyzing SystemVerilog file "/home/xiexinyu/H1_H2_20261201/H1/hls/fsa_stream_split_d/build/solution1/sim/verilog/fsa_stream_split_d_p_anonymous_namespace_begin_reciprocal.v" into library xil_defaultlib
+INFO: [VRFC 10-311] analyzing module fsa_stream_split_d_p_anonymous_namespace_begin_reciprocal
+INFO: [VRFC 10-2263] Analyzing SystemVerilog file "/home/xiexinyu/H1_H2_20261201/H1/hls/fsa_stream_split_d/build/solution1/sim/verilog/fsa_stream_split_d_runQueryBlock_0_Pipeline_VITIS_LOOP_300_25_fsa_split_d_detail_EXP2_SLOPES_ROMdEe.v" into library xil_defaultlib
+INFO: [VRFC 10-311] analyzing module fsa_stream_split_d_runQueryBlock_0_Pipeline_VITIS_LOOP_300_25_fsa_split_d_detail_EXP2_SLOPES_ROMdEe
+INFO: [VRFC 10-2263] Analyzing SystemVerilog file "/home/xiexinyu/H1_H2_20261201/H1/hls/fsa_stream_split_d/build/solution1/sim/verilog/fsa_stream_split_d_sparsemux_7_2_51_1_1.v" into library xil_defaultlib
+INFO: [VRFC 10-311] analyzing module fsa_stream_split_d_sparsemux_7_2_51_1_1
+INFO: [VRFC 10-2263] Analyzing SystemVerilog file "/home/xiexinyu/H1_H2_20261201/H1/hls/fsa_stream_split_d/build/solution1/sim/verilog/fsa_stream_split_d_runPeArray.v" into library xil_defaultlib
+INFO: [VRFC 10-311] analyzing module fsa_stream_split_d_runPeArray
+INFO: [VRFC 10-2263] Analyzing SystemVerilog file "/home/xiexinyu/H1_H2_20261201/H1/hls/fsa_stream_split_d/build/solution1/sim/verilog/fsa_stream_split_d_gatherQueryTile_normalized_RAM_AUTO_1R1W.v" into library xil_defaultlib
+INFO: [VRFC 10-311] analyzing module fsa_stream_split_d_gatherQueryTile_normalized_RAM_AUTO_1R1W
+INFO: [VRFC 10-2263] Analyzing SystemVerilog file "/home/xiexinyu/H1_H2_20261201/H1/hls/fsa_stream_split_d/build/solution1/sim/verilog/fsa_stream_split_d_runQueryBlock_0_Pipeline_VITIS_LOOP_109_1_VITIS_LOOP_110_2.v" into library xil_defaultlib
+INFO: [VRFC 10-311] analyzing module fsa_stream_split_d_runQueryBlock_0_Pipeline_VITIS_LOOP_109_1_VITIS_LOOP_110_2
+INFO: [VRFC 10-2263] Analyzing SystemVerilog file "/home/xiexinyu/H1_H2_20261201/H1/hls/fsa_stream_split_d/build/solution1/sim/verilog/fsa_stream_split_d_runQueryBlock_0_Pipeline_2.v" into library xil_defaultlib
+INFO: [VRFC 10-311] analyzing module fsa_stream_split_d_runQueryBlock_0_Pipeline_2
+INFO: [VRFC 10-2263] Analyzing SystemVerilog file "/home/xiexinyu/H1_H2_20261201/H1/hls/fsa_stream_split_d/build/solution1/sim/verilog/fsa_stream_split_d_sparsemux_33_4_32_1_1.v" into library xil_defaultlib
+INFO: [VRFC 10-311] analyzing module fsa_stream_split_d_sparsemux_33_4_32_1_1
+INFO: [VRFC 10-2263] Analyzing SystemVerilog file "/home/xiexinyu/H1_H2_20261201/H1/hls/fsa_stream_split_d/build/solution1/sim/verilog/fsa_stream_split_d_reciprocalColumns_Pipeline_VITIS_LOOP_369_115.v" into library xil_defaultlib
+INFO: [VRFC 10-311] analyzing module fsa_stream_split_d_reciprocalColumns_Pipeline_VITIS_LOOP_369_115
+INFO: [VRFC 10-2263] Analyzing SystemVerilog file "/home/xiexinyu/H1_H2_20261201/H1/hls/fsa_stream_split_d/build/solution1/sim/verilog/fsa_stream_split_d_reciprocalColumns_Pipeline_VITIS_LOOP_369_118.v" into library xil_defaultlib
+INFO: [VRFC 10-311] analyzing module fsa_stream_split_d_reciprocalColumns_Pipeline_VITIS_LOOP_369_118
+INFO: [VRFC 10-2263] Analyzing SystemVerilog file "/home/xiexinyu/H1_H2_20261201/H1/hls/fsa_stream_split_d/build/solution1/sim/verilog/fsa_stream_split_d_runQueryBlock_0_Pipeline_VITIS_LOOP_486_44_VITIS_LOOP_487_45.v" into library xil_defaultlib
+INFO: [VRFC 10-311] analyzing module fsa_stream_split_d_runQueryBlock_0_Pipeline_VITIS_LOOP_486_44_VITIS_LOOP_487_45
+INFO: [VRFC 10-2263] Analyzing SystemVerilog file "/home/xiexinyu/H1_H2_20261201/H1/hls/fsa_stream_split_d/build/solution1/sim/verilog/fsa_stream_split_d_runQueryBlock_0_Pipeline_VITIS_LOOP_190_1214.v" into library xil_defaultlib
+INFO: [VRFC 10-311] analyzing module fsa_stream_split_d_runQueryBlock_0_Pipeline_VITIS_LOOP_190_1214
+INFO: [VRFC 10-2263] Analyzing SystemVerilog file "/home/xiexinyu/H1_H2_20261201/H1/hls/fsa_stream_split_d/build/solution1/sim/verilog/fsa_stream_split_d_start_for_gatherQueryTile_U0.v" into library xil_defaultlib
+INFO: [VRFC 10-311] analyzing module fsa_stream_split_d_start_for_gatherQueryTile_U0
+INFO: [VRFC 10-311] analyzing module fsa_stream_split_d_start_for_gatherQueryTile_U0_ShiftReg
+INFO: [VRFC 10-2263] Analyzing SystemVerilog file "/home/xiexinyu/H1_H2_20261201/H1/hls/fsa_stream_split_d/build/solution1/sim/verilog/fsa_stream_split_d_storeOutputTile_Pipeline_VITIS_LOOP_76_1.v" into library xil_defaultlib
+INFO: [VRFC 10-311] analyzing module fsa_stream_split_d_storeOutputTile_Pipeline_VITIS_LOOP_76_1
+INFO: [VRFC 10-2263] Analyzing SystemVerilog file "/home/xiexinyu/H1_H2_20261201/H1/hls/fsa_stream_split_d/build/solution1/sim/verilog/fsa_stream_split_d_runQueryBlock_0_Pipeline_VITIS_LOOP_190_129.v" into library xil_defaultlib
+INFO: [VRFC 10-311] analyzing module fsa_stream_split_d_runQueryBlock_0_Pipeline_VITIS_LOOP_190_129
+INFO: [VRFC 10-2263] Analyzing SystemVerilog file "/home/xiexinyu/H1_H2_20261201/H1/hls/fsa_stream_split_d/build/solution1/sim/verilog/fsa_stream_split_d_runQueryBlock_0_Pipeline_20.v" into library xil_defaultlib
+INFO: [VRFC 10-311] analyzing module fsa_stream_split_d_runQueryBlock_0_Pipeline_20
+INFO: [VRFC 10-2263] Analyzing SystemVerilog file "/home/xiexinyu/H1_H2_20261201/H1/hls/fsa_stream_split_d/build/solution1/sim/verilog/fsa_stream_split_d_runQueryBlock_1_Pipeline_5.v" into library xil_defaultlib
+INFO: [VRFC 10-311] analyzing module fsa_stream_split_d_runQueryBlock_1_Pipeline_5
+INFO: [VRFC 10-2263] Analyzing SystemVerilog file "/home/xiexinyu/H1_H2_20261201/H1/hls/fsa_stream_split_d/build/solution1/sim/verilog/fsa_stream_split_d_runQueryBlock_0_Pipeline_25.v" into library xil_defaultlib
+INFO: [VRFC 10-311] analyzing module fsa_stream_split_d_runQueryBlock_0_Pipeline_25
+INFO: [VRFC 10-2263] Analyzing SystemVerilog file "/home/xiexinyu/H1_H2_20261201/H1/hls/fsa_stream_split_d/build/solution1/sim/verilog/fsa_stream_split_d_runQueryBlock_0_Pipeline_VITIS_LOOP_300_25.v" into library xil_defaultlib
+INFO: [VRFC 10-311] analyzing module fsa_stream_split_d_runQueryBlock_0_Pipeline_VITIS_LOOP_300_25
+INFO: [VRFC 10-2263] Analyzing SystemVerilog file "/home/xiexinyu/H1_H2_20261201/H1/hls/fsa_stream_split_d/build/solution1/sim/verilog/fsa_stream_split_d_runQueryBlock_0_Pipeline_VITIS_LOOP_162_1.v" into library xil_defaultlib
+INFO: [VRFC 10-311] analyzing module fsa_stream_split_d_runQueryBlock_0_Pipeline_VITIS_LOOP_162_1
+INFO: [VRFC 10-2263] Analyzing SystemVerilog file "/home/xiexinyu/H1_H2_20261201/H1/hls/fsa_stream_split_d/build/solution1/sim/verilog/fsa_stream_split_d_ctlz_48_48_1_1.v" into library xil_defaultlib
+INFO: [VRFC 10-311] analyzing module fsa_stream_split_d_ctlz_48_48_1_1
+INFO: [VRFC 10-2263] Analyzing SystemVerilog file "/home/xiexinyu/H1_H2_20261201/H1/hls/fsa_stream_split_d/build/solution1/sim/verilog/fsa_stream_split_d_runQueryBlock_1_Pipeline_VITIS_LOOP_190_124.v" into library xil_defaultlib
+INFO: [VRFC 10-311] analyzing module fsa_stream_split_d_runQueryBlock_1_Pipeline_VITIS_LOOP_190_124
+INFO: [VRFC 10-2263] Analyzing SystemVerilog file "/home/xiexinyu/H1_H2_20261201/H1/hls/fsa_stream_split_d/build/solution1/sim/verilog/fsa_stream_split_d_sparsemux_7_2_27_1_1.v" into library xil_defaultlib
+INFO: [VRFC 10-311] analyzing module fsa_stream_split_d_sparsemux_7_2_27_1_1
+INFO: [VRFC 10-2263] Analyzing SystemVerilog file "/home/xiexinyu/H1_H2_20261201/H1/hls/fsa_stream_split_d/build/solution1/sim/verilog/fsa_stream_split_d_sparsemux_17_3_32_1_1.v" into library xil_defaultlib
+INFO: [VRFC 10-311] analyzing module fsa_stream_split_d_sparsemux_17_3_32_1_1
+INFO: [VRFC 10-2263] Analyzing SystemVerilog file "/home/xiexinyu/H1_H2_20261201/H1/hls/fsa_stream_split_d/build/solution1/sim/verilog/fsa_stream_split_d_runQueryBlock_0_s.v" into library xil_defaultlib
+INFO: [VRFC 10-311] analyzing module fsa_stream_split_d_runQueryBlock_0_s
+INFO: [VRFC 10-2263] Analyzing SystemVerilog file "/home/xiexinyu/H1_H2_20261201/H1/hls/fsa_stream_split_d/build/solution1/sim/verilog/fsa_stream_split_d_runAccumulatorColumns_fsa_anonymous_namespace_ACC_EXP2_PWL_SLOPE_BITS_ROM_AUTbkb.v" into library xil_defaultlib
+INFO: [VRFC 10-311] analyzing module fsa_stream_split_d_runAccumulatorColumns_fsa_anonymous_namespace_ACC_EXP2_PWL_SLOPE_BITS_ROM_AUTbkb
+INFO: [VRFC 10-2263] Analyzing SystemVerilog file "/home/xiexinyu/H1_H2_20261201/H1/hls/fsa_stream_split_d/build/solution1/sim/verilog/fsa_stream_split_d_runQueryBlock_0_Pipeline_VITIS_LOOP_190_1213.v" into library xil_defaultlib
+INFO: [VRFC 10-311] analyzing module fsa_stream_split_d_runQueryBlock_0_Pipeline_VITIS_LOOP_190_1213
+INFO: [VRFC 10-2263] Analyzing SystemVerilog file "/home/xiexinyu/H1_H2_20261201/H1/hls/fsa_stream_split_d/build/solution1/sim/verilog/fsa_stream_split_d_runQueryBlock_1_Outline_VITIS_LOOP_117_5_v_tile_63_RAM_AUTO_1R1W.v" into library xil_defaultlib
+INFO: [VRFC 10-311] analyzing module fsa_stream_split_d_runQueryBlock_1_Outline_VITIS_LOOP_117_5_v_tile_63_RAM_AUTO_1R1W
+INFO: [VRFC 10-2263] Analyzing SystemVerilog file "/home/xiexinyu/H1_H2_20261201/H1/hls/fsa_stream_split_d/build/solution1/sim/verilog/fsa_stream_split_d_runQueryBlock_1_Pipeline_VITIS_LOOP_373_33.v" into library xil_defaultlib
+INFO: [VRFC 10-311] analyzing module fsa_stream_split_d_runQueryBlock_1_Pipeline_VITIS_LOOP_373_33
+INFO: [VRFC 10-2263] Analyzing SystemVerilog file "/home/xiexinyu/H1_H2_20261201/H1/hls/fsa_stream_split_d/build/solution1/sim/verilog/fsa_stream_split_d_sparsemux_7_2_31_1_1.v" into library xil_defaultlib
+INFO: [VRFC 10-311] analyzing module fsa_stream_split_d_sparsemux_7_2_31_1_1
+INFO: [VRFC 10-2263] Analyzing SystemVerilog file "/home/xiexinyu/H1_H2_20261201/H1/hls/fsa_stream_split_d/build/solution1/sim/verilog/fsa_stream_split_d_runQueryBlock_0_Pipeline_7.v" into library xil_defaultlib
+INFO: [VRFC 10-311] analyzing module fsa_stream_split_d_runQueryBlock_0_Pipeline_7
+INFO: [VRFC 10-2263] Analyzing SystemVerilog file "/home/xiexinyu/H1_H2_20261201/H1/hls/fsa_stream_split_d/build/solution1/sim/verilog/fsa_stream_split_d_runQueryBlock_0_Pipeline_VITIS_LOOP_300_25_fsa_anonymous_namespace_EXP2_PWL_IeOg.v" into library xil_defaultlib
+INFO: [VRFC 10-311] analyzing module fsa_stream_split_d_runQueryBlock_0_Pipeline_VITIS_LOOP_300_25_fsa_anonymous_namespace_EXP2_PWL_IeOg
+INFO: [VRFC 10-2263] Analyzing SystemVerilog file "/home/xiexinyu/H1_H2_20261201/H1/hls/fsa_stream_split_d/build/solution1/sim/verilog/fsa_stream_split_d_runQueryBlock_0_Pipeline_5.v" into library xil_defaultlib
+INFO: [VRFC 10-311] analyzing module fsa_stream_split_d_runQueryBlock_0_Pipeline_5
+INFO: [VRFC 10-2263] Analyzing SystemVerilog file "/home/xiexinyu/H1_H2_20261201/H1/hls/fsa_stream_split_d/build/solution1/sim/verilog/fsa_stream_split_d_sparsemux_9_3_32_1_1.v" into library xil_defaultlib
+INFO: [VRFC 10-311] analyzing module fsa_stream_split_d_sparsemux_9_3_32_1_1
+INFO: [VRFC 10-2263] Analyzing SystemVerilog file "/home/xiexinyu/H1_H2_20261201/H1/hls/fsa_stream_split_d/build/solution1/sim/verilog/fsa_stream_split_d_runQueryBlock_1_Pipeline_VITIS_LOOP_463_41.v" into library xil_defaultlib
+INFO: [VRFC 10-311] analyzing module fsa_stream_split_d_runQueryBlock_1_Pipeline_VITIS_LOOP_463_41
+INFO: [VRFC 10-2263] Analyzing SystemVerilog file "/home/xiexinyu/H1_H2_20261201/H1/hls/fsa_stream_split_d/build/solution1/sim/verilog/fsa_stream_split_d_runQueryBlock_0_Pipeline_23.v" into library xil_defaultlib
+INFO: [VRFC 10-311] analyzing module fsa_stream_split_d_runQueryBlock_0_Pipeline_23
+INFO: [VRFC 10-2263] Analyzing SystemVerilog file "/home/xiexinyu/H1_H2_20261201/H1/hls/fsa_stream_split_d/build/solution1/sim/verilog/fsa_stream_split_d_fifo_w64_d4_S.v" into library xil_defaultlib
+INFO: [VRFC 10-311] analyzing module fsa_stream_split_d_fifo_w64_d4_S
+INFO: [VRFC 10-311] analyzing module fsa_stream_split_d_fifo_w64_d4_S_ShiftReg
+INFO: [VRFC 10-2263] Analyzing SystemVerilog file "/home/xiexinyu/H1_H2_20261201/H1/hls/fsa_stream_split_d/build/solution1/sim/verilog/fsa_stream_split_d_runQueryBlock_0_Pipeline_VITIS_LOOP_190_1211.v" into library xil_defaultlib
+INFO: [VRFC 10-311] analyzing module fsa_stream_split_d_runQueryBlock_0_Pipeline_VITIS_LOOP_190_1211
+INFO: [VRFC 10-2263] Analyzing SystemVerilog file "/home/xiexinyu/H1_H2_20261201/H1/hls/fsa_stream_split_d/build/solution1/sim/verilog/fsa_stream_split_d_runQueryBlock_0_Pipeline_VITIS_LOOP_373_33.v" into library xil_defaultlib
+INFO: [VRFC 10-311] analyzing module fsa_stream_split_d_runQueryBlock_0_Pipeline_VITIS_LOOP_373_33
+INFO: [VRFC 10-2263] Analyzing SystemVerilog file "/home/xiexinyu/H1_H2_20261201/H1/hls/fsa_stream_split_d/build/solution1/sim/verilog/fsa_stream_split_d_ctlz_24_24_1_1.v" into library xil_defaultlib
+INFO: [VRFC 10-311] analyzing module fsa_stream_split_d_ctlz_24_24_1_1
+INFO: [VRFC 10-2263] Analyzing SystemVerilog file "/home/xiexinyu/H1_H2_20261201/H1/hls/fsa_stream_split_d/build/solution1/sim/verilog/fsa_stream_split_d_flow_control_loop_pipe_sequential_init.v" into library xil_defaultlib
+INFO: [VRFC 10-311] analyzing module fsa_stream_split_d_flow_control_loop_pipe_sequential_init
+INFO: [VRFC 10-2263] Analyzing SystemVerilog file "/home/xiexinyu/H1_H2_20261201/H1/hls/fsa_stream_split_d/build/solution1/sim/verilog/fsa_stream_split_d_runQueryTile.v" into library xil_defaultlib
+INFO: [VRFC 10-311] analyzing module fsa_stream_split_d_runQueryTile
+INFO: [VRFC 10-2263] Analyzing SystemVerilog file "/home/xiexinyu/H1_H2_20261201/H1/hls/fsa_stream_split_d/build/solution1/sim/verilog/fsa_stream_split_d_fifo_w129_d2_S.v" into library xil_defaultlib
+INFO: [VRFC 10-311] analyzing module fsa_stream_split_d_fifo_w129_d2_S
+INFO: [VRFC 10-311] analyzing module fsa_stream_split_d_fifo_w129_d2_S_ShiftReg
+INFO: [VRFC 10-2263] Analyzing SystemVerilog file "/home/xiexinyu/H1_H2_20261201/H1/hls/fsa_stream_split_d/build/solution1/sim/verilog/fsa_stream_split_d_fifo_w128_d8_S.v" into library xil_defaultlib
+INFO: [VRFC 10-311] analyzing module fsa_stream_split_d_fifo_w128_d8_S
+INFO: [VRFC 10-311] analyzing module fsa_stream_split_d_fifo_w128_d8_S_ShiftReg
+INFO: [VRFC 10-2263] Analyzing SystemVerilog file "/home/xiexinyu/H1_H2_20261201/H1/hls/fsa_stream_split_d/build/solution1/sim/verilog/fsa_stream_split_d_runQueryBlock_1_Pipeline_VITIS_LOOP_190_12.v" into library xil_defaultlib
+INFO: [VRFC 10-311] analyzing module fsa_stream_split_d_runQueryBlock_1_Pipeline_VITIS_LOOP_190_12
+INFO: [VRFC 10-2263] Analyzing SystemVerilog file "/home/xiexinyu/H1_H2_20261201/H1/hls/fsa_stream_split_d/build/solution1/sim/verilog/AESL_deadlock_detector.v" into library xil_defaultlib
+INFO: [VRFC 10-311] analyzing module AESL_deadlock_detector
+INFO: [VRFC 10-2263] Analyzing SystemVerilog file "/home/xiexinyu/H1_H2_20261201/H1/hls/fsa_stream_split_d/build/solution1/sim/verilog/AESL_axi_master_q_gmem.v" into library xil_defaultlib
+INFO: [VRFC 10-311] analyzing module AESL_axi_master_q_gmem
+INFO: [VRFC 10-2263] Analyzing SystemVerilog file "/home/xiexinyu/H1_H2_20261201/H1/hls/fsa_stream_split_d/build/solution1/sim/verilog/fsa_stream_split_d_runQueryBlock_0_Outline_VITIS_LOOP_117_5.v" into library xil_defaultlib
+INFO: [VRFC 10-311] analyzing module fsa_stream_split_d_runQueryBlock_0_Outline_VITIS_LOOP_117_5
+INFO: [VRFC 10-2263] Analyzing SystemVerilog file "/home/xiexinyu/H1_H2_20261201/H1/hls/fsa_stream_split_d/build/solution1/sim/verilog/fsa_stream_split_d_fifo_w32_d8_S.v" into library xil_defaultlib
+INFO: [VRFC 10-311] analyzing module fsa_stream_split_d_fifo_w32_d8_S
+INFO: [VRFC 10-311] analyzing module fsa_stream_split_d_fifo_w32_d8_S_ShiftReg
+INFO: [VRFC 10-2263] Analyzing SystemVerilog file "/home/xiexinyu/H1_H2_20261201/H1/hls/fsa_stream_split_d/build/solution1/sim/verilog/fsa_stream_split_d_runQueryBlock_0_Pipeline_VITIS_LOOP_190_1210.v" into library xil_defaultlib
+INFO: [VRFC 10-311] analyzing module fsa_stream_split_d_runQueryBlock_0_Pipeline_VITIS_LOOP_190_1210
+INFO: [VRFC 10-2263] Analyzing SystemVerilog file "/home/xiexinyu/H1_H2_20261201/H1/hls/fsa_stream_split_d/build/solution1/sim/verilog/fsa_stream_split_d_runQueryBlock_0_Pipeline_6.v" into library xil_defaultlib
+INFO: [VRFC 10-311] analyzing module fsa_stream_split_d_runQueryBlock_0_Pipeline_6
+INFO: [VRFC 10-2263] Analyzing SystemVerilog file "/home/xiexinyu/H1_H2_20261201/H1/hls/fsa_stream_split_d/build/solution1/sim/verilog/fsa_stream_split_d_runQueryBlock_1_Pipeline_7.v" into library xil_defaultlib
+INFO: [VRFC 10-311] analyzing module fsa_stream_split_d_runQueryBlock_1_Pipeline_7
+INFO: [VRFC 10-2263] Analyzing SystemVerilog file "/home/xiexinyu/H1_H2_20261201/H1/hls/fsa_stream_split_d/build/solution1/sim/verilog/AESL_deadlock_detection_unit.v" into library xil_defaultlib
+INFO: [VRFC 10-311] analyzing module AESL_deadlock_detect_unit
+INFO: [VRFC 10-2263] Analyzing SystemVerilog file "/home/xiexinyu/H1_H2_20261201/H1/hls/fsa_stream_split_d/build/solution1/sim/verilog/fsa_stream_split_d_runQueryBlock_0_Outline_VITIS_LOOP_117_5_v_tile_126_RAM_AUTO_1R1W.v" into library xil_defaultlib
+INFO: [VRFC 10-311] analyzing module fsa_stream_split_d_runQueryBlock_0_Outline_VITIS_LOOP_117_5_v_tile_126_RAM_AUTO_1R1W
+INFO: [VRFC 10-2263] Analyzing SystemVerilog file "/home/xiexinyu/H1_H2_20261201/H1/hls/fsa_stream_split_d/build/solution1/sim/verilog/fsa_stream_split_d_sparsemux_33_4_1_1_1.v" into library xil_defaultlib
+INFO: [VRFC 10-311] analyzing module fsa_stream_split_d_sparsemux_33_4_1_1_1
+INFO: [VRFC 10-2263] Analyzing SystemVerilog file "/home/xiexinyu/H1_H2_20261201/H1/hls/fsa_stream_split_d/build/solution1/sim/verilog/fsa_stream_split_d_p_anonymous_namespace_normalize_and_round.v" into library xil_defaultlib
+INFO: [VRFC 10-311] analyzing module fsa_stream_split_d_p_anonymous_namespace_normalize_and_round
+INFO: [VRFC 10-2263] Analyzing SystemVerilog file "/home/xiexinyu/H1_H2_20261201/H1/hls/fsa_stream_split_d/build/solution1/sim/verilog/fsa_stream_split_d_runQueryBlock_1_Pipeline_VITIS_LOOP_190_121.v" into library xil_defaultlib
+INFO: [VRFC 10-311] analyzing module fsa_stream_split_d_runQueryBlock_1_Pipeline_VITIS_LOOP_190_121
+INFO: [VRFC 10-2263] Analyzing SystemVerilog file "/home/xiexinyu/H1_H2_20261201/H1/hls/fsa_stream_split_d/build/solution1/sim/verilog/fsa_stream_split_d_fifo_w64_d8_S.v" into library xil_defaultlib
+INFO: [VRFC 10-311] analyzing module fsa_stream_split_d_fifo_w64_d8_S
+INFO: [VRFC 10-311] analyzing module fsa_stream_split_d_fifo_w64_d8_S_ShiftReg
+INFO: [VRFC 10-2263] Analyzing SystemVerilog file "/home/xiexinyu/H1_H2_20261201/H1/hls/fsa_stream_split_d/build/solution1/sim/verilog/fsa_stream_split_d_sparsemux_9_3_1_1_1.v" into library xil_defaultlib
+INFO: [VRFC 10-311] analyzing module fsa_stream_split_d_sparsemux_9_3_1_1_1
+INFO: [VRFC 10-2263] Analyzing SystemVerilog file "/home/xiexinyu/H1_H2_20261201/H1/hls/fsa_stream_split_d/build/solution1/sim/verilog/fsa_stream_split_d_runQueryBlock_0_Pipeline_VITIS_LOOP_190_12.v" into library xil_defaultlib
+INFO: [VRFC 10-311] analyzing module fsa_stream_split_d_runQueryBlock_0_Pipeline_VITIS_LOOP_190_12
+INFO: [VRFC 10-2263] Analyzing SystemVerilog file "/home/xiexinyu/H1_H2_20261201/H1/hls/fsa_stream_split_d/build/solution1/sim/verilog/fsa_stream_split_d_runQueryBlock_0_Pipeline_VITIS_LOOP_190_1212.v" into library xil_defaultlib
+INFO: [VRFC 10-311] analyzing module fsa_stream_split_d_runQueryBlock_0_Pipeline_VITIS_LOOP_190_1212
+INFO: [VRFC 10-2263] Analyzing SystemVerilog file "/home/xiexinyu/H1_H2_20261201/H1/hls/fsa_stream_split_d/build/solution1/sim/verilog/fsa_stream_split_d_runController.v" into library xil_defaultlib
+INFO: [VRFC 10-311] analyzing module fsa_stream_split_d_runController
+INFO: [VRFC 10-2263] Analyzing SystemVerilog file "/home/xiexinyu/H1_H2_20261201/H1/hls/fsa_stream_split_d/build/solution1/sim/verilog/fsa_stream_split_d_stageAccumulatorResult.v" into library xil_defaultlib
+INFO: [VRFC 10-311] analyzing module fsa_stream_split_d_stageAccumulatorResult
+INFO: [VRFC 10-2263] Analyzing SystemVerilog file "/home/xiexinyu/H1_H2_20261201/H1/hls/fsa_stream_split_d/build/solution1/sim/verilog/fsa_stream_split_d_fifo_w32_d3_S.v" into library xil_defaultlib
+INFO: [VRFC 10-311] analyzing module fsa_stream_split_d_fifo_w32_d3_S
+INFO: [VRFC 10-311] analyzing module fsa_stream_split_d_fifo_w32_d3_S_ShiftReg
+INFO: [VRFC 10-2263] Analyzing SystemVerilog file "/home/xiexinyu/H1_H2_20261201/H1/hls/fsa_stream_split_d/build/solution1/sim/verilog/fsa_stream_split_d_sparsemux_7_2_52_1_1.v" into library xil_defaultlib
+INFO: [VRFC 10-311] analyzing module fsa_stream_split_d_sparsemux_7_2_52_1_1
+INFO: [VRFC 10-2263] Analyzing SystemVerilog file "/home/xiexinyu/H1_H2_20261201/H1/hls/fsa_stream_split_d/build/solution1/sim/verilog/fsa_stream_split_d_cvtAtoE.v" into library xil_defaultlib
+INFO: [VRFC 10-311] analyzing module fsa_stream_split_d_cvtAtoE
+INFO: [VRFC 10-2263] Analyzing SystemVerilog file "/home/xiexinyu/H1_H2_20261201/H1/hls/fsa_stream_split_d/build/solution1/sim/verilog/fsa_stream_split_d_runQueryBlock_1_Pipeline_VITIS_LOOP_190_127.v" into library xil_defaultlib
+INFO: [VRFC 10-311] analyzing module fsa_stream_split_d_runQueryBlock_1_Pipeline_VITIS_LOOP_190_127
+INFO: [VRFC 10-2263] Analyzing SystemVerilog file "/home/xiexinyu/H1_H2_20261201/H1/hls/fsa_stream_split_d/build/solution1/sim/verilog/fsa_stream_split_d_reciprocalColumns_Pipeline_VITIS_LOOP_369_117.v" into library xil_defaultlib
+INFO: [VRFC 10-311] analyzing module fsa_stream_split_d_reciprocalColumns_Pipeline_VITIS_LOOP_369_117
+INFO: [VRFC 10-2263] Analyzing SystemVerilog file "/home/xiexinyu/H1_H2_20261201/H1/hls/fsa_stream_split_d/build/solution1/sim/verilog/fsa_stream_split_d_mul_24ns_24ns_48_3_1.v" into library xil_defaultlib
+INFO: [VRFC 10-311] analyzing module fsa_stream_split_d_mul_24ns_24ns_48_3_1
+INFO: [VRFC 10-2263] Analyzing SystemVerilog file "/home/xiexinyu/H1_H2_20261201/H1/hls/fsa_stream_split_d/build/solution1/sim/verilog/fsa_stream_split_d_runQueryBlock_1_Pipeline_VITIS_LOOP_144_6_VITIS_LOOP_145_7.v" into library xil_defaultlib
+INFO: [VRFC 10-311] analyzing module fsa_stream_split_d_runQueryBlock_1_Pipeline_VITIS_LOOP_144_6_VITIS_LOOP_145_7
+INFO: [VRFC 10-2263] Analyzing SystemVerilog file "/home/xiexinyu/H1_H2_20261201/H1/hls/fsa_stream_split_d/build/solution1/sim/verilog/fsa_stream_split_d_distributeQueryTile.v" into library xil_defaultlib
+INFO: [VRFC 10-311] analyzing module fsa_stream_split_d_distributeQueryTile
+INFO: [VRFC 10-2263] Analyzing SystemVerilog file "/home/xiexinyu/H1_H2_20261201/H1/hls/fsa_stream_split_d/build/solution1/sim/verilog/fsa_stream_split_d_ctlz_51_51_1_1.v" into library xil_defaultlib
+INFO: [VRFC 10-311] analyzing module fsa_stream_split_d_ctlz_51_51_1_1
+INFO: [VRFC 10-2263] Analyzing SystemVerilog file "/home/xiexinyu/H1_H2_20261201/H1/hls/fsa_stream_split_d/build/solution1/sim/verilog/fsa_stream_split_d_ctlz_27_27_1_1.v" into library xil_defaultlib
+INFO: [VRFC 10-311] analyzing module fsa_stream_split_d_ctlz_27_27_1_1
+INFO: [VRFC 10-2263] Analyzing SystemVerilog file "/home/xiexinyu/H1_H2_20261201/H1/hls/fsa_stream_split_d/build/solution1/sim/verilog/fsa_stream_split_d.autotb.v" into library xil_defaultlib
+INFO: [VRFC 10-311] analyzing module apatb_fsa_stream_split_d_top
+INFO: [VRFC 10-2263] Analyzing SystemVerilog file "/home/xiexinyu/H1_H2_20261201/H1/hls/fsa_stream_split_d/build/solution1/sim/verilog/fsa_stream_split_d_hptosp_16ns_32_1_no_dsp_1.v" into library xil_defaultlib
+INFO: [VRFC 10-311] analyzing module fsa_stream_split_d_hptosp_16ns_32_1_no_dsp_1
+INFO: [VRFC 10-2263] Analyzing SystemVerilog file "/home/xiexinyu/H1_H2_20261201/H1/hls/fsa_stream_split_d/build/solution1/sim/verilog/AESL_axi_master_o_gmem.v" into library xil_defaultlib
+INFO: [VRFC 10-311] analyzing module AESL_axi_master_o_gmem
+INFO: [VRFC 10-2263] Analyzing SystemVerilog file "/home/xiexinyu/H1_H2_20261201/H1/hls/fsa_stream_split_d/build/solution1/sim/verilog/fsa_stream_split_d_storeOutputTile.v" into library xil_defaultlib
+INFO: [VRFC 10-311] analyzing module fsa_stream_split_d_storeOutputTile
+INFO: [VRFC 10-2263] Analyzing SystemVerilog file "/home/xiexinyu/H1_H2_20261201/H1/hls/fsa_stream_split_d/build/solution1/sim/verilog/fsa_stream_split_d_entry_proc.v" into library xil_defaultlib
+INFO: [VRFC 10-311] analyzing module fsa_stream_split_d_entry_proc
+INFO: [VRFC 10-2263] Analyzing SystemVerilog file "/home/xiexinyu/H1_H2_20261201/H1/hls/fsa_stream_split_d/build/solution1/sim/verilog/fsa_stream_split_d_runQueryBlock_1_Pipeline_VITIS_LOOP_242_15.v" into library xil_defaultlib
+INFO: [VRFC 10-311] analyzing module fsa_stream_split_d_runQueryBlock_1_Pipeline_VITIS_LOOP_242_15
+INFO: [VRFC 10-2263] Analyzing SystemVerilog file "/home/xiexinyu/H1_H2_20261201/H1/hls/fsa_stream_split_d/build/solution1/sim/verilog/fsa_stream_split_d_sparsemux_11_4_32_1_1.v" into library xil_defaultlib
+INFO: [VRFC 10-311] analyzing module fsa_stream_split_d_sparsemux_11_4_32_1_1
+INFO: [VRFC 10-2263] Analyzing SystemVerilog file "/home/xiexinyu/H1_H2_20261201/H1/hls/fsa_stream_split_d/build/solution1/sim/verilog/fsa_stream_split_d_mul_11ns_11ns_22_2_1.v" into library xil_defaultlib
+INFO: [VRFC 10-311] analyzing module fsa_stream_split_d_mul_11ns_11ns_22_2_1
+INFO: [VRFC 10-2263] Analyzing SystemVerilog file "/home/xiexinyu/H1_H2_20261201/H1/hls/fsa_stream_split_d/build/solution1/sim/verilog/fsa_stream_split_d_runQueryBlock_1_s.v" into library xil_defaultlib
+INFO: [VRFC 10-311] analyzing module fsa_stream_split_d_runQueryBlock_1_s
+INFO: [VRFC 10-2263] Analyzing SystemVerilog file "/home/xiexinyu/H1_H2_20261201/H1/hls/fsa_stream_split_d/build/solution1/sim/verilog/fsa_stream_split_d_distributeQueryTile_Pipeline_VITIS_LOOP_513_3_VITIS_LOOP_518_4_VITIS_LOOP_519_5.v" into library xil_defaultlib
+INFO: [VRFC 10-311] analyzing module fsa_stream_split_d_distributeQueryTile_Pipeline_VITIS_LOOP_513_3_VITIS_LOOP_518_4_VITIS_LOOP_519_5
+INFO: [VRFC 10-2263] Analyzing SystemVerilog file "/home/xiexinyu/H1_H2_20261201/H1/hls/fsa_stream_split_d/build/solution1/sim/verilog/fsa_stream_split_d_distributeQueryTile_Pipeline_VITIS_LOOP_501_1_VITIS_LOOP_502_2.v" into library xil_defaultlib
+INFO: [VRFC 10-311] analyzing module fsa_stream_split_d_distributeQueryTile_Pipeline_VITIS_LOOP_501_1_VITIS_LOOP_502_2
+INFO: [VRFC 10-2263] Analyzing SystemVerilog file "/home/xiexinyu/H1_H2_20261201/H1/hls/fsa_stream_split_d/build/solution1/sim/verilog/fsa_stream_split_d_runQueryBlock_1_Pipeline_VITIS_LOOP_190_126.v" into library xil_defaultlib
+INFO: [VRFC 10-311] analyzing module fsa_stream_split_d_runQueryBlock_1_Pipeline_VITIS_LOOP_190_126
+INFO: [VRFC 10-2263] Analyzing SystemVerilog file "/home/xiexinyu/H1_H2_20261201/H1/hls/fsa_stream_split_d/build/solution1/sim/verilog/fsa_stream_split_d_ctlz_22_22_1_1.v" into library xil_defaultlib
+INFO: [VRFC 10-311] analyzing module fsa_stream_split_d_ctlz_22_22_1_1
+INFO: [VRFC 10-2263] Analyzing SystemVerilog file "/home/xiexinyu/H1_H2_20261201/H1/hls/fsa_stream_split_d/build/solution1/sim/verilog/fsa_stream_split_d_reciprocalColumns_Pipeline_VITIS_LOOP_369_1.v" into library xil_defaultlib
+INFO: [VRFC 10-311] analyzing module fsa_stream_split_d_reciprocalColumns_Pipeline_VITIS_LOOP_369_1
+INFO: [VRFC 10-2263] Analyzing SystemVerilog file "/home/xiexinyu/H1_H2_20261201/H1/hls/fsa_stream_split_d/build/solution1/sim/verilog/fsa_stream_split_d_sparsemux_9_2_16_1_1.v" into library xil_defaultlib
+INFO: [VRFC 10-311] analyzing module fsa_stream_split_d_sparsemux_9_2_16_1_1
+INFO: [VRFC 10-2263] Analyzing SystemVerilog file "/home/xiexinyu/H1_H2_20261201/H1/hls/fsa_stream_split_d/build/solution1/sim/verilog/fsa_stream_split_d_run.v" into library xil_defaultlib
+INFO: [VRFC 10-311] analyzing module fsa_stream_split_d_run
+INFO: [VRFC 10-2263] Analyzing SystemVerilog file "/home/xiexinyu/H1_H2_20261201/H1/hls/fsa_stream_split_d/build/solution1/sim/verilog/fsa_stream_split_d_runQueryBlock_1_Pipeline_VITIS_LOOP_90_1_VITIS_LOOP_91_2.v" into library xil_defaultlib
+INFO: [VRFC 10-311] analyzing module fsa_stream_split_d_runQueryBlock_1_Pipeline_VITIS_LOOP_90_1_VITIS_LOOP_91_2
+INFO: [VRFC 10-2263] Analyzing SystemVerilog file "/home/xiexinyu/H1_H2_20261201/H1/hls/fsa_stream_split_d/build/solution1/sim/verilog/fsa_stream_split_d_runQueryBlock_1_Pipeline_VITIS_LOOP_300_25.v" into library xil_defaultlib
+INFO: [VRFC 10-311] analyzing module fsa_stream_split_d_runQueryBlock_1_Pipeline_VITIS_LOOP_300_25
+INFO: [VRFC 10-2263] Analyzing SystemVerilog file "/home/xiexinyu/H1_H2_20261201/H1/hls/fsa_stream_split_d/build/solution1/sim/verilog/AESL_axi_master_v_gmem.v" into library xil_defaultlib
+INFO: [VRFC 10-311] analyzing module AESL_axi_master_v_gmem
+INFO: [VRFC 10-2263] Analyzing SystemVerilog file "/home/xiexinyu/H1_H2_20261201/H1/hls/fsa_stream_split_d/build/solution1/sim/verilog/fsa_stream_split_d_runQueryBlock_0_s_q_tile_RAM_AUTO_1R1W.v" into library xil_defaultlib
+INFO: [VRFC 10-311] analyzing module fsa_stream_split_d_runQueryBlock_0_s_q_tile_RAM_AUTO_1R1W
+INFO: [VRFC 10-2263] Analyzing SystemVerilog file "/home/xiexinyu/H1_H2_20261201/H1/hls/fsa_stream_split_d/build/solution1/sim/verilog/fsa_stream_split_d_sparsemux_7_2_16_1_1.v" into library xil_defaultlib
+INFO: [VRFC 10-311] analyzing module fsa_stream_split_d_sparsemux_7_2_16_1_1
+INFO: [VRFC 10-2263] Analyzing SystemVerilog file "/home/xiexinyu/H1_H2_20261201/H1/hls/fsa_stream_split_d/build/solution1/sim/verilog/fsa_stream_split_d_runQueryBlock_0_Pipeline_VITIS_LOOP_190_128.v" into library xil_defaultlib
+INFO: [VRFC 10-311] analyzing module fsa_stream_split_d_runQueryBlock_0_Pipeline_VITIS_LOOP_190_128
+INFO: [VRFC 10-2263] Analyzing SystemVerilog file "/home/xiexinyu/H1_H2_20261201/H1/hls/fsa_stream_split_d/build/solution1/sim/verilog/fsa_stream_split_d_sparsemux_7_2_9_1_1.v" into library xil_defaultlib
+INFO: [VRFC 10-311] analyzing module fsa_stream_split_d_sparsemux_7_2_9_1_1
+INFO: [VRFC 10-2263] Analyzing SystemVerilog file "/home/xiexinyu/H1_H2_20261201/H1/hls/fsa_stream_split_d/build/solution1/sim/verilog/fsa_stream_split_d_k_gmem_m_axi.v" into library xil_defaultlib
+INFO: [VRFC 10-311] analyzing module fsa_stream_split_d_k_gmem_m_axi
+INFO: [VRFC 10-311] analyzing module fsa_stream_split_d_k_gmem_m_axi_load
+INFO: [VRFC 10-311] analyzing module fsa_stream_split_d_k_gmem_m_axi_store
+INFO: [VRFC 10-311] analyzing module fsa_stream_split_d_k_gmem_m_axi_read
+INFO: [VRFC 10-311] analyzing module fsa_stream_split_d_k_gmem_m_axi_write
+INFO: [VRFC 10-311] analyzing module fsa_stream_split_d_k_gmem_m_axi_burst_converter
+INFO: [VRFC 10-311] analyzing module fsa_stream_split_d_k_gmem_m_axi_throttle
+INFO: [VRFC 10-311] analyzing module fsa_stream_split_d_k_gmem_m_axi_reg_slice
+INFO: [VRFC 10-311] analyzing module fsa_stream_split_d_k_gmem_m_axi_fifo
+INFO: [VRFC 10-311] analyzing module fsa_stream_split_d_k_gmem_m_axi_srl
+INFO: [VRFC 10-311] analyzing module fsa_stream_split_d_k_gmem_m_axi_mem
+INFO: [VRFC 10-2263] Analyzing SystemVerilog file "/home/xiexinyu/H1_H2_20261201/H1/hls/fsa_stream_split_d/build/solution1/sim/verilog/fsa_stream_split_d_sparsemux_7_2_1_1_1.v" into library xil_defaultlib
+INFO: [VRFC 10-311] analyzing module fsa_stream_split_d_sparsemux_7_2_1_1_1
+INFO: [VRFC 10-2263] Analyzing SystemVerilog file "/home/xiexinyu/H1_H2_20261201/H1/hls/fsa_stream_split_d/build/solution1/sim/verilog/fsa_stream_split_d_runQueryBlock_0_Pipeline_8.v" into library xil_defaultlib
+INFO: [VRFC 10-311] analyzing module fsa_stream_split_d_runQueryBlock_0_Pipeline_8
+INFO: [VRFC 10-2263] Analyzing SystemVerilog file "/home/xiexinyu/H1_H2_20261201/H1/hls/fsa_stream_split_d/build/solution1/sim/verilog/fsa_stream_split_d_gatherQueryTile.v" into library xil_defaultlib
+INFO: [VRFC 10-311] analyzing module fsa_stream_split_d_gatherQueryTile
+INFO: [VRFC 10-2263] Analyzing SystemVerilog file "/home/xiexinyu/H1_H2_20261201/H1/hls/fsa_stream_split_d/build/solution1/sim/verilog/dataflow_monitor.sv" into library xil_defaultlib
+INFO: [VRFC 10-311] analyzing module dataflow_monitor
+Starting static elaboration
+Pass Through NonSizing Optimizer
+WARNING: [VRFC 10-3091] actual bit length 17 differs from formal bit length 16 for port 'm_axis_result_tdata' [/home/xiexinyu/H1_H2_20261201/H1/hls/fsa_stream_split_d/build/solution1/sim/verilog/fsa_stream_split_d_sptohp_32ns_16_1_no_dsp_1.v:29]
+WARNING: [VRFC 10-3091] actual bit length 33 differs from formal bit length 32 for port 'm_axis_result_tdata' [/home/xiexinyu/H1_H2_20261201/H1/hls/fsa_stream_split_d/build/solution1/sim/verilog/fsa_stream_split_d_hptosp_16ns_32_1_no_dsp_1.v:29]
+Completed static elaboration
+Starting simulation data flow analysis
+Completed simulation data flow analysis
+Time Resolution for simulation is 1ps
+Compiling package std.standard
+Compiling package std.textio
+Compiling package ieee.std_logic_1164
+Compiling package floating_point_v7_1_19.floating_point_v7_1_19_viv_comp
+Compiling package ieee.numeric_std
+Compiling package xbip_utils_v3_0_14.xbip_utils_v3_0_14_pkg
+Compiling package axi_utils_v2_0_10.axi_utils_v2_0_10_pkg
+Compiling package floating_point_v7_1_19.floating_point_v7_1_19_consts
+Compiling package ieee.math_real
+Compiling package floating_point_v7_1_19.floating_point_v7_1_19_exp_table...
+Compiling package mult_gen_v12_0_22.mult_gen_v12_0_22_pkg
+Compiling package ieee.std_logic_arith
+Compiling package ieee.std_logic_signed
+Compiling package floating_point_v7_1_19.floating_point_v7_1_19_pkg
+Compiling package floating_point_v7_1_19.flt_utils
+Compiling package unisim.vcomponents
+Compiling package xbip_pipe_v3_0_10.xbip_pipe_v3_0_10_viv_comp
+Compiling package ieee.vital_timing
+Compiling package ieee.vital_primitives
+Compiling package unisim.vpkg
+Compiling package xil_defaultlib.$unit_dataflow_monitor_sv
+Compiling module xil_defaultlib.fsa_stream_split_d_entry_proc
+Compiling module xil_defaultlib.fsa_stream_split_d_flow_control_...
+Compiling module xil_defaultlib.fsa_stream_split_d_distributeQue...
+Compiling module xil_defaultlib.fsa_stream_split_d_distributeQue...
+Compiling module xil_defaultlib.fsa_stream_split_d_distributeQue...
+Compiling module xil_defaultlib.fsa_stream_split_d_runQueryBlock...
+Compiling module xil_defaultlib.fsa_stream_split_d_runQueryBlock...
+Compiling module xil_defaultlib.fsa_stream_split_d_runQueryBlock...
+Compiling module xil_defaultlib.fsa_stream_split_d_runQueryBlock...
+Compiling module xil_defaultlib.fsa_stream_split_d_runQueryBlock...
+Compiling module xil_defaultlib.fsa_stream_split_d_runQueryBlock...
+Compiling module xil_defaultlib.fsa_stream_split_d_runQueryBlock...
+Compiling module xil_defaultlib.fsa_stream_split_d_runQueryBlock...
+Compiling module xil_defaultlib.fsa_stream_split_d_runQueryBlock...
+Compiling module xil_defaultlib.fsa_stream_split_d_runQueryBlock...
+Compiling module xil_defaultlib.fsa_stream_split_d_runQueryBlock...
+Compiling module xil_defaultlib.fsa_stream_split_d_runQueryBlock...
+Compiling module xil_defaultlib.fsa_stream_split_d_runQueryBlock...
+Compiling module xil_defaultlib.fsa_stream_split_d_runQueryBlock...
+Compiling module xil_defaultlib.fsa_stream_split_d_sparsemux_9_2...
+Compiling module xil_defaultlib.fsa_stream_split_d_runQueryBlock...
+Compiling module xil_defaultlib.fsa_stream_split_d_sparsemux_33_...
+Compiling module xil_defaultlib.fsa_stream_split_d_sparsemux_33_...
+Compiling module xil_defaultlib.fsa_stream_split_d_sparsemux_11_...
+Compiling module xil_defaultlib.fsa_stream_split_d_runQueryBlock...
+Compiling module xil_defaultlib.fsa_stream_split_d_runQueryBlock...
+Compiling module xil_defaultlib.fsa_stream_split_d_runQueryBlock...
+Compiling module xil_defaultlib.fsa_stream_split_d_runQueryBlock...
+Compiling module xil_defaultlib.fsa_stream_split_d_runQueryBlock...
+Compiling module xil_defaultlib.fsa_stream_split_d_runQueryBlock...
+Compiling module xil_defaultlib.fsa_stream_split_d_runQueryBlock...
+Compiling module xil_defaultlib.fsa_stream_split_d_runQueryBlock...
+Compiling architecture struct of entity floating_point_v7_1_19.carry_chain [\carry_chain(c_xdevicefamily="vi...]
+Compiling architecture synth of entity floating_point_v7_1_19.compare_ne_im [\compare_ne_im(c_xdevicefamily="...]
+Compiling architecture synth of entity xbip_pipe_v3_0_10.xbip_pipe_v3_0_10_viv [\xbip_pipe_v3_0_10_viv(c_has_ce=...]
+Compiling architecture rtl of entity floating_point_v7_1_19.delay [\delay(width=11,length=0)\]
+Compiling architecture xorcy_v of entity unisim.XORCY [xorcy_default]
+Compiling architecture synth of entity xbip_pipe_v3_0_10.xbip_pipe_v3_0_10_viv [\xbip_pipe_v3_0_10_viv(c_has_ce=...]
+Compiling architecture rtl of entity floating_point_v7_1_19.delay [\delay(width=5,length=0,fast_inp...]
+Compiling architecture struct of entity floating_point_v7_1_19.carry_chain [\carry_chain(c_xdevicefamily="vi...]
+Compiling architecture synth of entity xbip_pipe_v3_0_10.xbip_pipe_v3_0_10_viv [\xbip_pipe_v3_0_10_viv(c_has_ce=...]
+Compiling architecture rtl of entity floating_point_v7_1_19.delay [\delay(width=6,length=0,fast_inp...]
+Compiling architecture struct of entity floating_point_v7_1_19.carry_chain [\carry_chain(c_xdevicefamily="vi...]
+Compiling architecture struct of entity floating_point_v7_1_19.carry_chain [\carry_chain(c_xdevicefamily="vi...]
+Compiling architecture synth of entity xbip_pipe_v3_0_10.xbip_pipe_v3_0_10_viv [\xbip_pipe_v3_0_10_viv(c_has_ce=...]
+Compiling architecture rtl of entity floating_point_v7_1_19.delay [\delay(width=7,length=0)\]
+Compiling architecture synth of entity xbip_pipe_v3_0_10.xbip_pipe_v3_0_10_viv [\xbip_pipe_v3_0_10_viv(c_has_ce=...]
+Compiling architecture rtl of entity floating_point_v7_1_19.delay [\delay(width=8,length=0)\]
+Compiling architecture synth of entity xbip_pipe_v3_0_10.xbip_pipe_v3_0_10_viv [\xbip_pipe_v3_0_10_viv(c_has_ce=...]
+Compiling architecture rtl of entity floating_point_v7_1_19.delay [\delay(width=12,length=0,fast_in...]
+Compiling architecture synth of entity xbip_pipe_v3_0_10.xbip_pipe_v3_0_10_viv [\xbip_pipe_v3_0_10_viv(c_has_ce=...]
+Compiling architecture rtl of entity floating_point_v7_1_19.delay [\delay(width=3,length=0)\]
+Compiling architecture synth of entity xbip_pipe_v3_0_10.xbip_pipe_v3_0_10_viv [\xbip_pipe_v3_0_10_viv(c_has_ce=...]
+Compiling architecture rtl of entity floating_point_v7_1_19.delay [\delay(width=2,length=0,fast_inp...]
+Compiling architecture struct of entity floating_point_v7_1_19.carry_chain [\carry_chain(c_xdevicefamily="vi...]
+Compiling architecture rtl of entity floating_point_v7_1_19.flt_round_bit [\flt_round_bit(c_xdevicefamily="...]
+Compiling architecture rtl of entity floating_point_v7_1_19.renorm_and_round_logic [\renorm_and_round_logic(c_xdevic...]
+Compiling architecture synth of entity xbip_pipe_v3_0_10.xbip_pipe_v3_0_10_viv [\xbip_pipe_v3_0_10_viv(c_has_ce=...]
+Compiling architecture rtl of entity floating_point_v7_1_19.delay [\delay(width=4,length=0,fast_inp...]
+Compiling architecture synth of entity xbip_pipe_v3_0_10.xbip_pipe_v3_0_10_viv [\xbip_pipe_v3_0_10_viv(c_has_ce=...]
+Compiling architecture rtl of entity floating_point_v7_1_19.delay [\delay(width=5,length=0)\]
+Compiling architecture muxcy_v of entity unisim.MUXCY [muxcy_default]
+Compiling architecture synth of entity xbip_pipe_v3_0_10.xbip_pipe_v3_0_10_viv [\xbip_pipe_v3_0_10_viv(c_has_ce=...]
+Compiling architecture rtl of entity floating_point_v7_1_19.delay [\delay(width=4,length=0)\]
+Compiling architecture struct of entity floating_point_v7_1_19.carry_chain [\carry_chain(c_xdevicefamily="ki...]
+Compiling architecture synth of entity floating_point_v7_1_19.compare_eq_im [\compare_eq_im(c_xdevicefamily="...]
+Compiling architecture rtl of entity floating_point_v7_1_19.delay [\delay(length=0,fast_input=true)...]
+Compiling architecture rtl of entity floating_point_v7_1_19.special_detect [\special_detect(a_fw=24,op_delay...]
+Compiling architecture synth of entity xbip_pipe_v3_0_10.xbip_pipe_v3_0_10_viv [\xbip_pipe_v3_0_10_viv(c_has_ce=...]
+Compiling architecture rtl of entity floating_point_v7_1_19.delay [\delay(length=0)\]
+Compiling architecture synth of entity xbip_pipe_v3_0_10.xbip_pipe_v3_0_10_viv [\xbip_pipe_v3_0_10_viv(c_has_ce=...]
+Compiling architecture rtl of entity floating_point_v7_1_19.delay [\delay(width=2,length=0)\]
+Compiling architecture rtl of entity floating_point_v7_1_19.flt_to_flt_conv_exp [\flt_to_flt_conv_exp(r_w=16,r_ew...]
+Compiling architecture synth of entity floating_point_v7_1_19.flt_dec_op [\flt_dec_op(c_xdevicefamily="vir...]
+Compiling architecture rtl of entity floating_point_v7_1_19.flt_to_flt_conv [\flt_to_flt_conv(c_xdevicefamily...]
+Compiling module unisims_ver.x_lut1_mux2
+Compiling module unisims_ver.LUT1
+Compiling architecture synth of entity xbip_pipe_v3_0_10.xbip_pipe_v3_0_10_viv [\xbip_pipe_v3_0_10_viv(c_has_ce=...]
+Compiling architecture synth of entity xbip_pipe_v3_0_10.xbip_pipe_v3_0_10_viv [\xbip_pipe_v3_0_10_viv(c_has_ce=...]
+Compiling architecture rtl of entity floating_point_v7_1_19.delay [\delay(width=16,length=0)\]
+Compiling architecture xilinx of entity floating_point_v7_1_19.floating_point_v7_1_19_viv [\floating_point_v7_1_19_viv(c_xd...]
+Compiling architecture xilinx of entity floating_point_v7_1_19.floating_point_v7_1_19 [\floating_point_v7_1_19(c_xdevic...]
+Compiling module xil_defaultlib.fsa_stream_split_d_sptohp_32ns_1...
+Compiling module xil_defaultlib.fsa_stream_split_d_sptohp_32ns_1...
+Compiling module xil_defaultlib.fsa_stream_split_d_cvtAtoE
+Compiling module xil_defaultlib.fsa_stream_split_d_runQueryBlock...
+Compiling module xil_defaultlib.fsa_stream_split_d_sparsemux_7_2...
+Compiling module xil_defaultlib.fsa_stream_split_d_sparsemux_7_2...
+Compiling module xil_defaultlib.fsa_stream_split_d_mul_11ns_11ns...
+Compiling module xil_defaultlib.fsa_stream_split_d_ctlz_24_24_1_...
+Compiling module xil_defaultlib.fsa_stream_split_d_sparsemux_7_2...
+Compiling module xil_defaultlib.fsa_stream_split_d_ctlz_22_22_1_...
+Compiling module xil_defaultlib.fsa_stream_split_d_sparsemux_7_2...
+Compiling module xil_defaultlib.fsa_stream_split_d_sparsemux_7_2...
+Compiling module xil_defaultlib.fsa_stream_split_d_ctlz_27_27_1_...
+Compiling module xil_defaultlib.fsa_stream_split_d_sparsemux_7_2...
+Compiling module xil_defaultlib.fsa_stream_split_d_sparsemux_15_...
+Compiling module xil_defaultlib.fsa_stream_split_d_sparsemux_13_...
+Compiling module xil_defaultlib.fsa_stream_split_d_sparsemux_13_...
+Compiling module xil_defaultlib.fsa_stream_split_d_runPeArray
+Compiling module xil_defaultlib.fsa_stream_split_d_runQueryBlock...
+Compiling module xil_defaultlib.fsa_stream_split_d_runQueryBlock...
+Compiling architecture synth of entity xbip_pipe_v3_0_10.xbip_pipe_v3_0_10_viv [\xbip_pipe_v3_0_10_viv(c_has_ce=...]
+Compiling architecture rtl of entity floating_point_v7_1_19.delay [\delay(width=10,length=0)\]
+Compiling architecture struct of entity floating_point_v7_1_19.carry_chain [\carry_chain(c_xdevicefamily="ki...]
+Compiling architecture synth of entity floating_point_v7_1_19.compare_eq_im [\compare_eq_im(c_xdevicefamily="...]
+Compiling architecture rtl of entity floating_point_v7_1_19.special_detect [\special_detect(a_w=16,a_fw=11,o...]
+Compiling architecture rtl of entity floating_point_v7_1_19.flt_to_flt_conv_exp [\flt_to_flt_conv_exp(a_w=16,a_ew...]
+Compiling architecture synth of entity floating_point_v7_1_19.flt_dec_op [\flt_dec_op(c_xdevicefamily="vir...]
+Compiling architecture rtl of entity floating_point_v7_1_19.flt_to_flt_conv [\flt_to_flt_conv(c_xdevicefamily...]
+Compiling architecture synth of entity xbip_pipe_v3_0_10.xbip_pipe_v3_0_10_viv [\xbip_pipe_v3_0_10_viv(c_has_ce=...]
+Compiling architecture rtl of entity floating_point_v7_1_19.delay [\delay(width=32,length=0)\]
+Compiling architecture xilinx of entity floating_point_v7_1_19.floating_point_v7_1_19_viv [\floating_point_v7_1_19_viv(c_xd...]
+Compiling architecture xilinx of entity floating_point_v7_1_19.floating_point_v7_1_19 [\floating_point_v7_1_19(c_xdevic...]
+Compiling module xil_defaultlib.fsa_stream_split_d_hptosp_16ns_3...
+Compiling module xil_defaultlib.fsa_stream_split_d_hptosp_16ns_3...
+Compiling module xil_defaultlib.fsa_stream_split_d_runQueryBlock...
+Compiling module xil_defaultlib.fsa_stream_split_d_runQueryBlock...
+Compiling module xil_defaultlib.fsa_stream_split_d_sparsemux_9_2...
+Compiling module xil_defaultlib.fsa_stream_split_d_sparsemux_17_...
+Compiling module xil_defaultlib.fsa_stream_split_d_runQueryBlock...
+Compiling architecture struct of entity floating_point_v7_1_19.carry_chain [\carry_chain(c_xdevicefamily="vi...]
+Compiling architecture synth of entity floating_point_v7_1_19.compare_eq_im [\compare_eq_im(c_xdevicefamily="...]
+Compiling architecture struct of entity floating_point_v7_1_19.carry_chain [\carry_chain(c_xdevicefamily="vi...]
+Compiling architecture synth of entity xbip_pipe_v3_0_10.xbip_pipe_v3_0_10_viv [\xbip_pipe_v3_0_10_viv(c_has_ce=...]
+Compiling architecture rtl of entity floating_point_v7_1_19.delay [\delay(width=24,length=0,fast_in...]
+Compiling architecture dsp48e1_v of entity unisim.DSP48E1 [\DSP48E1(acascreg=0,adreg=0,alum...]
+Compiling architecture synth of entity xbip_pipe_v3_0_10.xbip_pipe_v3_0_10_viv [\xbip_pipe_v3_0_10_viv(c_has_ce=...]
+Compiling architecture rtl of entity floating_point_v7_1_19.delay [\delay(width=48,length=0)\]
+Compiling architecture synth of entity xbip_pipe_v3_0_10.xbip_pipe_v3_0_10_viv [\xbip_pipe_v3_0_10_viv(c_has_ce=...]
+Compiling architecture rtl of entity floating_point_v7_1_19.delay [\delay(width=24,length=0)\]
+Compiling architecture rtl of entity floating_point_v7_1_19.dsp48e1_wrapper [\dsp48e1_wrapper(c_part="xcvu37p...]
+Compiling architecture synth of entity xbip_pipe_v3_0_10.xbip_pipe_v3_0_10_viv [\xbip_pipe_v3_0_10_viv(c_has_ce=...]
+Compiling architecture rtl of entity floating_point_v7_1_19.delay [\delay(width=13,length=0)\]
+Compiling architecture synth of entity xbip_pipe_v3_0_10.xbip_pipe_v3_0_10_viv [\xbip_pipe_v3_0_10_viv(c_has_ce=...]
+Compiling architecture rtl of entity floating_point_v7_1_19.delay [\delay(width=27,length=0)\]
+Compiling architecture synth of entity floating_point_v7_1_19.align_add_dsp48e1_sgl [\align_add_dsp48e1_sgl(c_xdevice...]
+Compiling architecture lut5_v of entity unisim.LUT5 [\LUT5(init="00000000000000001111...]
+Compiling architecture lut5_v of entity unisim.LUT5 [\LUT5(init="00000000000000000000...]
+Compiling architecture rtl of entity floating_point_v7_1_19.lead_zero_encode_shift [\lead_zero_encode_shift(ab_fw=24...]
+Compiling architecture lut6_v of entity unisim.LUT6 [\LUT6(init="11111110010101001011...]
+Compiling architecture lut5_v of entity unisim.LUT5 [\LUT5(init="00010001010111110000...]
+Compiling architecture lut5_v of entity unisim.LUT5 [\LUT5(init="11101110101000001111...]
+Compiling architecture dsp48e1_v of entity unisim.DSP48E1 [\DSP48E1(acascreg=0,adreg=0,alum...]
+Compiling architecture synth of entity xbip_pipe_v3_0_10.xbip_pipe_v3_0_10_viv [\xbip_pipe_v3_0_10_viv(c_has_ce=...]
+Compiling architecture rtl of entity floating_point_v7_1_19.delay [\delay(width=25,length=0)\]
+Compiling architecture rtl of entity floating_point_v7_1_19.dsp48e1_wrapper [\dsp48e1_wrapper(a_width=24,c_wi...]
+Compiling architecture rtl of entity floating_point_v7_1_19.norm_and_round_dsp48e1_sgl [\norm_and_round_dsp48e1_sgl(c_mu...]
+Compiling architecture lut5_v of entity unisim.LUT5 [\LUT5(init="10011001100110011001...]
+Compiling architecture lut5_v of entity unisim.LUT5 [\LUT5(init="11111111000000001111...]
+Compiling architecture synth of entity xbip_pipe_v3_0_10.xbip_pipe_v3_0_10_viv [\xbip_pipe_v3_0_10_viv(c_has_ce=...]
+Compiling architecture rtl of entity floating_point_v7_1_19.delay [\delay(width=9,length=0)\]
+Compiling architecture struct of entity floating_point_v7_1_19.carry_chain [\carry_chain(c_xdevicefamily="vi...]
+Compiling architecture fdre_v of entity unisim.FDRE [fdre_default]
+Compiling architecture fde_v of entity unisim.FDE [fde_default]
+Compiling architecture struct of entity floating_point_v7_1_19.carry_chain [\carry_chain(c_xdevicefamily="vi...]
+Compiling architecture synth of entity floating_point_v7_1_19.compare_eq_im [\compare_eq_im(c_xdevicefamily="...]
+Compiling architecture rtl of entity floating_point_v7_1_19.delay [\delay(fast_input=true)\]
+Compiling architecture rtl of entity floating_point_v7_1_19.special_detect [\special_detect(c_xdevicefamily=...]
+Compiling architecture struct of entity floating_point_v7_1_19.carry_chain [\carry_chain(c_xdevicefamily="vi...]
+Compiling architecture synth of entity floating_point_v7_1_19.compare_gt [\compare_gt(c_xdevicefamily="vir...]
+Compiling architecture synth of entity floating_point_v7_1_19.compare [\compare(c_xdevicefamily="virtex...]
+Compiling architecture synth of entity xbip_pipe_v3_0_10.xbip_pipe_v3_0_10_viv [\xbip_pipe_v3_0_10_viv(c_latency...]
+Compiling architecture rtl of entity floating_point_v7_1_19.delay [\delay(width=8)\]
+Compiling architecture synth of entity xbip_pipe_v3_0_10.xbip_pipe_v3_0_10_viv [\xbip_pipe_v3_0_10_viv(c_latency...]
+Compiling architecture rtl of entity floating_point_v7_1_19.delay [delay_default]
+Compiling architecture synth of entity xbip_pipe_v3_0_10.xbip_pipe_v3_0_10_viv [\xbip_pipe_v3_0_10_viv(c_latency...]
+Compiling architecture rtl of entity floating_point_v7_1_19.delay [\delay(width=9)\]
+Compiling architecture synth of entity xbip_pipe_v3_0_10.xbip_pipe_v3_0_10_viv [\xbip_pipe_v3_0_10_viv(c_has_ce=...]
+Compiling architecture rtl of entity floating_point_v7_1_19.delay [\delay(width=12,length=0)\]
+Compiling architecture rtl of entity floating_point_v7_1_19.flt_add_exp_sp [\flt_add_exp_sp(c_xdevicefamily=...]
+Compiling architecture synth of entity xbip_pipe_v3_0_10.xbip_pipe_v3_0_10_viv [\xbip_pipe_v3_0_10_viv(c_latency...]
+Compiling architecture rtl of entity floating_point_v7_1_19.delay [\delay(width=23)\]
+Compiling architecture synth of entity floating_point_v7_1_19.flt_dec_op [\flt_dec_op(c_xdevicefamily="vir...]
+Compiling architecture rtl of entity floating_point_v7_1_19.flt_add_dsp [\flt_add_dsp(c_xdevicefamily="vi...]
+Compiling architecture rtl of entity floating_point_v7_1_19.flt_add [\flt_add(c_xdevicefamily="virtex...]
+Compiling architecture synth of entity xbip_pipe_v3_0_10.xbip_pipe_v3_0_10_viv [\xbip_pipe_v3_0_10_viv(c_latency...]
+Compiling architecture xilinx of entity floating_point_v7_1_19.floating_point_v7_1_19_viv [\floating_point_v7_1_19_viv(c_xd...]
+Compiling architecture xilinx of entity floating_point_v7_1_19.floating_point_v7_1_19 [\floating_point_v7_1_19(c_xdevic...]
+Compiling module xil_defaultlib.fsa_stream_split_d_fsub_32ns_32n...
+Compiling module xil_defaultlib.fsa_stream_split_d_fsub_32ns_32n...
+Compiling module xil_defaultlib.fsa_stream_split_d_sparsemux_9_3...
+Compiling module xil_defaultlib.fsa_stream_split_d_runQueryBlock...
+Compiling module xil_defaultlib.fsa_stream_split_d_p_anonymous_n...
+Compiling module xil_defaultlib.fsa_stream_split_d_reciprocalCol...
+Compiling module xil_defaultlib.fsa_stream_split_d_sparsemux_9_3...
+Compiling module xil_defaultlib.fsa_stream_split_d_sparsemux_7_2...
+Compiling module xil_defaultlib.fsa_stream_split_d_p_anonymous_n...
+Compiling module xil_defaultlib.fsa_stream_split_d_p_anonymous_n...
+Compiling module xil_defaultlib.fsa_stream_split_d_reciprocalCol...
+Compiling module xil_defaultlib.fsa_stream_split_d_reciprocalCol...
+Compiling module xil_defaultlib.fsa_stream_split_d_reciprocalCol...
+Compiling module xil_defaultlib.fsa_stream_split_d_reciprocalCol...
+Compiling module xil_defaultlib.fsa_stream_split_d_reciprocalCol...
+Compiling module xil_defaultlib.fsa_stream_split_d_reciprocalCol...
+Compiling module xil_defaultlib.fsa_stream_split_d_reciprocalCol...
+Compiling architecture struct of entity floating_point_v7_1_19.carry_chain [\carry_chain(c_xdevicefamily="vi...]
+Compiling architecture synth of entity floating_point_v7_1_19.compare_eq_im [\compare_eq_im(c_xdevicefamily="...]
+Compiling architecture struct of entity floating_point_v7_1_19.carry_chain [\carry_chain(c_xdevicefamily="vi...]
+Compiling architecture synth of entity floating_point_v7_1_19.compare_ne_im [\compare_ne_im(c_xdevicefamily="...]
+Compiling architecture synth of entity floating_point_v7_1_19.compare_eq_im [\compare_eq_im(c_xdevicefamily="...]
+Compiling architecture struct of entity floating_point_v7_1_19.carry_chain [\carry_chain(c_xdevicefamily="vi...]
+Compiling architecture synth of entity floating_point_v7_1_19.compare_eq [\compare_eq(c_xdevicefamily="vir...]
+Compiling architecture struct of entity floating_point_v7_1_19.carry_chain [\carry_chain(c_xdevicefamily="vi...]
+Compiling architecture synth of entity floating_point_v7_1_19.compare_gt [\compare_gt(c_xdevicefamily="vir...]
+Compiling architecture rtl of entity floating_point_v7_1_19.fp_cmp [\fp_cmp(c_xdevicefamily="virtexu...]
+Compiling architecture xilinx of entity floating_point_v7_1_19.floating_point_v7_1_19_viv [\floating_point_v7_1_19_viv(c_xd...]
+Compiling architecture xilinx of entity floating_point_v7_1_19.floating_point_v7_1_19 [\floating_point_v7_1_19(c_xdevic...]
+Compiling module xil_defaultlib.fsa_stream_split_d_fcmp_32ns_32n...
+Compiling module xil_defaultlib.fsa_stream_split_d_fcmp_32ns_32n...
+Compiling module xil_defaultlib.fsa_stream_split_d_reciprocalCol...
+Compiling module xil_defaultlib.fsa_stream_split_d_runQueryBlock...
+Compiling module xil_defaultlib.fsa_stream_split_d_sparsemux_17_...
+Compiling module xil_defaultlib.fsa_stream_split_d_runQueryBlock...
+Compiling module xil_defaultlib.fsa_stream_split_d_runAccumulato...
+Compiling module xil_defaultlib.fsa_stream_split_d_runAccumulato...
+Compiling module xil_defaultlib.fsa_stream_split_d_p_anonymous_n...
+Compiling module xil_defaultlib.fsa_stream_split_d_stageAccumula...
+Compiling module xil_defaultlib.fsa_stream_split_d_mul_24ns_24ns...
+Compiling module xil_defaultlib.fsa_stream_split_d_sparsemux_7_2...
+Compiling module xil_defaultlib.fsa_stream_split_d_ctlz_48_48_1_...
+Compiling module xil_defaultlib.fsa_stream_split_d_sparsemux_7_2...
+Compiling module xil_defaultlib.fsa_stream_split_d_sparsemux_7_2...
+Compiling module xil_defaultlib.fsa_stream_split_d_ctlz_51_51_1_...
+Compiling module xil_defaultlib.fsa_stream_split_d_sparsemux_19_...
+Compiling module xil_defaultlib.fsa_stream_split_d_runAccumulato...
+Compiling module xil_defaultlib.fsa_stream_split_d_runQueryBlock...
+Compiling module xil_defaultlib.fsa_stream_split_d_runQueryBlock...
+Compiling module xil_defaultlib.fsa_stream_split_d_runQueryBlock...
+Compiling module xil_defaultlib.fsa_stream_split_d_runQueryBlock...
+Compiling module xil_defaultlib.fsa_stream_split_d_runQueryBlock...
+Compiling module xil_defaultlib.fsa_stream_split_d_runQueryBlock...
+Compiling module xil_defaultlib.fsa_stream_split_d_runQueryBlock...
+Compiling module xil_defaultlib.fsa_stream_split_d_runQueryBlock...
+Compiling module xil_defaultlib.fsa_stream_split_d_runQueryBlock...
+Compiling module xil_defaultlib.fsa_stream_split_d_runQueryBlock...
+Compiling module xil_defaultlib.fsa_stream_split_d_runQueryBlock...
+Compiling module xil_defaultlib.fsa_stream_split_d_runQueryBlock...
+Compiling module xil_defaultlib.fsa_stream_split_d_runQueryBlock...
+Compiling module xil_defaultlib.fsa_stream_split_d_runQueryBlock...
+Compiling module xil_defaultlib.fsa_stream_split_d_runQueryBlock...
+Compiling module xil_defaultlib.fsa_stream_split_d_runQueryBlock...
+Compiling module xil_defaultlib.fsa_stream_split_d_runQueryBlock...
+Compiling module xil_defaultlib.fsa_stream_split_d_runQueryBlock...
+Compiling module xil_defaultlib.fsa_stream_split_d_runQueryBlock...
+Compiling module xil_defaultlib.fsa_stream_split_d_runQueryBlock...
+Compiling module xil_defaultlib.fsa_stream_split_d_runQueryBlock...
+Compiling module xil_defaultlib.fsa_stream_split_d_runQueryBlock...
+Compiling module xil_defaultlib.fsa_stream_split_d_runQueryBlock...
+Compiling module xil_defaultlib.fsa_stream_split_d_runQueryBlock...
+Compiling module xil_defaultlib.fsa_stream_split_d_runQueryBlock...
+Compiling module xil_defaultlib.fsa_stream_split_d_runQueryBlock...
+Compiling module xil_defaultlib.fsa_stream_split_d_runQueryBlock...
+Compiling module xil_defaultlib.fsa_stream_split_d_runQueryBlock...
+Compiling module xil_defaultlib.fsa_stream_split_d_runQueryBlock...
+Compiling module xil_defaultlib.fsa_stream_split_d_runQueryBlock...
+Compiling module xil_defaultlib.fsa_stream_split_d_runQueryBlock...
+Compiling module xil_defaultlib.fsa_stream_split_d_runQueryBlock...
+Compiling module xil_defaultlib.fsa_stream_split_d_gatherQueryTi...
+Compiling module xil_defaultlib.fsa_stream_split_d_gatherQueryTi...
+Compiling module xil_defaultlib.fsa_stream_split_d_gatherQueryTi...
+Compiling module xil_defaultlib.fsa_stream_split_d_storeOutputTi...
+Compiling module xil_defaultlib.fsa_stream_split_d_storeOutputTi...
+Compiling module xil_defaultlib.fsa_stream_split_d_gatherQueryTi...
+Compiling module xil_defaultlib.fsa_stream_split_d_fifo_w64_d4_S...
+Compiling module xil_defaultlib.fsa_stream_split_d_fifo_w64_d4_S...
+Compiling module xil_defaultlib.fsa_stream_split_d_fifo_w129_d2_...
+Compiling module xil_defaultlib.fsa_stream_split_d_fifo_w129_d2_...
+Compiling module xil_defaultlib.fsa_stream_split_d_fifo_w64_d8_S...
+Compiling module xil_defaultlib.fsa_stream_split_d_fifo_w64_d8_S...
+Compiling module xil_defaultlib.fsa_stream_split_d_fifo_w128_d8_...
+Compiling module xil_defaultlib.fsa_stream_split_d_fifo_w128_d8_...
+Compiling module xil_defaultlib.fsa_stream_split_d_fifo_w32_d3_S...
+Compiling module xil_defaultlib.fsa_stream_split_d_fifo_w32_d3_S...
+Compiling module xil_defaultlib.fsa_stream_split_d_fifo_w5_d3_S_...
+Compiling module xil_defaultlib.fsa_stream_split_d_fifo_w5_d3_S_...
+Compiling module xil_defaultlib.fsa_stream_split_d_fifo_w32_d8_S...
+Compiling module xil_defaultlib.fsa_stream_split_d_fifo_w32_d8_S...
+Compiling module xil_defaultlib.fsa_stream_split_d_start_for_gat...
+Compiling module xil_defaultlib.fsa_stream_split_d_start_for_gat...
+Compiling module xil_defaultlib.fsa_stream_split_d_start_for_run...
+Compiling module xil_defaultlib.fsa_stream_split_d_start_for_run...
+Compiling module xil_defaultlib.fsa_stream_split_d_start_for_run...
+Compiling module xil_defaultlib.fsa_stream_split_d_start_for_run...
+Compiling module xil_defaultlib.fsa_stream_split_d_runQueryTile
+Compiling module xil_defaultlib.fsa_stream_split_d_runController
+Compiling module xil_defaultlib.fsa_stream_split_d_run
+Compiling module xil_defaultlib.fsa_stream_split_d_control_s_axi
+Compiling module xil_defaultlib.fsa_stream_split_d_k_gmem_m_axi_...
+Compiling module xil_defaultlib.fsa_stream_split_d_k_gmem_m_axi_...
+Compiling module xil_defaultlib.fsa_stream_split_d_k_gmem_m_axi_...
+Compiling module xil_defaultlib.fsa_stream_split_d_k_gmem_m_axi_...
+Compiling module xil_defaultlib.fsa_stream_split_d_k_gmem_m_axi_...
+Compiling module xil_defaultlib.fsa_stream_split_d_k_gmem_m_axi_...
+Compiling module xil_defaultlib.fsa_stream_split_d_k_gmem_m_axi_...
+Compiling module xil_defaultlib.fsa_stream_split_d_k_gmem_m_axi_...
+Compiling module xil_defaultlib.fsa_stream_split_d_k_gmem_m_axi_...
+Compiling module xil_defaultlib.fsa_stream_split_d_k_gmem_m_axi_...
+Compiling module xil_defaultlib.fsa_stream_split_d_k_gmem_m_axi_...
+Compiling module xil_defaultlib.fsa_stream_split_d_k_gmem_m_axi(...
+Compiling module xil_defaultlib.fsa_stream_split_d_o_gmem_m_axi_...
+Compiling module xil_defaultlib.fsa_stream_split_d_o_gmem_m_axi_...
+Compiling module xil_defaultlib.fsa_stream_split_d_o_gmem_m_axi_...
+Compiling module xil_defaultlib.fsa_stream_split_d_o_gmem_m_axi_...
+Compiling module xil_defaultlib.fsa_stream_split_d_o_gmem_m_axi_...
+Compiling module xil_defaultlib.fsa_stream_split_d_o_gmem_m_axi_...
+Compiling module xil_defaultlib.fsa_stream_split_d_o_gmem_m_axi_...
+Compiling module xil_defaultlib.fsa_stream_split_d_o_gmem_m_axi_...
+Compiling module xil_defaultlib.fsa_stream_split_d_o_gmem_m_axi_...
+Compiling module xil_defaultlib.fsa_stream_split_d_o_gmem_m_axi_...
+Compiling module xil_defaultlib.fsa_stream_split_d_o_gmem_m_axi_...
+Compiling module xil_defaultlib.fsa_stream_split_d_o_gmem_m_axi_...
+Compiling module xil_defaultlib.fsa_stream_split_d_o_gmem_m_axi_...
+Compiling module xil_defaultlib.fsa_stream_split_d_o_gmem_m_axi_...
+Compiling module xil_defaultlib.fsa_stream_split_d_o_gmem_m_axi_...
+Compiling module xil_defaultlib.fsa_stream_split_d_o_gmem_m_axi_...
+Compiling module xil_defaultlib.fsa_stream_split_d_o_gmem_m_axi_...
+Compiling module xil_defaultlib.fsa_stream_split_d_o_gmem_m_axi_...
+Compiling module xil_defaultlib.fsa_stream_split_d_o_gmem_m_axi_...
+Compiling module xil_defaultlib.fsa_stream_split_d_o_gmem_m_axi_...
+Compiling module xil_defaultlib.fsa_stream_split_d_o_gmem_m_axi_...
+Compiling module xil_defaultlib.fsa_stream_split_d_o_gmem_m_axi(...
+Compiling module xil_defaultlib.fsa_stream_split_d_q_gmem_m_axi_...
+Compiling module xil_defaultlib.fsa_stream_split_d_q_gmem_m_axi_...
+Compiling module xil_defaultlib.fsa_stream_split_d_q_gmem_m_axi_...
+Compiling module xil_defaultlib.fsa_stream_split_d_q_gmem_m_axi_...
+Compiling module xil_defaultlib.fsa_stream_split_d_q_gmem_m_axi_...
+Compiling module xil_defaultlib.fsa_stream_split_d_q_gmem_m_axi_...
+Compiling module xil_defaultlib.fsa_stream_split_d_q_gmem_m_axi_...
+Compiling module xil_defaultlib.fsa_stream_split_d_q_gmem_m_axi_...
+Compiling module xil_defaultlib.fsa_stream_split_d_q_gmem_m_axi_...
+Compiling module xil_defaultlib.fsa_stream_split_d_q_gmem_m_axi_...
+Compiling module xil_defaultlib.fsa_stream_split_d_q_gmem_m_axi_...
+Compiling module xil_defaultlib.fsa_stream_split_d_q_gmem_m_axi(...
+Compiling module xil_defaultlib.fsa_stream_split_d_v_gmem_m_axi_...
+Compiling module xil_defaultlib.fsa_stream_split_d_v_gmem_m_axi_...
+Compiling module xil_defaultlib.fsa_stream_split_d_v_gmem_m_axi_...
+Compiling module xil_defaultlib.fsa_stream_split_d_v_gmem_m_axi_...
+Compiling module xil_defaultlib.fsa_stream_split_d_v_gmem_m_axi_...
+Compiling module xil_defaultlib.fsa_stream_split_d_v_gmem_m_axi_...
+Compiling module xil_defaultlib.fsa_stream_split_d_v_gmem_m_axi_...
+Compiling module xil_defaultlib.fsa_stream_split_d_v_gmem_m_axi_...
+Compiling module xil_defaultlib.fsa_stream_split_d_v_gmem_m_axi_...
+Compiling module xil_defaultlib.fsa_stream_split_d_v_gmem_m_axi_...
+Compiling module xil_defaultlib.fsa_stream_split_d_v_gmem_m_axi_...
+Compiling module xil_defaultlib.fsa_stream_split_d_v_gmem_m_axi(...
+Compiling module xil_defaultlib.fsa_stream_split_d
+Compiling module xil_defaultlib.AESL_axi_master_q_gmem
+Compiling module xil_defaultlib.AESL_axi_master_k_gmem
+Compiling module xil_defaultlib.AESL_axi_master_v_gmem
+Compiling module xil_defaultlib.AESL_axi_master_o_gmem
+Compiling module xil_defaultlib.AESL_axi_slave_control
+Compiling module xil_defaultlib.AESL_deadlock_detect_unit(PROC_N...
+Compiling module xil_defaultlib.AESL_deadlock_detect_unit(PROC_N...
+Compiling module xil_defaultlib.AESL_deadlock_detect_unit(PROC_N...
+Compiling module xil_defaultlib.AESL_deadlock_detect_unit(PROC_N...
+Compiling module xil_defaultlib.AESL_deadlock_detect_unit(PROC_N...
+Compiling module xil_defaultlib.AESL_deadlock_report_unit(PROC_N...
+Compiling module xil_defaultlib.AESL_deadlock_detector_2
+Compiling module xil_defaultlib.df_fifo_intf_default
+Compiling module xil_defaultlib.df_process_intf_default
+Compiling module xil_defaultlib.nodf_module_intf_default
+Compiling module xil_defaultlib.seq_loop_intf(FSM_WIDTH=3)
+Compiling module xil_defaultlib.seq_loop_intf(FSM_WIDTH=46)
+Compiling module xil_defaultlib.upc_loop_intf(FSM_WIDTH=1)
+Compiling module xil_defaultlib.upc_loop_intf(FSM_WIDTH=10)
+Compiling module xil_defaultlib.upc_loop_intf(FSM_WIDTH=5)
+Compiling module xil_defaultlib.dataflow_monitor_1
+Compiling module xil_defaultlib.apatb_fsa_stream_split_d_top
+Compiling module work.glbl
+Built simulation snapshot fsa_stream_split_d
+
+****** xsim v2024.2 (64-bit)
+  **** SW Build 5239630 on Fri Nov 08 22:34:34 MST 2024
+  **** IP Build 5239520 on Sun Nov 10 16:12:51 MST 2024
+  **** SharedData Build 5239561 on Fri Nov 08 14:39:27 MST 2024
+  **** Start of session at: Tue Dec  1 12:18:08 2026
+    ** Copyright 1986-2022 Xilinx, Inc. All Rights Reserved.
+    ** Copyright 2022-2024 Advanced Micro Devices, Inc. All Rights Reserved.
+
+source xsim.dir/fsa_stream_split_d/xsim_script.tcl
+# xsim {fsa_stream_split_d} -view {{fsa_stream_split_d_dataflow_ana.wcfg}} -tclbatch {fsa_stream_split_d.tcl} -protoinst {fsa_stream_split_d.protoinst}
+INFO: [Wavedata 42-565] Reading protoinst file fsa_stream_split_d.protoinst
+INFO: [Wavedata 42-564]   Found protocol instance at /apatb_fsa_stream_split_d_top/AESL_inst_fsa_stream_split_d//AESL_inst_fsa_stream_split_d_activity
+INFO: [Wavedata 42-564]   Found protocol instance at /apatb_fsa_stream_split_d_top/AESL_inst_fsa_stream_split_d/grp_run_fu_161/grp_runController_fu_106/grp_runController_fu_106_activity
+INFO: [Wavedata 42-564]   Found protocol instance at /apatb_fsa_stream_split_d_top/AESL_inst_fsa_stream_split_d/grp_run_fu_161/grp_runController_fu_106/grp_runQueryTile_fu_142/distributeQueryTile_U0/distributeQueryTile_U0_activity
+INFO: [Wavedata 42-564]   Found protocol instance at /apatb_fsa_stream_split_d_top/AESL_inst_fsa_stream_split_d/grp_run_fu_161/grp_runController_fu_106/grp_runQueryTile_fu_142/distributeQueryTile_U0/grp_distributeQueryTile_Pipeline_VITIS_LOOP_501_1_VITIS_LOOP_502_2_fu_210/grp_distributeQueryTile_Pipeline_VITIS_LOOP_501_1_VITIS_LOOP_502_2_fu_210_activity
+INFO: [Wavedata 42-564]   Found protocol instance at /apatb_fsa_stream_split_d_top/AESL_inst_fsa_stream_split_d/grp_run_fu_161/grp_runController_fu_106/grp_runQueryTile_fu_142/distributeQueryTile_U0/grp_distributeQueryTile_Pipeline_VITIS_LOOP_513_3_VITIS_LOOP_518_4_VITIS_LOOP_519_5_fu_222/grp_distributeQueryTile_Pipeline_VITIS_LOOP_513_3_VITIS_LOOP_518_4_VITIS_LOOP_519_5_fu_222_activity
+INFO: [Wavedata 42-564]   Found protocol instance at /apatb_fsa_stream_split_d_top/AESL_inst_fsa_stream_split_d/grp_run_fu_161/grp_runController_fu_106/grp_runQueryTile_fu_142/entry_proc_U0/entry_proc_U0_activity
+INFO: [Wavedata 42-564]   Found protocol instance at /apatb_fsa_stream_split_d_top/AESL_inst_fsa_stream_split_d/grp_run_fu_161/grp_runController_fu_106/grp_runQueryTile_fu_142/gatherQueryTile_U0/gatherQueryTile_U0_activity
+INFO: [Wavedata 42-564]   Found protocol instance at /apatb_fsa_stream_split_d_top/AESL_inst_fsa_stream_split_d/grp_run_fu_161/grp_runController_fu_106/grp_runQueryTile_fu_142/gatherQueryTile_U0/grp_gatherQueryTile_Pipeline_1_fu_142/grp_gatherQueryTile_Pipeline_1_fu_142_activity
+INFO: [Wavedata 42-564]   Found protocol instance at /apatb_fsa_stream_split_d_top/AESL_inst_fsa_stream_split_d/grp_run_fu_161/grp_runController_fu_106/grp_runQueryTile_fu_142/gatherQueryTile_U0/grp_gatherQueryTile_Pipeline_VITIS_LOOP_538_1_VITIS_LOOP_539_2_fu_178/grp_gatherQueryTile_Pipeline_VITIS_LOOP_538_1_VITIS_LOOP_539_2_fu_178_activity
+INFO: [Wavedata 42-564]   Found protocol instance at /apatb_fsa_stream_split_d_top/AESL_inst_fsa_stream_split_d/grp_run_fu_161/grp_runController_fu_106/grp_runQueryTile_fu_142/gatherQueryTile_U0/grp_storeOutputTile_fu_202/grp_storeOutputTile_Pipeline_VITIS_LOOP_76_1_fu_113/grp_storeOutputTile_Pipeline_VITIS_LOOP_76_1_fu_113_activity
+INFO: [Wavedata 42-564]   Found protocol instance at /apatb_fsa_stream_split_d_top/AESL_inst_fsa_stream_split_d/grp_run_fu_161/grp_runController_fu_106/grp_runQueryTile_fu_142/gatherQueryTile_U0/grp_storeOutputTile_fu_202/grp_storeOutputTile_fu_202_activity
+INFO: [Wavedata 42-564]   Found protocol instance at /apatb_fsa_stream_split_d_top/AESL_inst_fsa_stream_split_d/grp_run_fu_161/grp_runController_fu_106/grp_runQueryTile_fu_142/grp_runQueryTile_fu_142_activity
+INFO: [Wavedata 42-564]   Found protocol instance at /apatb_fsa_stream_split_d_top/AESL_inst_fsa_stream_split_d/grp_run_fu_161/grp_runController_fu_106/grp_runQueryTile_fu_142/runQueryBlock_0_U0/grp_reciprocalColumns_fu_465/grp_p_anonymous_namespace_begin_reciprocal_fu_293/grp_p_anonymous_namespace_begin_reciprocal_fu_293_activity
+INFO: [Wavedata 42-564]   Found protocol instance at /apatb_fsa_stream_split_d_top/AESL_inst_fsa_stream_split_d/grp_run_fu_161/grp_runController_fu_106/grp_runQueryTile_fu_142/runQueryBlock_0_U0/grp_reciprocalColumns_fu_465/grp_p_anonymous_namespace_divider_tick_fu_311/grp_p_anonymous_namespace_divider_tick_fu_311_activity
+INFO: [Wavedata 42-564]   Found protocol instance at /apatb_fsa_stream_split_d_top/AESL_inst_fsa_stream_split_d/grp_run_fu_161/grp_runController_fu_106/grp_runQueryTile_fu_142/runQueryBlock_0_U0/grp_reciprocalColumns_fu_465/grp_reciprocalColumns_Pipeline_VITIS_LOOP_369_115_fu_323/grp_reciprocalColumns_Pipeline_VITIS_LOOP_369_115_fu_323_activity
+INFO: [Wavedata 42-564]   Found protocol instance at /apatb_fsa_stream_split_d_top/AESL_inst_fsa_stream_split_d/grp_run_fu_161/grp_runController_fu_106/grp_runQueryTile_fu_142/runQueryBlock_0_U0/grp_reciprocalColumns_fu_465/grp_reciprocalColumns_Pipeline_VITIS_LOOP_369_116_fu_336/grp_reciprocalColumns_Pipeline_VITIS_LOOP_369_116_fu_336_activity
+INFO: [Wavedata 42-564]   Found protocol instance at /apatb_fsa_stream_split_d_top/AESL_inst_fsa_stream_split_d/grp_run_fu_161/grp_runController_fu_106/grp_runQueryTile_fu_142/runQueryBlock_0_U0/grp_reciprocalColumns_fu_465/grp_reciprocalColumns_Pipeline_VITIS_LOOP_369_117_fu_349/grp_reciprocalColumns_Pipeline_VITIS_LOOP_369_117_fu_349_activity
+INFO: [Wavedata 42-564]   Found protocol instance at /apatb_fsa_stream_split_d_top/AESL_inst_fsa_stream_split_d/grp_run_fu_161/grp_runController_fu_106/grp_runQueryTile_fu_142/runQueryBlock_0_U0/grp_reciprocalColumns_fu_465/grp_reciprocalColumns_Pipeline_VITIS_LOOP_369_118_fu_362/grp_reciprocalColumns_Pipeline_VITIS_LOOP_369_118_fu_362_activity
+INFO: [Wavedata 42-564]   Found protocol instance at /apatb_fsa_stream_split_d_top/AESL_inst_fsa_stream_split_d/grp_run_fu_161/grp_runController_fu_106/grp_runQueryTile_fu_142/runQueryBlock_0_U0/grp_reciprocalColumns_fu_465/grp_reciprocalColumns_Pipeline_VITIS_LOOP_369_119_fu_375/grp_reciprocalColumns_Pipeline_VITIS_LOOP_369_119_fu_375_activity
+INFO: [Wavedata 42-564]   Found protocol instance at /apatb_fsa_stream_split_d_top/AESL_inst_fsa_stream_split_d/grp_run_fu_161/grp_runController_fu_106/grp_runQueryTile_fu_142/runQueryBlock_0_U0/grp_reciprocalColumns_fu_465/grp_reciprocalColumns_Pipeline_VITIS_LOOP_369_120_fu_388/grp_reciprocalColumns_Pipeline_VITIS_LOOP_369_120_fu_388_activity
+INFO: [Wavedata 42-564]   Found protocol instance at /apatb_fsa_stream_split_d_top/AESL_inst_fsa_stream_split_d/grp_run_fu_161/grp_runController_fu_106/grp_runQueryTile_fu_142/runQueryBlock_0_U0/grp_reciprocalColumns_fu_465/grp_reciprocalColumns_Pipeline_VITIS_LOOP_369_121_fu_401/grp_reciprocalColumns_Pipeline_VITIS_LOOP_369_121_fu_401_activity
+INFO: [Wavedata 42-564]   Found protocol instance at /apatb_fsa_stream_split_d_top/AESL_inst_fsa_stream_split_d/grp_run_fu_161/grp_runController_fu_106/grp_runQueryTile_fu_142/runQueryBlock_0_U0/grp_reciprocalColumns_fu_465/grp_reciprocalColumns_Pipeline_VITIS_LOOP_369_1_fu_298/grp_reciprocalColumns_Pipeline_VITIS_LOOP_369_1_fu_298_activity
+INFO: [Wavedata 42-564]   Found protocol instance at /apatb_fsa_stream_split_d_top/AESL_inst_fsa_stream_split_d/grp_run_fu_161/grp_runController_fu_106/grp_runQueryTile_fu_142/runQueryBlock_0_U0/grp_reciprocalColumns_fu_465/grp_reciprocalColumns_fu_465_activity
+INFO: [Wavedata 42-564]   Found protocol instance at /apatb_fsa_stream_split_d_top/AESL_inst_fsa_stream_split_d/grp_run_fu_161/grp_runController_fu_106/grp_runQueryTile_fu_142/runQueryBlock_0_U0/grp_runAccumulatorColumns_fu_1048/grp_runAccumulatorColumns_fu_1048_activity
+INFO: [Wavedata 42-564]   Found protocol instance at /apatb_fsa_stream_split_d_top/AESL_inst_fsa_stream_split_d/grp_run_fu_161/grp_runController_fu_106/grp_runQueryTile_fu_142/runQueryBlock_0_U0/grp_runAccumulatorColumns_fu_1048/grp_stageAccumulatorResult_fu_2462/grp_stageAccumulatorResult_fu_2462_activity
+INFO: [Wavedata 42-564]   Found protocol instance at /apatb_fsa_stream_split_d_top/AESL_inst_fsa_stream_split_d/grp_run_fu_161/grp_runController_fu_106/grp_runQueryTile_fu_142/runQueryBlock_0_U0/grp_runQueryBlock_0_Outline_VITIS_LOOP_117_5_fu_388/grp_runPeArray_fu_5762/grp_runPeArray_fu_5762_activity
+INFO: [Wavedata 42-564]   Found protocol instance at /apatb_fsa_stream_split_d_top/AESL_inst_fsa_stream_split_d/grp_run_fu_161/grp_runController_fu_106/grp_runQueryTile_fu_142/runQueryBlock_0_U0/grp_runQueryBlock_0_Outline_VITIS_LOOP_117_5_fu_388/grp_runQueryBlock_0_Outline_VITIS_LOOP_117_5_fu_388_activity
+INFO: [Wavedata 42-564]   Found protocol instance at /apatb_fsa_stream_split_d_top/AESL_inst_fsa_stream_split_d/grp_run_fu_161/grp_runController_fu_106/grp_runQueryTile_fu_142/runQueryBlock_0_U0/grp_runQueryBlock_0_Outline_VITIS_LOOP_117_5_fu_388/grp_runQueryBlock_0_Pipeline_20_fu_4478/grp_runQueryBlock_0_Pipeline_20_fu_4478_activity
+INFO: [Wavedata 42-564]   Found protocol instance at /apatb_fsa_stream_split_d_top/AESL_inst_fsa_stream_split_d/grp_run_fu_161/grp_runController_fu_106/grp_runQueryTile_fu_142/runQueryBlock_0_U0/grp_runQueryBlock_0_Outline_VITIS_LOOP_117_5_fu_388/grp_runQueryBlock_0_Pipeline_23_fu_4610/grp_runQueryBlock_0_Pipeline_23_fu_4610_activity
+INFO: [Wavedata 42-564]   Found protocol instance at /apatb_fsa_stream_split_d_top/AESL_inst_fsa_stream_split_d/grp_run_fu_161/grp_runController_fu_106/grp_runQueryTile_fu_142/runQueryBlock_0_U0/grp_runQueryBlock_0_Outline_VITIS_LOOP_117_5_fu_388/grp_runQueryBlock_0_Pipeline_4_fu_4324/grp_runQueryBlock_0_Pipeline_4_fu_4324_activity
+INFO: [Wavedata 42-564]   Found protocol instance at /apatb_fsa_stream_split_d_top/AESL_inst_fsa_stream_split_d/grp_run_fu_161/grp_runController_fu_106/grp_runQueryTile_fu_142/runQueryBlock_0_U0/grp_runQueryBlock_0_Outline_VITIS_LOOP_117_5_fu_388/grp_runQueryBlock_0_Pipeline_5_fu_4328/grp_runQueryBlock_0_Pipeline_5_fu_4328_activity
+INFO: [Wavedata 42-564]   Found protocol instance at /apatb_fsa_stream_split_d_top/AESL_inst_fsa_stream_split_d/grp_run_fu_161/grp_runController_fu_106/grp_runQueryTile_fu_142/runQueryBlock_0_U0/grp_runQueryBlock_0_Outline_VITIS_LOOP_117_5_fu_388/grp_runQueryBlock_0_Pipeline_6_fu_4332/grp_runQueryBlock_0_Pipeline_6_fu_4332_activity
+INFO: [Wavedata 42-564]   Found protocol instance at /apatb_fsa_stream_split_d_top/AESL_inst_fsa_stream_split_d/grp_run_fu_161/grp_runController_fu_106/grp_runQueryTile_fu_142/runQueryBlock_0_U0/grp_runQueryBlock_0_Outline_VITIS_LOOP_117_5_fu_388/grp_runQueryBlock_0_Pipeline_7_fu_4336/grp_runQueryBlock_0_Pipeline_7_fu_4336_activity
+INFO: [Wavedata 42-564]   Found protocol instance at /apatb_fsa_stream_split_d_top/AESL_inst_fsa_stream_split_d/grp_run_fu_161/grp_runController_fu_106/grp_runQueryTile_fu_142/runQueryBlock_0_U0/grp_runQueryBlock_0_Outline_VITIS_LOOP_117_5_fu_388/grp_runQueryBlock_0_Pipeline_8_fu_4340/grp_runQueryBlock_0_Pipeline_8_fu_4340_activity
+INFO: [Wavedata 42-564]   Found protocol instance at /apatb_fsa_stream_split_d_top/AESL_inst_fsa_stream_split_d/grp_run_fu_161/grp_runController_fu_106/grp_runQueryTile_fu_142/runQueryBlock_0_U0/grp_runQueryBlock_0_Outline_VITIS_LOOP_117_5_fu_388/grp_runQueryBlock_0_Pipeline_VITIS_LOOP_109_1_VITIS_LOOP_110_2_fu_4734/grp_runQueryBlock_0_Pipeline_VITIS_LOOP_109_1_VITIS_LOOP_110_2_fu_4734_activity
+INFO: [Wavedata 42-564]   Found protocol instance at /apatb_fsa_stream_split_d_top/AESL_inst_fsa_stream_split_d/grp_run_fu_161/grp_runController_fu_106/grp_runQueryTile_fu_142/runQueryBlock_0_U0/grp_runQueryBlock_0_Outline_VITIS_LOOP_117_5_fu_388/grp_runQueryBlock_0_Pipeline_VITIS_LOOP_144_6_VITIS_LOOP_145_7_fu_4344/grp_runQueryBlock_0_Pipeline_VITIS_LOOP_144_6_VITIS_LOOP_145_7_fu_4344_activity
+INFO: [Wavedata 42-564]   Found protocol instance at /apatb_fsa_stream_split_d_top/AESL_inst_fsa_stream_split_d/grp_run_fu_161/grp_runController_fu_106/grp_runQueryTile_fu_142/runQueryBlock_0_U0/grp_runQueryBlock_0_Outline_VITIS_LOOP_117_5_fu_388/grp_runQueryBlock_0_Pipeline_VITIS_LOOP_162_1_fu_7312/grp_runQueryBlock_0_Pipeline_VITIS_LOOP_162_1_fu_7312_activity
+INFO: [Wavedata 42-564]   Found protocol instance at /apatb_fsa_stream_split_d_top/AESL_inst_fsa_stream_split_d/grp_run_fu_161/grp_runController_fu_106/grp_runQueryTile_fu_142/runQueryBlock_0_U0/grp_runQueryBlock_0_Outline_VITIS_LOOP_117_5_fu_388/grp_runQueryBlock_0_Pipeline_VITIS_LOOP_190_1210_fu_5125/grp_runQueryBlock_0_Pipeline_VITIS_LOOP_190_1210_fu_5125_activity
+INFO: [Wavedata 42-564]   Found protocol instance at /apatb_fsa_stream_split_d_top/AESL_inst_fsa_stream_split_d/grp_run_fu_161/grp_runController_fu_106/grp_runQueryTile_fu_142/runQueryBlock_0_U0/grp_runQueryBlock_0_Outline_VITIS_LOOP_117_5_fu_388/grp_runQueryBlock_0_Pipeline_VITIS_LOOP_190_1211_fu_5163/grp_runQueryBlock_0_Pipeline_VITIS_LOOP_190_1211_fu_5163_activity
+INFO: [Wavedata 42-564]   Found protocol instance at /apatb_fsa_stream_split_d_top/AESL_inst_fsa_stream_split_d/grp_run_fu_161/grp_runController_fu_106/grp_runQueryTile_fu_142/runQueryBlock_0_U0/grp_runQueryBlock_0_Outline_VITIS_LOOP_117_5_fu_388/grp_runQueryBlock_0_Pipeline_VITIS_LOOP_190_1212_fu_5201/grp_runQueryBlock_0_Pipeline_VITIS_LOOP_190_1212_fu_5201_activity
+INFO: [Wavedata 42-564]   Found protocol instance at /apatb_fsa_stream_split_d_top/AESL_inst_fsa_stream_split_d/grp_run_fu_161/grp_runController_fu_106/grp_runQueryTile_fu_142/runQueryBlock_0_U0/grp_runQueryBlock_0_Outline_VITIS_LOOP_117_5_fu_388/grp_runQueryBlock_0_Pipeline_VITIS_LOOP_190_1213_fu_5239/grp_runQueryBlock_0_Pipeline_VITIS_LOOP_190_1213_fu_5239_activity
+INFO: [Wavedata 42-564]   Found protocol instance at /apatb_fsa_stream_split_d_top/AESL_inst_fsa_stream_split_d/grp_run_fu_161/grp_runController_fu_106/grp_runQueryTile_fu_142/runQueryBlock_0_U0/grp_runQueryBlock_0_Outline_VITIS_LOOP_117_5_fu_388/grp_runQueryBlock_0_Pipeline_VITIS_LOOP_190_1214_fu_5277/grp_runQueryBlock_0_Pipeline_VITIS_LOOP_190_1214_fu_5277_activity
+INFO: [Wavedata 42-564]   Found protocol instance at /apatb_fsa_stream_split_d_top/AESL_inst_fsa_stream_split_d/grp_run_fu_161/grp_runController_fu_106/grp_runQueryTile_fu_142/runQueryBlock_0_U0/grp_runQueryBlock_0_Outline_VITIS_LOOP_117_5_fu_388/grp_runQueryBlock_0_Pipeline_VITIS_LOOP_190_128_fu_5049/grp_runQueryBlock_0_Pipeline_VITIS_LOOP_190_128_fu_5049_activity
+INFO: [Wavedata 42-564]   Found protocol instance at /apatb_fsa_stream_split_d_top/AESL_inst_fsa_stream_split_d/grp_run_fu_161/grp_runController_fu_106/grp_runQueryTile_fu_142/runQueryBlock_0_U0/grp_runQueryBlock_0_Outline_VITIS_LOOP_117_5_fu_388/grp_runQueryBlock_0_Pipeline_VITIS_LOOP_190_129_fu_5087/grp_runQueryBlock_0_Pipeline_VITIS_LOOP_190_129_fu_5087_activity
+INFO: [Wavedata 42-564]   Found protocol instance at /apatb_fsa_stream_split_d_top/AESL_inst_fsa_stream_split_d/grp_run_fu_161/grp_runController_fu_106/grp_runQueryTile_fu_142/runQueryBlock_0_U0/grp_runQueryBlock_0_Outline_VITIS_LOOP_117_5_fu_388/grp_runQueryBlock_0_Pipeline_VITIS_LOOP_190_12_fu_5011/grp_runQueryBlock_0_Pipeline_VITIS_LOOP_190_12_fu_5011_activity
+INFO: [Wavedata 42-564]   Found protocol instance at /apatb_fsa_stream_split_d_top/AESL_inst_fsa_stream_split_d/grp_run_fu_161/grp_runController_fu_106/grp_runQueryTile_fu_142/runQueryBlock_0_U0/grp_runQueryBlock_0_Outline_VITIS_LOOP_117_5_fu_388/grp_runQueryBlock_0_Pipeline_VITIS_LOOP_242_15_fu_5315/grp_cvtAtoE_fu_3944/grp_cvtAtoE_fu_3944_activity
+INFO: [Wavedata 42-564]   Found protocol instance at /apatb_fsa_stream_split_d_top/AESL_inst_fsa_stream_split_d/grp_run_fu_161/grp_runController_fu_106/grp_runQueryTile_fu_142/runQueryBlock_0_U0/grp_runQueryBlock_0_Outline_VITIS_LOOP_117_5_fu_388/grp_runQueryBlock_0_Pipeline_VITIS_LOOP_242_15_fu_5315/grp_cvtAtoE_fu_3950/grp_cvtAtoE_fu_3950_activity
+INFO: [Wavedata 42-564]   Found protocol instance at /apatb_fsa_stream_split_d_top/AESL_inst_fsa_stream_split_d/grp_run_fu_161/grp_runController_fu_106/grp_runQueryTile_fu_142/runQueryBlock_0_U0/grp_runQueryBlock_0_Outline_VITIS_LOOP_117_5_fu_388/grp_runQueryBlock_0_Pipeline_VITIS_LOOP_242_15_fu_5315/grp_cvtAtoE_fu_3956/grp_cvtAtoE_fu_3956_activity
+INFO: [Wavedata 42-564]   Found protocol instance at /apatb_fsa_stream_split_d_top/AESL_inst_fsa_stream_split_d/grp_run_fu_161/grp_runController_fu_106/grp_runQueryTile_fu_142/runQueryBlock_0_U0/grp_runQueryBlock_0_Outline_VITIS_LOOP_117_5_fu_388/grp_runQueryBlock_0_Pipeline_VITIS_LOOP_242_15_fu_5315/grp_cvtAtoE_fu_3962/grp_cvtAtoE_fu_3962_activity
+INFO: [Wavedata 42-564]   Found protocol instance at /apatb_fsa_stream_split_d_top/AESL_inst_fsa_stream_split_d/grp_run_fu_161/grp_runController_fu_106/grp_runQueryTile_fu_142/runQueryBlock_0_U0/grp_runQueryBlock_0_Outline_VITIS_LOOP_117_5_fu_388/grp_runQueryBlock_0_Pipeline_VITIS_LOOP_242_15_fu_5315/grp_cvtAtoE_fu_3968/grp_cvtAtoE_fu_3968_activity
+INFO: [Wavedata 42-564]   Found protocol instance at /apatb_fsa_stream_split_d_top/AESL_inst_fsa_stream_split_d/grp_run_fu_161/grp_runController_fu_106/grp_runQueryTile_fu_142/runQueryBlock_0_U0/grp_runQueryBlock_0_Outline_VITIS_LOOP_117_5_fu_388/grp_runQueryBlock_0_Pipeline_VITIS_LOOP_242_15_fu_5315/grp_cvtAtoE_fu_3974/grp_cvtAtoE_fu_3974_activity
+INFO: [Wavedata 42-564]   Found protocol instance at /apatb_fsa_stream_split_d_top/AESL_inst_fsa_stream_split_d/grp_run_fu_161/grp_runController_fu_106/grp_runQueryTile_fu_142/runQueryBlock_0_U0/grp_runQueryBlock_0_Outline_VITIS_LOOP_117_5_fu_388/grp_runQueryBlock_0_Pipeline_VITIS_LOOP_242_15_fu_5315/grp_cvtAtoE_fu_3980/grp_cvtAtoE_fu_3980_activity
+INFO: [Wavedata 42-564]   Found protocol instance at /apatb_fsa_stream_split_d_top/AESL_inst_fsa_stream_split_d/grp_run_fu_161/grp_runController_fu_106/grp_runQueryTile_fu_142/runQueryBlock_0_U0/grp_runQueryBlock_0_Outline_VITIS_LOOP_117_5_fu_388/grp_runQueryBlock_0_Pipeline_VITIS_LOOP_242_15_fu_5315/grp_cvtAtoE_fu_3986/grp_cvtAtoE_fu_3986_activity
+INFO: [Wavedata 42-564]   Found protocol instance at /apatb_fsa_stream_split_d_top/AESL_inst_fsa_stream_split_d/grp_run_fu_161/grp_runController_fu_106/grp_runQueryTile_fu_142/runQueryBlock_0_U0/grp_runQueryBlock_0_Outline_VITIS_LOOP_117_5_fu_388/grp_runQueryBlock_0_Pipeline_VITIS_LOOP_242_15_fu_5315/grp_runQueryBlock_0_Pipeline_VITIS_LOOP_242_15_fu_5315_activity
+INFO: [Wavedata 42-564]   Found protocol instance at /apatb_fsa_stream_split_d_top/AESL_inst_fsa_stream_split_d/grp_run_fu_161/grp_runController_fu_106/grp_runQueryTile_fu_142/runQueryBlock_0_U0/grp_runQueryBlock_0_Outline_VITIS_LOOP_117_5_fu_388/grp_runQueryBlock_0_Pipeline_VITIS_LOOP_300_25_fu_6536/grp_runQueryBlock_0_Pipeline_VITIS_LOOP_300_25_fu_6536_activity
+INFO: [Wavedata 42-564]   Found protocol instance at /apatb_fsa_stream_split_d_top/AESL_inst_fsa_stream_split_d/grp_run_fu_161/grp_runController_fu_106/grp_runQueryTile_fu_142/runQueryBlock_0_U0/grp_runQueryBlock_0_Outline_VITIS_LOOP_117_5_fu_388/grp_runQueryBlock_0_Pipeline_VITIS_LOOP_373_33_fu_7452/grp_runQueryBlock_0_Pipeline_VITIS_LOOP_373_33_fu_7452_activity
+INFO: [Wavedata 42-564]   Found protocol instance at /apatb_fsa_stream_split_d_top/AESL_inst_fsa_stream_split_d/grp_run_fu_161/grp_runController_fu_106/grp_runQueryTile_fu_142/runQueryBlock_0_U0/grp_runQueryBlock_0_Pipeline_25_fu_376/grp_runQueryBlock_0_Pipeline_25_fu_376_activity
+INFO: [Wavedata 42-564]   Found protocol instance at /apatb_fsa_stream_split_d_top/AESL_inst_fsa_stream_split_d/grp_run_fu_161/grp_runController_fu_106/grp_runQueryTile_fu_142/runQueryBlock_0_U0/grp_runQueryBlock_0_Pipeline_2_fu_364/grp_runQueryBlock_0_Pipeline_2_fu_364_activity
+INFO: [Wavedata 42-564]   Found protocol instance at /apatb_fsa_stream_split_d_top/AESL_inst_fsa_stream_split_d/grp_run_fu_161/grp_runController_fu_106/grp_runQueryTile_fu_142/runQueryBlock_0_U0/grp_runQueryBlock_0_Pipeline_VITIS_LOOP_463_41_fu_477/grp_runQueryBlock_0_Pipeline_VITIS_LOOP_463_41_fu_477_activity
+INFO: [Wavedata 42-564]   Found protocol instance at /apatb_fsa_stream_split_d_top/AESL_inst_fsa_stream_split_d/grp_run_fu_161/grp_runController_fu_106/grp_runQueryTile_fu_142/runQueryBlock_0_U0/grp_runQueryBlock_0_Pipeline_VITIS_LOOP_486_44_VITIS_LOOP_487_45_fu_509/grp_runQueryBlock_0_Pipeline_VITIS_LOOP_486_44_VITIS_LOOP_487_45_fu_509_activity
+INFO: [Wavedata 42-564]   Found protocol instance at /apatb_fsa_stream_split_d_top/AESL_inst_fsa_stream_split_d/grp_run_fu_161/grp_runController_fu_106/grp_runQueryTile_fu_142/runQueryBlock_0_U0/grp_runQueryBlock_0_Pipeline_VITIS_LOOP_90_1_VITIS_LOOP_91_2_fu_326/grp_runQueryBlock_0_Pipeline_VITIS_LOOP_90_1_VITIS_LOOP_91_2_fu_326_activity
+INFO: [Wavedata 42-564]   Found protocol instance at /apatb_fsa_stream_split_d_top/AESL_inst_fsa_stream_split_d/grp_run_fu_161/grp_runController_fu_106/grp_runQueryTile_fu_142/runQueryBlock_0_U0/runQueryBlock_0_U0_activity
+INFO: [Wavedata 42-564]   Found protocol instance at /apatb_fsa_stream_split_d_top/AESL_inst_fsa_stream_split_d/grp_run_fu_161/grp_runController_fu_106/grp_runQueryTile_fu_142/runQueryBlock_1_U0/grp_reciprocalColumns_fu_473/grp_p_anonymous_namespace_begin_reciprocal_fu_293/grp_p_anonymous_namespace_begin_reciprocal_fu_293_activity
+INFO: [Wavedata 42-564]   Found protocol instance at /apatb_fsa_stream_split_d_top/AESL_inst_fsa_stream_split_d/grp_run_fu_161/grp_runController_fu_106/grp_runQueryTile_fu_142/runQueryBlock_1_U0/grp_reciprocalColumns_fu_473/grp_p_anonymous_namespace_divider_tick_fu_311/grp_p_anonymous_namespace_divider_tick_fu_311_activity
+INFO: [Wavedata 42-564]   Found protocol instance at /apatb_fsa_stream_split_d_top/AESL_inst_fsa_stream_split_d/grp_run_fu_161/grp_runController_fu_106/grp_runQueryTile_fu_142/runQueryBlock_1_U0/grp_reciprocalColumns_fu_473/grp_reciprocalColumns_Pipeline_VITIS_LOOP_369_115_fu_323/grp_reciprocalColumns_Pipeline_VITIS_LOOP_369_115_fu_323_activity
+INFO: [Wavedata 42-564]   Found protocol instance at /apatb_fsa_stream_split_d_top/AESL_inst_fsa_stream_split_d/grp_run_fu_161/grp_runController_fu_106/grp_runQueryTile_fu_142/runQueryBlock_1_U0/grp_reciprocalColumns_fu_473/grp_reciprocalColumns_Pipeline_VITIS_LOOP_369_116_fu_336/grp_reciprocalColumns_Pipeline_VITIS_LOOP_369_116_fu_336_activity
+INFO: [Wavedata 42-564]   Found protocol instance at /apatb_fsa_stream_split_d_top/AESL_inst_fsa_stream_split_d/grp_run_fu_161/grp_runController_fu_106/grp_runQueryTile_fu_142/runQueryBlock_1_U0/grp_reciprocalColumns_fu_473/grp_reciprocalColumns_Pipeline_VITIS_LOOP_369_117_fu_349/grp_reciprocalColumns_Pipeline_VITIS_LOOP_369_117_fu_349_activity
+INFO: [Wavedata 42-564]   Found protocol instance at /apatb_fsa_stream_split_d_top/AESL_inst_fsa_stream_split_d/grp_run_fu_161/grp_runController_fu_106/grp_runQueryTile_fu_142/runQueryBlock_1_U0/grp_reciprocalColumns_fu_473/grp_reciprocalColumns_Pipeline_VITIS_LOOP_369_118_fu_362/grp_reciprocalColumns_Pipeline_VITIS_LOOP_369_118_fu_362_activity
+INFO: [Wavedata 42-564]   Found protocol instance at /apatb_fsa_stream_split_d_top/AESL_inst_fsa_stream_split_d/grp_run_fu_161/grp_runController_fu_106/grp_runQueryTile_fu_142/runQueryBlock_1_U0/grp_reciprocalColumns_fu_473/grp_reciprocalColumns_Pipeline_VITIS_LOOP_369_119_fu_375/grp_reciprocalColumns_Pipeline_VITIS_LOOP_369_119_fu_375_activity
+INFO: [Wavedata 42-564]   Found protocol instance at /apatb_fsa_stream_split_d_top/AESL_inst_fsa_stream_split_d/grp_run_fu_161/grp_runController_fu_106/grp_runQueryTile_fu_142/runQueryBlock_1_U0/grp_reciprocalColumns_fu_473/grp_reciprocalColumns_Pipeline_VITIS_LOOP_369_120_fu_388/grp_reciprocalColumns_Pipeline_VITIS_LOOP_369_120_fu_388_activity
+INFO: [Wavedata 42-564]   Found protocol instance at /apatb_fsa_stream_split_d_top/AESL_inst_fsa_stream_split_d/grp_run_fu_161/grp_runController_fu_106/grp_runQueryTile_fu_142/runQueryBlock_1_U0/grp_reciprocalColumns_fu_473/grp_reciprocalColumns_Pipeline_VITIS_LOOP_369_121_fu_401/grp_reciprocalColumns_Pipeline_VITIS_LOOP_369_121_fu_401_activity
+INFO: [Wavedata 42-564]   Found protocol instance at /apatb_fsa_stream_split_d_top/AESL_inst_fsa_stream_split_d/grp_run_fu_161/grp_runController_fu_106/grp_runQueryTile_fu_142/runQueryBlock_1_U0/grp_reciprocalColumns_fu_473/grp_reciprocalColumns_Pipeline_VITIS_LOOP_369_1_fu_298/grp_reciprocalColumns_Pipeline_VITIS_LOOP_369_1_fu_298_activity
+INFO: [Wavedata 42-564]   Found protocol instance at /apatb_fsa_stream_split_d_top/AESL_inst_fsa_stream_split_d/grp_run_fu_161/grp_runController_fu_106/grp_runQueryTile_fu_142/runQueryBlock_1_U0/grp_reciprocalColumns_fu_473/grp_reciprocalColumns_fu_473_activity
+INFO: [Wavedata 42-564]   Found protocol instance at /apatb_fsa_stream_split_d_top/AESL_inst_fsa_stream_split_d/grp_run_fu_161/grp_runController_fu_106/grp_runQueryTile_fu_142/runQueryBlock_1_U0/grp_runAccumulatorColumns_fu_1091/grp_runAccumulatorColumns_fu_1091_activity
+INFO: [Wavedata 42-564]   Found protocol instance at /apatb_fsa_stream_split_d_top/AESL_inst_fsa_stream_split_d/grp_run_fu_161/grp_runController_fu_106/grp_runQueryTile_fu_142/runQueryBlock_1_U0/grp_runAccumulatorColumns_fu_1091/grp_stageAccumulatorResult_fu_2462/grp_stageAccumulatorResult_fu_2462_activity
+INFO: [Wavedata 42-564]   Found protocol instance at /apatb_fsa_stream_split_d_top/AESL_inst_fsa_stream_split_d/grp_run_fu_161/grp_runController_fu_106/grp_runQueryTile_fu_142/runQueryBlock_1_U0/grp_runQueryBlock_1_Outline_VITIS_LOOP_117_5_fu_396/grp_runPeArray_fu_5762/grp_runPeArray_fu_5762_activity
+INFO: [Wavedata 42-564]   Found protocol instance at /apatb_fsa_stream_split_d_top/AESL_inst_fsa_stream_split_d/grp_run_fu_161/grp_runController_fu_106/grp_runQueryTile_fu_142/runQueryBlock_1_U0/grp_runQueryBlock_1_Outline_VITIS_LOOP_117_5_fu_396/grp_runQueryBlock_1_Outline_VITIS_LOOP_117_5_fu_396_activity
+INFO: [Wavedata 42-564]   Found protocol instance at /apatb_fsa_stream_split_d_top/AESL_inst_fsa_stream_split_d/grp_run_fu_161/grp_runController_fu_106/grp_runQueryTile_fu_142/runQueryBlock_1_U0/grp_runQueryBlock_1_Outline_VITIS_LOOP_117_5_fu_396/grp_runQueryBlock_1_Pipeline_20_fu_4478/grp_runQueryBlock_1_Pipeline_20_fu_4478_activity
+INFO: [Wavedata 42-564]   Found protocol instance at /apatb_fsa_stream_split_d_top/AESL_inst_fsa_stream_split_d/grp_run_fu_161/grp_runController_fu_106/grp_runQueryTile_fu_142/runQueryBlock_1_U0/grp_runQueryBlock_1_Outline_VITIS_LOOP_117_5_fu_396/grp_runQueryBlock_1_Pipeline_23_fu_4610/grp_runQueryBlock_1_Pipeline_23_fu_4610_activity
+INFO: [Wavedata 42-564]   Found protocol instance at /apatb_fsa_stream_split_d_top/AESL_inst_fsa_stream_split_d/grp_run_fu_161/grp_runController_fu_106/grp_runQueryTile_fu_142/runQueryBlock_1_U0/grp_runQueryBlock_1_Outline_VITIS_LOOP_117_5_fu_396/grp_runQueryBlock_1_Pipeline_4_fu_4324/grp_runQueryBlock_1_Pipeline_4_fu_4324_activity
+INFO: [Wavedata 42-564]   Found protocol instance at /apatb_fsa_stream_split_d_top/AESL_inst_fsa_stream_split_d/grp_run_fu_161/grp_runController_fu_106/grp_runQueryTile_fu_142/runQueryBlock_1_U0/grp_runQueryBlock_1_Outline_VITIS_LOOP_117_5_fu_396/grp_runQueryBlock_1_Pipeline_5_fu_4328/grp_runQueryBlock_1_Pipeline_5_fu_4328_activity
+INFO: [Wavedata 42-564]   Found protocol instance at /apatb_fsa_stream_split_d_top/AESL_inst_fsa_stream_split_d/grp_run_fu_161/grp_runController_fu_106/grp_runQueryTile_fu_142/runQueryBlock_1_U0/grp_runQueryBlock_1_Outline_VITIS_LOOP_117_5_fu_396/grp_runQueryBlock_1_Pipeline_6_fu_4332/grp_runQueryBlock_1_Pipeline_6_fu_4332_activity
+INFO: [Wavedata 42-564]   Found protocol instance at /apatb_fsa_stream_split_d_top/AESL_inst_fsa_stream_split_d/grp_run_fu_161/grp_runController_fu_106/grp_runQueryTile_fu_142/runQueryBlock_1_U0/grp_runQueryBlock_1_Outline_VITIS_LOOP_117_5_fu_396/grp_runQueryBlock_1_Pipeline_7_fu_4336/grp_runQueryBlock_1_Pipeline_7_fu_4336_activity
+INFO: [Wavedata 42-564]   Found protocol instance at /apatb_fsa_stream_split_d_top/AESL_inst_fsa_stream_split_d/grp_run_fu_161/grp_runController_fu_106/grp_runQueryTile_fu_142/runQueryBlock_1_U0/grp_runQueryBlock_1_Outline_VITIS_LOOP_117_5_fu_396/grp_runQueryBlock_1_Pipeline_8_fu_4340/grp_runQueryBlock_1_Pipeline_8_fu_4340_activity
+INFO: [Wavedata 42-564]   Found protocol instance at /apatb_fsa_stream_split_d_top/AESL_inst_fsa_stream_split_d/grp_run_fu_161/grp_runController_fu_106/grp_runQueryTile_fu_142/runQueryBlock_1_U0/grp_runQueryBlock_1_Outline_VITIS_LOOP_117_5_fu_396/grp_runQueryBlock_1_Pipeline_VITIS_LOOP_109_1_VITIS_LOOP_110_2_fu_4734/grp_runQueryBlock_1_Pipeline_VITIS_LOOP_109_1_VITIS_LOOP_110_2_fu_4734_activity
+INFO: [Wavedata 42-564]   Found protocol instance at /apatb_fsa_stream_split_d_top/AESL_inst_fsa_stream_split_d/grp_run_fu_161/grp_runController_fu_106/grp_runQueryTile_fu_142/runQueryBlock_1_U0/grp_runQueryBlock_1_Outline_VITIS_LOOP_117_5_fu_396/grp_runQueryBlock_1_Pipeline_VITIS_LOOP_144_6_VITIS_LOOP_145_7_fu_4344/grp_runQueryBlock_1_Pipeline_VITIS_LOOP_144_6_VITIS_LOOP_145_7_fu_4344_activity
+INFO: [Wavedata 42-564]   Found protocol instance at /apatb_fsa_stream_split_d_top/AESL_inst_fsa_stream_split_d/grp_run_fu_161/grp_runController_fu_106/grp_runQueryTile_fu_142/runQueryBlock_1_U0/grp_runQueryBlock_1_Outline_VITIS_LOOP_117_5_fu_396/grp_runQueryBlock_1_Pipeline_VITIS_LOOP_162_1_fu_7312/grp_runQueryBlock_1_Pipeline_VITIS_LOOP_162_1_fu_7312_activity
+INFO: [Wavedata 42-564]   Found protocol instance at /apatb_fsa_stream_split_d_top/AESL_inst_fsa_stream_split_d/grp_run_fu_161/grp_runController_fu_106/grp_runQueryTile_fu_142/runQueryBlock_1_U0/grp_runQueryBlock_1_Outline_VITIS_LOOP_117_5_fu_396/grp_runQueryBlock_1_Pipeline_VITIS_LOOP_190_121_fu_5049/grp_runQueryBlock_1_Pipeline_VITIS_LOOP_190_121_fu_5049_activity
+INFO: [Wavedata 42-564]   Found protocol instance at /apatb_fsa_stream_split_d_top/AESL_inst_fsa_stream_split_d/grp_run_fu_161/grp_runController_fu_106/grp_runQueryTile_fu_142/runQueryBlock_1_U0/grp_runQueryBlock_1_Outline_VITIS_LOOP_117_5_fu_396/grp_runQueryBlock_1_Pipeline_VITIS_LOOP_190_122_fu_5087/grp_runQueryBlock_1_Pipeline_VITIS_LOOP_190_122_fu_5087_activity
+INFO: [Wavedata 42-564]   Found protocol instance at /apatb_fsa_stream_split_d_top/AESL_inst_fsa_stream_split_d/grp_run_fu_161/grp_runController_fu_106/grp_runQueryTile_fu_142/runQueryBlock_1_U0/grp_runQueryBlock_1_Outline_VITIS_LOOP_117_5_fu_396/grp_runQueryBlock_1_Pipeline_VITIS_LOOP_190_123_fu_5125/grp_runQueryBlock_1_Pipeline_VITIS_LOOP_190_123_fu_5125_activity
+INFO: [Wavedata 42-564]   Found protocol instance at /apatb_fsa_stream_split_d_top/AESL_inst_fsa_stream_split_d/grp_run_fu_161/grp_runController_fu_106/grp_runQueryTile_fu_142/runQueryBlock_1_U0/grp_runQueryBlock_1_Outline_VITIS_LOOP_117_5_fu_396/grp_runQueryBlock_1_Pipeline_VITIS_LOOP_190_124_fu_5163/grp_runQueryBlock_1_Pipeline_VITIS_LOOP_190_124_fu_5163_activity
+INFO: [Wavedata 42-564]   Found protocol instance at /apatb_fsa_stream_split_d_top/AESL_inst_fsa_stream_split_d/grp_run_fu_161/grp_runController_fu_106/grp_runQueryTile_fu_142/runQueryBlock_1_U0/grp_runQueryBlock_1_Outline_VITIS_LOOP_117_5_fu_396/grp_runQueryBlock_1_Pipeline_VITIS_LOOP_190_125_fu_5201/grp_runQueryBlock_1_Pipeline_VITIS_LOOP_190_125_fu_5201_activity
+INFO: [Wavedata 42-564]   Found protocol instance at /apatb_fsa_stream_split_d_top/AESL_inst_fsa_stream_split_d/grp_run_fu_161/grp_runController_fu_106/grp_runQueryTile_fu_142/runQueryBlock_1_U0/grp_runQueryBlock_1_Outline_VITIS_LOOP_117_5_fu_396/grp_runQueryBlock_1_Pipeline_VITIS_LOOP_190_126_fu_5239/grp_runQueryBlock_1_Pipeline_VITIS_LOOP_190_126_fu_5239_activity
+INFO: [Wavedata 42-564]   Found protocol instance at /apatb_fsa_stream_split_d_top/AESL_inst_fsa_stream_split_d/grp_run_fu_161/grp_runController_fu_106/grp_runQueryTile_fu_142/runQueryBlock_1_U0/grp_runQueryBlock_1_Outline_VITIS_LOOP_117_5_fu_396/grp_runQueryBlock_1_Pipeline_VITIS_LOOP_190_127_fu_5277/grp_runQueryBlock_1_Pipeline_VITIS_LOOP_190_127_fu_5277_activity
+INFO: [Wavedata 42-564]   Found protocol instance at /apatb_fsa_stream_split_d_top/AESL_inst_fsa_stream_split_d/grp_run_fu_161/grp_runController_fu_106/grp_runQueryTile_fu_142/runQueryBlock_1_U0/grp_runQueryBlock_1_Outline_VITIS_LOOP_117_5_fu_396/grp_runQueryBlock_1_Pipeline_VITIS_LOOP_190_12_fu_5011/grp_runQueryBlock_1_Pipeline_VITIS_LOOP_190_12_fu_5011_activity
+INFO: [Wavedata 42-564]   Found protocol instance at /apatb_fsa_stream_split_d_top/AESL_inst_fsa_stream_split_d/grp_run_fu_161/grp_runController_fu_106/grp_runQueryTile_fu_142/runQueryBlock_1_U0/grp_runQueryBlock_1_Outline_VITIS_LOOP_117_5_fu_396/grp_runQueryBlock_1_Pipeline_VITIS_LOOP_242_15_fu_5315/grp_cvtAtoE_fu_3944/grp_cvtAtoE_fu_3944_activity
+INFO: [Wavedata 42-564]   Found protocol instance at /apatb_fsa_stream_split_d_top/AESL_inst_fsa_stream_split_d/grp_run_fu_161/grp_runController_fu_106/grp_runQueryTile_fu_142/runQueryBlock_1_U0/grp_runQueryBlock_1_Outline_VITIS_LOOP_117_5_fu_396/grp_runQueryBlock_1_Pipeline_VITIS_LOOP_242_15_fu_5315/grp_cvtAtoE_fu_3950/grp_cvtAtoE_fu_3950_activity
+INFO: [Wavedata 42-564]   Found protocol instance at /apatb_fsa_stream_split_d_top/AESL_inst_fsa_stream_split_d/grp_run_fu_161/grp_runController_fu_106/grp_runQueryTile_fu_142/runQueryBlock_1_U0/grp_runQueryBlock_1_Outline_VITIS_LOOP_117_5_fu_396/grp_runQueryBlock_1_Pipeline_VITIS_LOOP_242_15_fu_5315/grp_cvtAtoE_fu_3956/grp_cvtAtoE_fu_3956_activity
+INFO: [Wavedata 42-564]   Found protocol instance at /apatb_fsa_stream_split_d_top/AESL_inst_fsa_stream_split_d/grp_run_fu_161/grp_runController_fu_106/grp_runQueryTile_fu_142/runQueryBlock_1_U0/grp_runQueryBlock_1_Outline_VITIS_LOOP_117_5_fu_396/grp_runQueryBlock_1_Pipeline_VITIS_LOOP_242_15_fu_5315/grp_cvtAtoE_fu_3962/grp_cvtAtoE_fu_3962_activity
+INFO: [Wavedata 42-564]   Found protocol instance at /apatb_fsa_stream_split_d_top/AESL_inst_fsa_stream_split_d/grp_run_fu_161/grp_runController_fu_106/grp_runQueryTile_fu_142/runQueryBlock_1_U0/grp_runQueryBlock_1_Outline_VITIS_LOOP_117_5_fu_396/grp_runQueryBlock_1_Pipeline_VITIS_LOOP_242_15_fu_5315/grp_cvtAtoE_fu_3968/grp_cvtAtoE_fu_3968_activity
+INFO: [Common 17-14] Message 'Wavedata 42-564' appears 100 times and further instances of the messages will be disabled. Use the Tcl command set_msg_config to change the current settings.
+Time resolution is 1 ps
+open_wave_config fsa_stream_split_d_dataflow_ana.wcfg
+WARNING: Simulation object /apatb_fsa_stream_split_d_top/AESL_inst_fsa_stream_split_d/grp_run_fu_161/grp_runController_fu_106/grp_runQueryTile_fu_142/runQueryBlock_0_U0/fsa_anonymous_namespace_ACC_EXP2_PWL_SLOPE_BITS_address0 was not found in the design.
+WARNING: Simulation object /apatb_fsa_stream_split_d_top/AESL_inst_fsa_stream_split_d/grp_run_fu_161/grp_runController_fu_106/grp_runQueryTile_fu_142/runQueryBlock_0_U0/fsa_anonymous_namespace_ACC_EXP2_PWL_SLOPE_BITS_q0 was not found in the design.
+WARNING: Simulation object /apatb_fsa_stream_split_d_top/AESL_inst_fsa_stream_split_d/grp_run_fu_161/grp_runController_fu_106/grp_runQueryTile_fu_142/runQueryBlock_0_U0/fsa_anonymous_namespace_ACC_EXP2_PWL_SLOPE_BITS_ce0 was not found in the design.
+WARNING: Simulation object /apatb_fsa_stream_split_d_top/AESL_inst_fsa_stream_split_d/grp_run_fu_161/grp_runController_fu_106/grp_runQueryTile_fu_142/runQueryBlock_0_U0/fsa_anonymous_namespace_ACC_EXP2_PWL_INTERCEPT_BITS_address0 was not found in the design.
+WARNING: Simulation object /apatb_fsa_stream_split_d_top/AESL_inst_fsa_stream_split_d/grp_run_fu_161/grp_runController_fu_106/grp_runQueryTile_fu_142/runQueryBlock_0_U0/fsa_anonymous_namespace_ACC_EXP2_PWL_INTERCEPT_BITS_q0 was not found in the design.
+WARNING: Simulation object /apatb_fsa_stream_split_d_top/AESL_inst_fsa_stream_split_d/grp_run_fu_161/grp_runController_fu_106/grp_runQueryTile_fu_142/runQueryBlock_0_U0/fsa_anonymous_namespace_ACC_EXP2_PWL_INTERCEPT_BITS_ce0 was not found in the design.
+WARNING: Simulation object /apatb_fsa_stream_split_d_top/AESL_inst_fsa_stream_split_d/grp_run_fu_161/grp_runController_fu_106/grp_runQueryTile_fu_142/runQueryBlock_0_U0/fsa_split_d_detail_EXP2_SLOPES_address0 was not found in the design.
+WARNING: Simulation object /apatb_fsa_stream_split_d_top/AESL_inst_fsa_stream_split_d/grp_run_fu_161/grp_runController_fu_106/grp_runQueryTile_fu_142/runQueryBlock_0_U0/fsa_split_d_detail_EXP2_SLOPES_q0 was not found in the design.
+WARNING: Simulation object /apatb_fsa_stream_split_d_top/AESL_inst_fsa_stream_split_d/grp_run_fu_161/grp_runController_fu_106/grp_runQueryTile_fu_142/runQueryBlock_0_U0/fsa_split_d_detail_EXP2_SLOPES_ce0 was not found in the design.
+WARNING: Simulation object /apatb_fsa_stream_split_d_top/AESL_inst_fsa_stream_split_d/grp_run_fu_161/grp_runController_fu_106/grp_runQueryTile_fu_142/runQueryBlock_0_U0/fsa_anonymous_namespace_EXP2_PWL_INTERCEPT_BITS_address0 was not found in the design.
+WARNING: Simulation object /apatb_fsa_stream_split_d_top/AESL_inst_fsa_stream_split_d/grp_run_fu_161/grp_runController_fu_106/grp_runQueryTile_fu_142/runQueryBlock_0_U0/fsa_anonymous_namespace_EXP2_PWL_INTERCEPT_BITS_q0 was not found in the design.
+WARNING: Simulation object /apatb_fsa_stream_split_d_top/AESL_inst_fsa_stream_split_d/grp_run_fu_161/grp_runController_fu_106/grp_runQueryTile_fu_142/runQueryBlock_0_U0/fsa_anonymous_namespace_EXP2_PWL_INTERCEPT_BITS_ce0 was not found in the design.
+WARNING: Simulation object /apatb_fsa_stream_split_d_top/AESL_inst_fsa_stream_split_d/grp_run_fu_161/grp_runController_fu_106/grp_runQueryTile_fu_142/runQueryBlock_1_U0/fsa_anonymous_namespace_ACC_EXP2_PWL_SLOPE_BITS_address0 was not found in the design.
+WARNING: Simulation object /apatb_fsa_stream_split_d_top/AESL_inst_fsa_stream_split_d/grp_run_fu_161/grp_runController_fu_106/grp_runQueryTile_fu_142/runQueryBlock_1_U0/fsa_anonymous_namespace_ACC_EXP2_PWL_SLOPE_BITS_q0 was not found in the design.
+WARNING: Simulation object /apatb_fsa_stream_split_d_top/AESL_inst_fsa_stream_split_d/grp_run_fu_161/grp_runController_fu_106/grp_runQueryTile_fu_142/runQueryBlock_1_U0/fsa_anonymous_namespace_ACC_EXP2_PWL_SLOPE_BITS_ce0 was not found in the design.
+WARNING: Simulation object /apatb_fsa_stream_split_d_top/AESL_inst_fsa_stream_split_d/grp_run_fu_161/grp_runController_fu_106/grp_runQueryTile_fu_142/runQueryBlock_1_U0/fsa_anonymous_namespace_ACC_EXP2_PWL_INTERCEPT_BITS_address0 was not found in the design.
+WARNING: Simulation object /apatb_fsa_stream_split_d_top/AESL_inst_fsa_stream_split_d/grp_run_fu_161/grp_runController_fu_106/grp_runQueryTile_fu_142/runQueryBlock_1_U0/fsa_anonymous_namespace_ACC_EXP2_PWL_INTERCEPT_BITS_q0 was not found in the design.
+WARNING: Simulation object /apatb_fsa_stream_split_d_top/AESL_inst_fsa_stream_split_d/grp_run_fu_161/grp_runController_fu_106/grp_runQueryTile_fu_142/runQueryBlock_1_U0/fsa_anonymous_namespace_ACC_EXP2_PWL_INTERCEPT_BITS_ce0 was not found in the design.
+WARNING: Simulation object /apatb_fsa_stream_split_d_top/AESL_inst_fsa_stream_split_d/grp_run_fu_161/grp_runController_fu_106/grp_runQueryTile_fu_142/runQueryBlock_1_U0/EXP2_SLOPES20_address0 was not found in the design.
+WARNING: Simulation object /apatb_fsa_stream_split_d_top/AESL_inst_fsa_stream_split_d/grp_run_fu_161/grp_runController_fu_106/grp_runQueryTile_fu_142/runQueryBlock_1_U0/EXP2_SLOPES20_q0 was not found in the design.
+WARNING: Simulation object /apatb_fsa_stream_split_d_top/AESL_inst_fsa_stream_split_d/grp_run_fu_161/grp_runController_fu_106/grp_runQueryTile_fu_142/runQueryBlock_1_U0/EXP2_SLOPES20_ce0 was not found in the design.
+WARNING: Simulation object /apatb_fsa_stream_split_d_top/AESL_inst_fsa_stream_split_d/grp_run_fu_161/grp_runController_fu_106/grp_runQueryTile_fu_142/runQueryBlock_1_U0/p_anonymous_namespace_EXP2_PWL_INTERCEPT_BITS19_address0 was not found in the design.
+WARNING: Simulation object /apatb_fsa_stream_split_d_top/AESL_inst_fsa_stream_split_d/grp_run_fu_161/grp_runController_fu_106/grp_runQueryTile_fu_142/runQueryBlock_1_U0/p_anonymous_namespace_EXP2_PWL_INTERCEPT_BITS19_q0 was not found in the design.
+WARNING: Simulation object /apatb_fsa_stream_split_d_top/AESL_inst_fsa_stream_split_d/grp_run_fu_161/grp_runController_fu_106/grp_runQueryTile_fu_142/runQueryBlock_1_U0/p_anonymous_namespace_EXP2_PWL_INTERCEPT_BITS19_ce0 was not found in the design.
+source fsa_stream_split_d.tcl
+## log_wave -r /
+WARNING: [Simtcl 6-197] One or more HDL objects could not be logged because of object type or size limitations.  To see details please rerun the command with -verbose (-v).
+log_wave: Time (s): cpu = 00:00:12 ; elapsed = 00:00:28 . Memory (MB): peak = 5402.695 ; gain = 95.766 ; free physical = 15913 ; free virtual = 54642
+## set designtopgroup [add_wave_group "Design Top Signals"]
+## set cinoutgroup [add_wave_group "C InOuts" -into $designtopgroup]
+## set q_address__k_address__v_address__o_address__sequence_length__causal__status__return_group [add_wave_group q_address__k_address__v_address__o_address__sequence_length__causal__status__return(axi_slave) -into $cinoutgroup]
+## add_wave /apatb_fsa_stream_split_d_top/AESL_inst_fsa_stream_split_d/interrupt -into $q_address__k_address__v_address__o_address__sequence_length__causal__status__return_group -color #ffff00 -radix hex
+## add_wave /apatb_fsa_stream_split_d_top/AESL_inst_fsa_stream_split_d/s_axi_control_BRESP -into $q_address__k_address__v_address__o_address__sequence_length__causal__status__return_group -radix hex
+## add_wave /apatb_fsa_stream_split_d_top/AESL_inst_fsa_stream_split_d/s_axi_control_BREADY -into $q_address__k_address__v_address__o_address__sequence_length__causal__status__return_group -color #ffff00 -radix hex
+## add_wave /apatb_fsa_stream_split_d_top/AESL_inst_fsa_stream_split_d/s_axi_control_BVALID -into $q_address__k_address__v_address__o_address__sequence_length__causal__status__return_group -color #ffff00 -radix hex
+## add_wave /apatb_fsa_stream_split_d_top/AESL_inst_fsa_stream_split_d/s_axi_control_RRESP -into $q_address__k_address__v_address__o_address__sequence_length__causal__status__return_group -radix hex
+## add_wave /apatb_fsa_stream_split_d_top/AESL_inst_fsa_stream_split_d/s_axi_control_RDATA -into $q_address__k_address__v_address__o_address__sequence_length__causal__status__return_group -radix hex
+## add_wave /apatb_fsa_stream_split_d_top/AESL_inst_fsa_stream_split_d/s_axi_control_RREADY -into $q_address__k_address__v_address__o_address__sequence_length__causal__status__return_group -color #ffff00 -radix hex
+## add_wave /apatb_fsa_stream_split_d_top/AESL_inst_fsa_stream_split_d/s_axi_control_RVALID -into $q_address__k_address__v_address__o_address__sequence_length__causal__status__return_group -color #ffff00 -radix hex
+## add_wave /apatb_fsa_stream_split_d_top/AESL_inst_fsa_stream_split_d/s_axi_control_ARREADY -into $q_address__k_address__v_address__o_address__sequence_length__causal__status__return_group -color #ffff00 -radix hex
+## add_wave /apatb_fsa_stream_split_d_top/AESL_inst_fsa_stream_split_d/s_axi_control_ARVALID -into $q_address__k_address__v_address__o_address__sequence_length__causal__status__return_group -color #ffff00 -radix hex
+## add_wave /apatb_fsa_stream_split_d_top/AESL_inst_fsa_stream_split_d/s_axi_control_ARADDR -into $q_address__k_address__v_address__o_address__sequence_length__causal__status__return_group -radix hex
+## add_wave /apatb_fsa_stream_split_d_top/AESL_inst_fsa_stream_split_d/s_axi_control_WSTRB -into $q_address__k_address__v_address__o_address__sequence_length__causal__status__return_group -radix hex
+## add_wave /apatb_fsa_stream_split_d_top/AESL_inst_fsa_stream_split_d/s_axi_control_WDATA -into $q_address__k_address__v_address__o_address__sequence_length__causal__status__return_group -radix hex
+## add_wave /apatb_fsa_stream_split_d_top/AESL_inst_fsa_stream_split_d/s_axi_control_WREADY -into $q_address__k_address__v_address__o_address__sequence_length__causal__status__return_group -color #ffff00 -radix hex
+## add_wave /apatb_fsa_stream_split_d_top/AESL_inst_fsa_stream_split_d/s_axi_control_WVALID -into $q_address__k_address__v_address__o_address__sequence_length__causal__status__return_group -color #ffff00 -radix hex
+## add_wave /apatb_fsa_stream_split_d_top/AESL_inst_fsa_stream_split_d/s_axi_control_AWREADY -into $q_address__k_address__v_address__o_address__sequence_length__causal__status__return_group -color #ffff00 -radix hex
+## add_wave /apatb_fsa_stream_split_d_top/AESL_inst_fsa_stream_split_d/s_axi_control_AWVALID -into $q_address__k_address__v_address__o_address__sequence_length__causal__status__return_group -color #ffff00 -radix hex
+## add_wave /apatb_fsa_stream_split_d_top/AESL_inst_fsa_stream_split_d/s_axi_control_AWADDR -into $q_address__k_address__v_address__o_address__sequence_length__causal__status__return_group -radix hex
+## set coutputgroup [add_wave_group "C Outputs" -into $designtopgroup]
+## set o_address_group [add_wave_group o_address(axi_master) -into $coutputgroup]
+## set rdata_group [add_wave_group "Read Channel" -into $o_address_group]
+## set wdata_group [add_wave_group "Write Channel" -into $o_address_group]
+## set ctrl_group [add_wave_group "Handshakes" -into $o_address_group]
+## add_wave /apatb_fsa_stream_split_d_top/AESL_inst_fsa_stream_split_d/m_axi_o_gmem_BUSER -into $wdata_group -radix hex
+## add_wave /apatb_fsa_stream_split_d_top/AESL_inst_fsa_stream_split_d/m_axi_o_gmem_BID -into $wdata_group -radix hex
+## add_wave /apatb_fsa_stream_split_d_top/AESL_inst_fsa_stream_split_d/m_axi_o_gmem_BRESP -into $wdata_group -radix hex
+## add_wave /apatb_fsa_stream_split_d_top/AESL_inst_fsa_stream_split_d/m_axi_o_gmem_BREADY -into $ctrl_group -color #ffff00 -radix hex
+## add_wave /apatb_fsa_stream_split_d_top/AESL_inst_fsa_stream_split_d/m_axi_o_gmem_BVALID -into $ctrl_group -color #ffff00 -radix hex
+## add_wave /apatb_fsa_stream_split_d_top/AESL_inst_fsa_stream_split_d/m_axi_o_gmem_RRESP -into $rdata_group -radix hex
+## add_wave /apatb_fsa_stream_split_d_top/AESL_inst_fsa_stream_split_d/m_axi_o_gmem_RUSER -into $rdata_group -radix hex
+## add_wave /apatb_fsa_stream_split_d_top/AESL_inst_fsa_stream_split_d/m_axi_o_gmem_RID -into $rdata_group -radix hex
+## add_wave /apatb_fsa_stream_split_d_top/AESL_inst_fsa_stream_split_d/m_axi_o_gmem_RLAST -into $ctrl_group -color #ffff00 -radix hex
+## add_wave /apatb_fsa_stream_split_d_top/AESL_inst_fsa_stream_split_d/m_axi_o_gmem_RDATA -into $rdata_group -radix hex
+## add_wave /apatb_fsa_stream_split_d_top/AESL_inst_fsa_stream_split_d/m_axi_o_gmem_RREADY -into $ctrl_group -color #ffff00 -radix hex
+## add_wave /apatb_fsa_stream_split_d_top/AESL_inst_fsa_stream_split_d/m_axi_o_gmem_RVALID -into $ctrl_group -color #ffff00 -radix hex
+## add_wave /apatb_fsa_stream_split_d_top/AESL_inst_fsa_stream_split_d/m_axi_o_gmem_ARUSER -into $rdata_group -radix hex
+## add_wave /apatb_fsa_stream_split_d_top/AESL_inst_fsa_stream_split_d/m_axi_o_gmem_ARREGION -into $rdata_group -radix hex
+## add_wave /apatb_fsa_stream_split_d_top/AESL_inst_fsa_stream_split_d/m_axi_o_gmem_ARQOS -into $rdata_group -radix hex
+## add_wave /apatb_fsa_stream_split_d_top/AESL_inst_fsa_stream_split_d/m_axi_o_gmem_ARPROT -into $rdata_group -radix hex
+## add_wave /apatb_fsa_stream_split_d_top/AESL_inst_fsa_stream_split_d/m_axi_o_gmem_ARCACHE -into $rdata_group -radix hex
+## add_wave /apatb_fsa_stream_split_d_top/AESL_inst_fsa_stream_split_d/m_axi_o_gmem_ARLOCK -into $rdata_group -radix hex
+## add_wave /apatb_fsa_stream_split_d_top/AESL_inst_fsa_stream_split_d/m_axi_o_gmem_ARBURST -into $rdata_group -radix hex
+## add_wave /apatb_fsa_stream_split_d_top/AESL_inst_fsa_stream_split_d/m_axi_o_gmem_ARSIZE -into $rdata_group -radix hex
+## add_wave /apatb_fsa_stream_split_d_top/AESL_inst_fsa_stream_split_d/m_axi_o_gmem_ARLEN -into $rdata_group -radix hex
+## add_wave /apatb_fsa_stream_split_d_top/AESL_inst_fsa_stream_split_d/m_axi_o_gmem_ARID -into $rdata_group -radix hex
+## add_wave /apatb_fsa_stream_split_d_top/AESL_inst_fsa_stream_split_d/m_axi_o_gmem_ARADDR -into $rdata_group -radix hex
+## add_wave /apatb_fsa_stream_split_d_top/AESL_inst_fsa_stream_split_d/m_axi_o_gmem_ARREADY -into $ctrl_group -color #ffff00 -radix hex
+## add_wave /apatb_fsa_stream_split_d_top/AESL_inst_fsa_stream_split_d/m_axi_o_gmem_ARVALID -into $ctrl_group -color #ffff00 -radix hex
+## add_wave /apatb_fsa_stream_split_d_top/AESL_inst_fsa_stream_split_d/m_axi_o_gmem_WUSER -into $wdata_group -radix hex
+## add_wave /apatb_fsa_stream_split_d_top/AESL_inst_fsa_stream_split_d/m_axi_o_gmem_WID -into $wdata_group -radix hex
+## add_wave /apatb_fsa_stream_split_d_top/AESL_inst_fsa_stream_split_d/m_axi_o_gmem_WLAST -into $ctrl_group -color #ffff00 -radix hex
+## add_wave /apatb_fsa_stream_split_d_top/AESL_inst_fsa_stream_split_d/m_axi_o_gmem_WSTRB -into $wdata_group -radix hex
+## add_wave /apatb_fsa_stream_split_d_top/AESL_inst_fsa_stream_split_d/m_axi_o_gmem_WDATA -into $wdata_group -radix hex
+## add_wave /apatb_fsa_stream_split_d_top/AESL_inst_fsa_stream_split_d/m_axi_o_gmem_WREADY -into $ctrl_group -color #ffff00 -radix hex
+## add_wave /apatb_fsa_stream_split_d_top/AESL_inst_fsa_stream_split_d/m_axi_o_gmem_WVALID -into $ctrl_group -color #ffff00 -radix hex
+## add_wave /apatb_fsa_stream_split_d_top/AESL_inst_fsa_stream_split_d/m_axi_o_gmem_AWUSER -into $wdata_group -radix hex
+## add_wave /apatb_fsa_stream_split_d_top/AESL_inst_fsa_stream_split_d/m_axi_o_gmem_AWREGION -into $wdata_group -radix hex
+## add_wave /apatb_fsa_stream_split_d_top/AESL_inst_fsa_stream_split_d/m_axi_o_gmem_AWQOS -into $wdata_group -radix hex
+## add_wave /apatb_fsa_stream_split_d_top/AESL_inst_fsa_stream_split_d/m_axi_o_gmem_AWPROT -into $wdata_group -radix hex
+## add_wave /apatb_fsa_stream_split_d_top/AESL_inst_fsa_stream_split_d/m_axi_o_gmem_AWCACHE -into $wdata_group -radix hex
+## add_wave /apatb_fsa_stream_split_d_top/AESL_inst_fsa_stream_split_d/m_axi_o_gmem_AWLOCK -into $wdata_group -radix hex
+## add_wave /apatb_fsa_stream_split_d_top/AESL_inst_fsa_stream_split_d/m_axi_o_gmem_AWBURST -into $wdata_group -radix hex
+## add_wave /apatb_fsa_stream_split_d_top/AESL_inst_fsa_stream_split_d/m_axi_o_gmem_AWSIZE -into $wdata_group -radix hex
+## add_wave /apatb_fsa_stream_split_d_top/AESL_inst_fsa_stream_split_d/m_axi_o_gmem_AWLEN -into $wdata_group -radix hex
+## add_wave /apatb_fsa_stream_split_d_top/AESL_inst_fsa_stream_split_d/m_axi_o_gmem_AWID -into $wdata_group -radix hex
+## add_wave /apatb_fsa_stream_split_d_top/AESL_inst_fsa_stream_split_d/m_axi_o_gmem_AWADDR -into $wdata_group -radix hex
+## add_wave /apatb_fsa_stream_split_d_top/AESL_inst_fsa_stream_split_d/m_axi_o_gmem_AWREADY -into $ctrl_group -color #ffff00 -radix hex
+## add_wave /apatb_fsa_stream_split_d_top/AESL_inst_fsa_stream_split_d/m_axi_o_gmem_AWVALID -into $ctrl_group -color #ffff00 -radix hex
+## set cinputgroup [add_wave_group "C Inputs" -into $designtopgroup]
+## set v_address_group [add_wave_group v_address(axi_master) -into $cinputgroup]
+## set rdata_group [add_wave_group "Read Channel" -into $v_address_group]
+## set wdata_group [add_wave_group "Write Channel" -into $v_address_group]
+## set ctrl_group [add_wave_group "Handshakes" -into $v_address_group]
+## add_wave /apatb_fsa_stream_split_d_top/AESL_inst_fsa_stream_split_d/m_axi_v_gmem_BUSER -into $wdata_group -radix hex
+## add_wave /apatb_fsa_stream_split_d_top/AESL_inst_fsa_stream_split_d/m_axi_v_gmem_BID -into $wdata_group -radix hex
+## add_wave /apatb_fsa_stream_split_d_top/AESL_inst_fsa_stream_split_d/m_axi_v_gmem_BRESP -into $wdata_group -radix hex
+## add_wave /apatb_fsa_stream_split_d_top/AESL_inst_fsa_stream_split_d/m_axi_v_gmem_BREADY -into $ctrl_group -color #ffff00 -radix hex
+## add_wave /apatb_fsa_stream_split_d_top/AESL_inst_fsa_stream_split_d/m_axi_v_gmem_BVALID -into $ctrl_group -color #ffff00 -radix hex
+## add_wave /apatb_fsa_stream_split_d_top/AESL_inst_fsa_stream_split_d/m_axi_v_gmem_RRESP -into $rdata_group -radix hex
+## add_wave /apatb_fsa_stream_split_d_top/AESL_inst_fsa_stream_split_d/m_axi_v_gmem_RUSER -into $rdata_group -radix hex
+## add_wave /apatb_fsa_stream_split_d_top/AESL_inst_fsa_stream_split_d/m_axi_v_gmem_RID -into $rdata_group -radix hex
+## add_wave /apatb_fsa_stream_split_d_top/AESL_inst_fsa_stream_split_d/m_axi_v_gmem_RLAST -into $ctrl_group -color #ffff00 -radix hex
+## add_wave /apatb_fsa_stream_split_d_top/AESL_inst_fsa_stream_split_d/m_axi_v_gmem_RDATA -into $rdata_group -radix hex
+## add_wave /apatb_fsa_stream_split_d_top/AESL_inst_fsa_stream_split_d/m_axi_v_gmem_RREADY -into $ctrl_group -color #ffff00 -radix hex
+## add_wave /apatb_fsa_stream_split_d_top/AESL_inst_fsa_stream_split_d/m_axi_v_gmem_RVALID -into $ctrl_group -color #ffff00 -radix hex
+## add_wave /apatb_fsa_stream_split_d_top/AESL_inst_fsa_stream_split_d/m_axi_v_gmem_ARUSER -into $rdata_group -radix hex
+## add_wave /apatb_fsa_stream_split_d_top/AESL_inst_fsa_stream_split_d/m_axi_v_gmem_ARREGION -into $rdata_group -radix hex
+## add_wave /apatb_fsa_stream_split_d_top/AESL_inst_fsa_stream_split_d/m_axi_v_gmem_ARQOS -into $rdata_group -radix hex
+## add_wave /apatb_fsa_stream_split_d_top/AESL_inst_fsa_stream_split_d/m_axi_v_gmem_ARPROT -into $rdata_group -radix hex
+## add_wave /apatb_fsa_stream_split_d_top/AESL_inst_fsa_stream_split_d/m_axi_v_gmem_ARCACHE -into $rdata_group -radix hex
+## add_wave /apatb_fsa_stream_split_d_top/AESL_inst_fsa_stream_split_d/m_axi_v_gmem_ARLOCK -into $rdata_group -radix hex
+## add_wave /apatb_fsa_stream_split_d_top/AESL_inst_fsa_stream_split_d/m_axi_v_gmem_ARBURST -into $rdata_group -radix hex
+## add_wave /apatb_fsa_stream_split_d_top/AESL_inst_fsa_stream_split_d/m_axi_v_gmem_ARSIZE -into $rdata_group -radix hex
+## add_wave /apatb_fsa_stream_split_d_top/AESL_inst_fsa_stream_split_d/m_axi_v_gmem_ARLEN -into $rdata_group -radix hex
+## add_wave /apatb_fsa_stream_split_d_top/AESL_inst_fsa_stream_split_d/m_axi_v_gmem_ARID -into $rdata_group -radix hex
+## add_wave /apatb_fsa_stream_split_d_top/AESL_inst_fsa_stream_split_d/m_axi_v_gmem_ARADDR -into $rdata_group -radix hex
+## add_wave /apatb_fsa_stream_split_d_top/AESL_inst_fsa_stream_split_d/m_axi_v_gmem_ARREADY -into $ctrl_group -color #ffff00 -radix hex
+## add_wave /apatb_fsa_stream_split_d_top/AESL_inst_fsa_stream_split_d/m_axi_v_gmem_ARVALID -into $ctrl_group -color #ffff00 -radix hex
+## add_wave /apatb_fsa_stream_split_d_top/AESL_inst_fsa_stream_split_d/m_axi_v_gmem_WUSER -into $wdata_group -radix hex
+## add_wave /apatb_fsa_stream_split_d_top/AESL_inst_fsa_stream_split_d/m_axi_v_gmem_WID -into $wdata_group -radix hex
+## add_wave /apatb_fsa_stream_split_d_top/AESL_inst_fsa_stream_split_d/m_axi_v_gmem_WLAST -into $ctrl_group -color #ffff00 -radix hex
+## add_wave /apatb_fsa_stream_split_d_top/AESL_inst_fsa_stream_split_d/m_axi_v_gmem_WSTRB -into $wdata_group -radix hex
+## add_wave /apatb_fsa_stream_split_d_top/AESL_inst_fsa_stream_split_d/m_axi_v_gmem_WDATA -into $wdata_group -radix hex
+## add_wave /apatb_fsa_stream_split_d_top/AESL_inst_fsa_stream_split_d/m_axi_v_gmem_WREADY -into $ctrl_group -color #ffff00 -radix hex
+## add_wave /apatb_fsa_stream_split_d_top/AESL_inst_fsa_stream_split_d/m_axi_v_gmem_WVALID -into $ctrl_group -color #ffff00 -radix hex
+## add_wave /apatb_fsa_stream_split_d_top/AESL_inst_fsa_stream_split_d/m_axi_v_gmem_AWUSER -into $wdata_group -radix hex
+## add_wave /apatb_fsa_stream_split_d_top/AESL_inst_fsa_stream_split_d/m_axi_v_gmem_AWREGION -into $wdata_group -radix hex
+## add_wave /apatb_fsa_stream_split_d_top/AESL_inst_fsa_stream_split_d/m_axi_v_gmem_AWQOS -into $wdata_group -radix hex
+## add_wave /apatb_fsa_stream_split_d_top/AESL_inst_fsa_stream_split_d/m_axi_v_gmem_AWPROT -into $wdata_group -radix hex
+## add_wave /apatb_fsa_stream_split_d_top/AESL_inst_fsa_stream_split_d/m_axi_v_gmem_AWCACHE -into $wdata_group -radix hex
+## add_wave /apatb_fsa_stream_split_d_top/AESL_inst_fsa_stream_split_d/m_axi_v_gmem_AWLOCK -into $wdata_group -radix hex
+## add_wave /apatb_fsa_stream_split_d_top/AESL_inst_fsa_stream_split_d/m_axi_v_gmem_AWBURST -into $wdata_group -radix hex
+## add_wave /apatb_fsa_stream_split_d_top/AESL_inst_fsa_stream_split_d/m_axi_v_gmem_AWSIZE -into $wdata_group -radix hex
+## add_wave /apatb_fsa_stream_split_d_top/AESL_inst_fsa_stream_split_d/m_axi_v_gmem_AWLEN -into $wdata_group -radix hex
+## add_wave /apatb_fsa_stream_split_d_top/AESL_inst_fsa_stream_split_d/m_axi_v_gmem_AWID -into $wdata_group -radix hex
+## add_wave /apatb_fsa_stream_split_d_top/AESL_inst_fsa_stream_split_d/m_axi_v_gmem_AWADDR -into $wdata_group -radix hex
+## add_wave /apatb_fsa_stream_split_d_top/AESL_inst_fsa_stream_split_d/m_axi_v_gmem_AWREADY -into $ctrl_group -color #ffff00 -radix hex
+## add_wave /apatb_fsa_stream_split_d_top/AESL_inst_fsa_stream_split_d/m_axi_v_gmem_AWVALID -into $ctrl_group -color #ffff00 -radix hex
+## set k_address_group [add_wave_group k_address(axi_master) -into $cinputgroup]
+## set rdata_group [add_wave_group "Read Channel" -into $k_address_group]
+## set wdata_group [add_wave_group "Write Channel" -into $k_address_group]
+## set ctrl_group [add_wave_group "Handshakes" -into $k_address_group]
+## add_wave /apatb_fsa_stream_split_d_top/AESL_inst_fsa_stream_split_d/m_axi_k_gmem_BUSER -into $wdata_group -radix hex
+## add_wave /apatb_fsa_stream_split_d_top/AESL_inst_fsa_stream_split_d/m_axi_k_gmem_BID -into $wdata_group -radix hex
+## add_wave /apatb_fsa_stream_split_d_top/AESL_inst_fsa_stream_split_d/m_axi_k_gmem_BRESP -into $wdata_group -radix hex
+## add_wave /apatb_fsa_stream_split_d_top/AESL_inst_fsa_stream_split_d/m_axi_k_gmem_BREADY -into $ctrl_group -color #ffff00 -radix hex
+## add_wave /apatb_fsa_stream_split_d_top/AESL_inst_fsa_stream_split_d/m_axi_k_gmem_BVALID -into $ctrl_group -color #ffff00 -radix hex
+## add_wave /apatb_fsa_stream_split_d_top/AESL_inst_fsa_stream_split_d/m_axi_k_gmem_RRESP -into $rdata_group -radix hex
+## add_wave /apatb_fsa_stream_split_d_top/AESL_inst_fsa_stream_split_d/m_axi_k_gmem_RUSER -into $rdata_group -radix hex
+## add_wave /apatb_fsa_stream_split_d_top/AESL_inst_fsa_stream_split_d/m_axi_k_gmem_RID -into $rdata_group -radix hex
+## add_wave /apatb_fsa_stream_split_d_top/AESL_inst_fsa_stream_split_d/m_axi_k_gmem_RLAST -into $ctrl_group -color #ffff00 -radix hex
+## add_wave /apatb_fsa_stream_split_d_top/AESL_inst_fsa_stream_split_d/m_axi_k_gmem_RDATA -into $rdata_group -radix hex
+## add_wave /apatb_fsa_stream_split_d_top/AESL_inst_fsa_stream_split_d/m_axi_k_gmem_RREADY -into $ctrl_group -color #ffff00 -radix hex
+## add_wave /apatb_fsa_stream_split_d_top/AESL_inst_fsa_stream_split_d/m_axi_k_gmem_RVALID -into $ctrl_group -color #ffff00 -radix hex
+## add_wave /apatb_fsa_stream_split_d_top/AESL_inst_fsa_stream_split_d/m_axi_k_gmem_ARUSER -into $rdata_group -radix hex
+## add_wave /apatb_fsa_stream_split_d_top/AESL_inst_fsa_stream_split_d/m_axi_k_gmem_ARREGION -into $rdata_group -radix hex
+## add_wave /apatb_fsa_stream_split_d_top/AESL_inst_fsa_stream_split_d/m_axi_k_gmem_ARQOS -into $rdata_group -radix hex
+## add_wave /apatb_fsa_stream_split_d_top/AESL_inst_fsa_stream_split_d/m_axi_k_gmem_ARPROT -into $rdata_group -radix hex
+## add_wave /apatb_fsa_stream_split_d_top/AESL_inst_fsa_stream_split_d/m_axi_k_gmem_ARCACHE -into $rdata_group -radix hex
+## add_wave /apatb_fsa_stream_split_d_top/AESL_inst_fsa_stream_split_d/m_axi_k_gmem_ARLOCK -into $rdata_group -radix hex
+## add_wave /apatb_fsa_stream_split_d_top/AESL_inst_fsa_stream_split_d/m_axi_k_gmem_ARBURST -into $rdata_group -radix hex
+## add_wave /apatb_fsa_stream_split_d_top/AESL_inst_fsa_stream_split_d/m_axi_k_gmem_ARSIZE -into $rdata_group -radix hex
+## add_wave /apatb_fsa_stream_split_d_top/AESL_inst_fsa_stream_split_d/m_axi_k_gmem_ARLEN -into $rdata_group -radix hex
+## add_wave /apatb_fsa_stream_split_d_top/AESL_inst_fsa_stream_split_d/m_axi_k_gmem_ARID -into $rdata_group -radix hex
+## add_wave /apatb_fsa_stream_split_d_top/AESL_inst_fsa_stream_split_d/m_axi_k_gmem_ARADDR -into $rdata_group -radix hex
+## add_wave /apatb_fsa_stream_split_d_top/AESL_inst_fsa_stream_split_d/m_axi_k_gmem_ARREADY -into $ctrl_group -color #ffff00 -radix hex
+## add_wave /apatb_fsa_stream_split_d_top/AESL_inst_fsa_stream_split_d/m_axi_k_gmem_ARVALID -into $ctrl_group -color #ffff00 -radix hex
+## add_wave /apatb_fsa_stream_split_d_top/AESL_inst_fsa_stream_split_d/m_axi_k_gmem_WUSER -into $wdata_group -radix hex
+## add_wave /apatb_fsa_stream_split_d_top/AESL_inst_fsa_stream_split_d/m_axi_k_gmem_WID -into $wdata_group -radix hex
+## add_wave /apatb_fsa_stream_split_d_top/AESL_inst_fsa_stream_split_d/m_axi_k_gmem_WLAST -into $ctrl_group -color #ffff00 -radix hex
+## add_wave /apatb_fsa_stream_split_d_top/AESL_inst_fsa_stream_split_d/m_axi_k_gmem_WSTRB -into $wdata_group -radix hex
+## add_wave /apatb_fsa_stream_split_d_top/AESL_inst_fsa_stream_split_d/m_axi_k_gmem_WDATA -into $wdata_group -radix hex
+## add_wave /apatb_fsa_stream_split_d_top/AESL_inst_fsa_stream_split_d/m_axi_k_gmem_WREADY -into $ctrl_group -color #ffff00 -radix hex
+## add_wave /apatb_fsa_stream_split_d_top/AESL_inst_fsa_stream_split_d/m_axi_k_gmem_WVALID -into $ctrl_group -color #ffff00 -radix hex
+## add_wave /apatb_fsa_stream_split_d_top/AESL_inst_fsa_stream_split_d/m_axi_k_gmem_AWUSER -into $wdata_group -radix hex
+## add_wave /apatb_fsa_stream_split_d_top/AESL_inst_fsa_stream_split_d/m_axi_k_gmem_AWREGION -into $wdata_group -radix hex
+## add_wave /apatb_fsa_stream_split_d_top/AESL_inst_fsa_stream_split_d/m_axi_k_gmem_AWQOS -into $wdata_group -radix hex
+## add_wave /apatb_fsa_stream_split_d_top/AESL_inst_fsa_stream_split_d/m_axi_k_gmem_AWPROT -into $wdata_group -radix hex
+## add_wave /apatb_fsa_stream_split_d_top/AESL_inst_fsa_stream_split_d/m_axi_k_gmem_AWCACHE -into $wdata_group -radix hex
+## add_wave /apatb_fsa_stream_split_d_top/AESL_inst_fsa_stream_split_d/m_axi_k_gmem_AWLOCK -into $wdata_group -radix hex
+## add_wave /apatb_fsa_stream_split_d_top/AESL_inst_fsa_stream_split_d/m_axi_k_gmem_AWBURST -into $wdata_group -radix hex
+## add_wave /apatb_fsa_stream_split_d_top/AESL_inst_fsa_stream_split_d/m_axi_k_gmem_AWSIZE -into $wdata_group -radix hex
+## add_wave /apatb_fsa_stream_split_d_top/AESL_inst_fsa_stream_split_d/m_axi_k_gmem_AWLEN -into $wdata_group -radix hex
+## add_wave /apatb_fsa_stream_split_d_top/AESL_inst_fsa_stream_split_d/m_axi_k_gmem_AWID -into $wdata_group -radix hex
+## add_wave /apatb_fsa_stream_split_d_top/AESL_inst_fsa_stream_split_d/m_axi_k_gmem_AWADDR -into $wdata_group -radix hex
+## add_wave /apatb_fsa_stream_split_d_top/AESL_inst_fsa_stream_split_d/m_axi_k_gmem_AWREADY -into $ctrl_group -color #ffff00 -radix hex
+## add_wave /apatb_fsa_stream_split_d_top/AESL_inst_fsa_stream_split_d/m_axi_k_gmem_AWVALID -into $ctrl_group -color #ffff00 -radix hex
+## set q_address_group [add_wave_group q_address(axi_master) -into $cinputgroup]
+## set rdata_group [add_wave_group "Read Channel" -into $q_address_group]
+## set wdata_group [add_wave_group "Write Channel" -into $q_address_group]
+## set ctrl_group [add_wave_group "Handshakes" -into $q_address_group]
+## add_wave /apatb_fsa_stream_split_d_top/AESL_inst_fsa_stream_split_d/m_axi_q_gmem_BUSER -into $wdata_group -radix hex
+## add_wave /apatb_fsa_stream_split_d_top/AESL_inst_fsa_stream_split_d/m_axi_q_gmem_BID -into $wdata_group -radix hex
+## add_wave /apatb_fsa_stream_split_d_top/AESL_inst_fsa_stream_split_d/m_axi_q_gmem_BRESP -into $wdata_group -radix hex
+## add_wave /apatb_fsa_stream_split_d_top/AESL_inst_fsa_stream_split_d/m_axi_q_gmem_BREADY -into $ctrl_group -color #ffff00 -radix hex
+## add_wave /apatb_fsa_stream_split_d_top/AESL_inst_fsa_stream_split_d/m_axi_q_gmem_BVALID -into $ctrl_group -color #ffff00 -radix hex
+## add_wave /apatb_fsa_stream_split_d_top/AESL_inst_fsa_stream_split_d/m_axi_q_gmem_RRESP -into $rdata_group -radix hex
+## add_wave /apatb_fsa_stream_split_d_top/AESL_inst_fsa_stream_split_d/m_axi_q_gmem_RUSER -into $rdata_group -radix hex
+## add_wave /apatb_fsa_stream_split_d_top/AESL_inst_fsa_stream_split_d/m_axi_q_gmem_RID -into $rdata_group -radix hex
+## add_wave /apatb_fsa_stream_split_d_top/AESL_inst_fsa_stream_split_d/m_axi_q_gmem_RLAST -into $ctrl_group -color #ffff00 -radix hex
+## add_wave /apatb_fsa_stream_split_d_top/AESL_inst_fsa_stream_split_d/m_axi_q_gmem_RDATA -into $rdata_group -radix hex
+## add_wave /apatb_fsa_stream_split_d_top/AESL_inst_fsa_stream_split_d/m_axi_q_gmem_RREADY -into $ctrl_group -color #ffff00 -radix hex
+## add_wave /apatb_fsa_stream_split_d_top/AESL_inst_fsa_stream_split_d/m_axi_q_gmem_RVALID -into $ctrl_group -color #ffff00 -radix hex
+## add_wave /apatb_fsa_stream_split_d_top/AESL_inst_fsa_stream_split_d/m_axi_q_gmem_ARUSER -into $rdata_group -radix hex
+## add_wave /apatb_fsa_stream_split_d_top/AESL_inst_fsa_stream_split_d/m_axi_q_gmem_ARREGION -into $rdata_group -radix hex
+## add_wave /apatb_fsa_stream_split_d_top/AESL_inst_fsa_stream_split_d/m_axi_q_gmem_ARQOS -into $rdata_group -radix hex
+## add_wave /apatb_fsa_stream_split_d_top/AESL_inst_fsa_stream_split_d/m_axi_q_gmem_ARPROT -into $rdata_group -radix hex
+## add_wave /apatb_fsa_stream_split_d_top/AESL_inst_fsa_stream_split_d/m_axi_q_gmem_ARCACHE -into $rdata_group -radix hex
+## add_wave /apatb_fsa_stream_split_d_top/AESL_inst_fsa_stream_split_d/m_axi_q_gmem_ARLOCK -into $rdata_group -radix hex
+## add_wave /apatb_fsa_stream_split_d_top/AESL_inst_fsa_stream_split_d/m_axi_q_gmem_ARBURST -into $rdata_group -radix hex
+## add_wave /apatb_fsa_stream_split_d_top/AESL_inst_fsa_stream_split_d/m_axi_q_gmem_ARSIZE -into $rdata_group -radix hex
+## add_wave /apatb_fsa_stream_split_d_top/AESL_inst_fsa_stream_split_d/m_axi_q_gmem_ARLEN -into $rdata_group -radix hex
+## add_wave /apatb_fsa_stream_split_d_top/AESL_inst_fsa_stream_split_d/m_axi_q_gmem_ARID -into $rdata_group -radix hex
+## add_wave /apatb_fsa_stream_split_d_top/AESL_inst_fsa_stream_split_d/m_axi_q_gmem_ARADDR -into $rdata_group -radix hex
+## add_wave /apatb_fsa_stream_split_d_top/AESL_inst_fsa_stream_split_d/m_axi_q_gmem_ARREADY -into $ctrl_group -color #ffff00 -radix hex
+## add_wave /apatb_fsa_stream_split_d_top/AESL_inst_fsa_stream_split_d/m_axi_q_gmem_ARVALID -into $ctrl_group -color #ffff00 -radix hex
+## add_wave /apatb_fsa_stream_split_d_top/AESL_inst_fsa_stream_split_d/m_axi_q_gmem_WUSER -into $wdata_group -radix hex
+## add_wave /apatb_fsa_stream_split_d_top/AESL_inst_fsa_stream_split_d/m_axi_q_gmem_WID -into $wdata_group -radix hex
+## add_wave /apatb_fsa_stream_split_d_top/AESL_inst_fsa_stream_split_d/m_axi_q_gmem_WLAST -into $ctrl_group -color #ffff00 -radix hex
+## add_wave /apatb_fsa_stream_split_d_top/AESL_inst_fsa_stream_split_d/m_axi_q_gmem_WSTRB -into $wdata_group -radix hex
+## add_wave /apatb_fsa_stream_split_d_top/AESL_inst_fsa_stream_split_d/m_axi_q_gmem_WDATA -into $wdata_group -radix hex
+## add_wave /apatb_fsa_stream_split_d_top/AESL_inst_fsa_stream_split_d/m_axi_q_gmem_WREADY -into $ctrl_group -color #ffff00 -radix hex
+## add_wave /apatb_fsa_stream_split_d_top/AESL_inst_fsa_stream_split_d/m_axi_q_gmem_WVALID -into $ctrl_group -color #ffff00 -radix hex
+## add_wave /apatb_fsa_stream_split_d_top/AESL_inst_fsa_stream_split_d/m_axi_q_gmem_AWUSER -into $wdata_group -radix hex
+## add_wave /apatb_fsa_stream_split_d_top/AESL_inst_fsa_stream_split_d/m_axi_q_gmem_AWREGION -into $wdata_group -radix hex
+## add_wave /apatb_fsa_stream_split_d_top/AESL_inst_fsa_stream_split_d/m_axi_q_gmem_AWQOS -into $wdata_group -radix hex
+## add_wave /apatb_fsa_stream_split_d_top/AESL_inst_fsa_stream_split_d/m_axi_q_gmem_AWPROT -into $wdata_group -radix hex
+## add_wave /apatb_fsa_stream_split_d_top/AESL_inst_fsa_stream_split_d/m_axi_q_gmem_AWCACHE -into $wdata_group -radix hex
+## add_wave /apatb_fsa_stream_split_d_top/AESL_inst_fsa_stream_split_d/m_axi_q_gmem_AWLOCK -into $wdata_group -radix hex
+## add_wave /apatb_fsa_stream_split_d_top/AESL_inst_fsa_stream_split_d/m_axi_q_gmem_AWBURST -into $wdata_group -radix hex
+## add_wave /apatb_fsa_stream_split_d_top/AESL_inst_fsa_stream_split_d/m_axi_q_gmem_AWSIZE -into $wdata_group -radix hex
+## add_wave /apatb_fsa_stream_split_d_top/AESL_inst_fsa_stream_split_d/m_axi_q_gmem_AWLEN -into $wdata_group -radix hex
+## add_wave /apatb_fsa_stream_split_d_top/AESL_inst_fsa_stream_split_d/m_axi_q_gmem_AWID -into $wdata_group -radix hex
+## add_wave /apatb_fsa_stream_split_d_top/AESL_inst_fsa_stream_split_d/m_axi_q_gmem_AWADDR -into $wdata_group -radix hex
+## add_wave /apatb_fsa_stream_split_d_top/AESL_inst_fsa_stream_split_d/m_axi_q_gmem_AWREADY -into $ctrl_group -color #ffff00 -radix hex
+## add_wave /apatb_fsa_stream_split_d_top/AESL_inst_fsa_stream_split_d/m_axi_q_gmem_AWVALID -into $ctrl_group -color #ffff00 -radix hex
+## set blocksiggroup [add_wave_group "Block-level IO Handshake(internal)" -into $designtopgroup]
+## add_wave /apatb_fsa_stream_split_d_top/AESL_inst_fsa_stream_split_d/ap_done -into $blocksiggroup
+## add_wave /apatb_fsa_stream_split_d_top/AESL_inst_fsa_stream_split_d/ap_idle -into $blocksiggroup
+## add_wave /apatb_fsa_stream_split_d_top/AESL_inst_fsa_stream_split_d/ap_ready -into $blocksiggroup
+## add_wave /apatb_fsa_stream_split_d_top/AESL_inst_fsa_stream_split_d/ap_start -into $blocksiggroup
+## set resetgroup [add_wave_group "Reset" -into $designtopgroup]
+## add_wave /apatb_fsa_stream_split_d_top/AESL_inst_fsa_stream_split_d/ap_rst_n -into $resetgroup
+## set clockgroup [add_wave_group "Clock" -into $designtopgroup]
+## add_wave /apatb_fsa_stream_split_d_top/AESL_inst_fsa_stream_split_d/ap_clk -into $clockgroup
+## set testbenchgroup [add_wave_group "Test Bench Signals"]
+## set tbinternalsiggroup [add_wave_group "Internal Signals" -into $testbenchgroup]
+## set tb_simstatus_group [add_wave_group "Simulation Status" -into $tbinternalsiggroup]
+## set tb_portdepth_group [add_wave_group "Port Depth" -into $tbinternalsiggroup]
+## add_wave /apatb_fsa_stream_split_d_top/AUTOTB_TRANSACTION_NUM -into $tb_simstatus_group -radix hex
+## add_wave /apatb_fsa_stream_split_d_top/ready_cnt -into $tb_simstatus_group -radix hex
+## add_wave /apatb_fsa_stream_split_d_top/done_cnt -into $tb_simstatus_group -radix hex
+## add_wave /apatb_fsa_stream_split_d_top/LENGTH_causal -into $tb_portdepth_group -radix hex
+## add_wave /apatb_fsa_stream_split_d_top/LENGTH_k_address -into $tb_portdepth_group -radix hex
+## add_wave /apatb_fsa_stream_split_d_top/LENGTH_k_gmem -into $tb_portdepth_group -radix hex
+## add_wave /apatb_fsa_stream_split_d_top/LENGTH_o_address -into $tb_portdepth_group -radix hex
+## add_wave /apatb_fsa_stream_split_d_top/LENGTH_o_gmem -into $tb_portdepth_group -radix hex
+## add_wave /apatb_fsa_stream_split_d_top/LENGTH_q_address -into $tb_portdepth_group -radix hex
+## add_wave /apatb_fsa_stream_split_d_top/LENGTH_q_gmem -into $tb_portdepth_group -radix hex
+## add_wave /apatb_fsa_stream_split_d_top/LENGTH_sequence_length -into $tb_portdepth_group -radix hex
+## add_wave /apatb_fsa_stream_split_d_top/LENGTH_status -into $tb_portdepth_group -radix hex
+## add_wave /apatb_fsa_stream_split_d_top/LENGTH_v_address -into $tb_portdepth_group -radix hex
+## add_wave /apatb_fsa_stream_split_d_top/LENGTH_v_gmem -into $tb_portdepth_group -radix hex
+## set tbcinoutgroup [add_wave_group "C InOuts" -into $testbenchgroup]
+## set tb_q_address__k_address__v_address__o_address__sequence_length__causal__status__return_group [add_wave_group q_address__k_address__v_address__o_address__sequence_length__causal__status__return(axi_slave) -into $tbcinoutgroup]
+## add_wave /apatb_fsa_stream_split_d_top/control_INTERRUPT -into $tb_q_address__k_address__v_address__o_address__sequence_length__causal__status__return_group -color #ffff00 -radix hex
+## add_wave /apatb_fsa_stream_split_d_top/control_BRESP -into $tb_q_address__k_address__v_address__o_address__sequence_length__causal__status__return_group -radix hex
+## add_wave /apatb_fsa_stream_split_d_top/control_BREADY -into $tb_q_address__k_address__v_address__o_address__sequence_length__causal__status__return_group -color #ffff00 -radix hex
+## add_wave /apatb_fsa_stream_split_d_top/control_BVALID -into $tb_q_address__k_address__v_address__o_address__sequence_length__causal__status__return_group -color #ffff00 -radix hex
+## add_wave /apatb_fsa_stream_split_d_top/control_RRESP -into $tb_q_address__k_address__v_address__o_address__sequence_length__causal__status__return_group -radix hex
+## add_wave /apatb_fsa_stream_split_d_top/control_RDATA -into $tb_q_address__k_address__v_address__o_address__sequence_length__causal__status__return_group -radix hex
+## add_wave /apatb_fsa_stream_split_d_top/control_RREADY -into $tb_q_address__k_address__v_address__o_address__sequence_length__causal__status__return_group -color #ffff00 -radix hex
+## add_wave /apatb_fsa_stream_split_d_top/control_RVALID -into $tb_q_address__k_address__v_address__o_address__sequence_length__causal__status__return_group -color #ffff00 -radix hex
+## add_wave /apatb_fsa_stream_split_d_top/control_ARREADY -into $tb_q_address__k_address__v_address__o_address__sequence_length__causal__status__return_group -color #ffff00 -radix hex
+## add_wave /apatb_fsa_stream_split_d_top/control_ARVALID -into $tb_q_address__k_address__v_address__o_address__sequence_length__causal__status__return_group -color #ffff00 -radix hex
+## add_wave /apatb_fsa_stream_split_d_top/control_ARADDR -into $tb_q_address__k_address__v_address__o_address__sequence_length__causal__status__return_group -radix hex
+## add_wave /apatb_fsa_stream_split_d_top/control_WSTRB -into $tb_q_address__k_address__v_address__o_address__sequence_length__causal__status__return_group -radix hex
+## add_wave /apatb_fsa_stream_split_d_top/control_WDATA -into $tb_q_address__k_address__v_address__o_address__sequence_length__causal__status__return_group -radix hex
+## add_wave /apatb_fsa_stream_split_d_top/control_WREADY -into $tb_q_address__k_address__v_address__o_address__sequence_length__causal__status__return_group -color #ffff00 -radix hex
+## add_wave /apatb_fsa_stream_split_d_top/control_WVALID -into $tb_q_address__k_address__v_address__o_address__sequence_length__causal__status__return_group -color #ffff00 -radix hex
+## add_wave /apatb_fsa_stream_split_d_top/control_AWREADY -into $tb_q_address__k_address__v_address__o_address__sequence_length__causal__status__return_group -color #ffff00 -radix hex
+## add_wave /apatb_fsa_stream_split_d_top/control_AWVALID -into $tb_q_address__k_address__v_address__o_address__sequence_length__causal__status__return_group -color #ffff00 -radix hex
+## add_wave /apatb_fsa_stream_split_d_top/control_AWADDR -into $tb_q_address__k_address__v_address__o_address__sequence_length__causal__status__return_group -radix hex
+## set tbcoutputgroup [add_wave_group "C Outputs" -into $testbenchgroup]
+## set tb_o_address_group [add_wave_group o_address(axi_master) -into $tbcoutputgroup]
+## set rdata_group [add_wave_group "Read Channel" -into $tb_o_address_group]
+## set wdata_group [add_wave_group "Write Channel" -into $tb_o_address_group]
+## set ctrl_group [add_wave_group "Handshakes" -into $tb_o_address_group]
+## add_wave /apatb_fsa_stream_split_d_top/o_gmem_BUSER -into $wdata_group -radix hex
+## add_wave /apatb_fsa_stream_split_d_top/o_gmem_BID -into $wdata_group -radix hex
+## add_wave /apatb_fsa_stream_split_d_top/o_gmem_BRESP -into $wdata_group -radix hex
+## add_wave /apatb_fsa_stream_split_d_top/o_gmem_BREADY -into $ctrl_group -color #ffff00 -radix hex
+## add_wave /apatb_fsa_stream_split_d_top/o_gmem_BVALID -into $ctrl_group -color #ffff00 -radix hex
+## add_wave /apatb_fsa_stream_split_d_top/o_gmem_RRESP -into $rdata_group -radix hex
+## add_wave /apatb_fsa_stream_split_d_top/o_gmem_RUSER -into $rdata_group -radix hex
+## add_wave /apatb_fsa_stream_split_d_top/o_gmem_RID -into $rdata_group -radix hex
+## add_wave /apatb_fsa_stream_split_d_top/o_gmem_RLAST -into $ctrl_group -color #ffff00 -radix hex
+## add_wave /apatb_fsa_stream_split_d_top/o_gmem_RDATA -into $rdata_group -radix hex
+## add_wave /apatb_fsa_stream_split_d_top/o_gmem_RREADY -into $ctrl_group -color #ffff00 -radix hex
+## add_wave /apatb_fsa_stream_split_d_top/o_gmem_RVALID -into $ctrl_group -color #ffff00 -radix hex
+## add_wave /apatb_fsa_stream_split_d_top/o_gmem_ARUSER -into $rdata_group -radix hex
+## add_wave /apatb_fsa_stream_split_d_top/o_gmem_ARREGION -into $rdata_group -radix hex
+## add_wave /apatb_fsa_stream_split_d_top/o_gmem_ARQOS -into $rdata_group -radix hex
+## add_wave /apatb_fsa_stream_split_d_top/o_gmem_ARPROT -into $rdata_group -radix hex
+## add_wave /apatb_fsa_stream_split_d_top/o_gmem_ARCACHE -into $rdata_group -radix hex
+## add_wave /apatb_fsa_stream_split_d_top/o_gmem_ARLOCK -into $rdata_group -radix hex
+## add_wave /apatb_fsa_stream_split_d_top/o_gmem_ARBURST -into $rdata_group -radix hex
+## add_wave /apatb_fsa_stream_split_d_top/o_gmem_ARSIZE -into $rdata_group -radix hex
+## add_wave /apatb_fsa_stream_split_d_top/o_gmem_ARLEN -into $rdata_group -radix hex
+## add_wave /apatb_fsa_stream_split_d_top/o_gmem_ARID -into $rdata_group -radix hex
+## add_wave /apatb_fsa_stream_split_d_top/o_gmem_ARADDR -into $rdata_group -radix hex
+## add_wave /apatb_fsa_stream_split_d_top/o_gmem_ARREADY -into $ctrl_group -color #ffff00 -radix hex
+## add_wave /apatb_fsa_stream_split_d_top/o_gmem_ARVALID -into $ctrl_group -color #ffff00 -radix hex
+## add_wave /apatb_fsa_stream_split_d_top/o_gmem_WUSER -into $wdata_group -radix hex
+## add_wave /apatb_fsa_stream_split_d_top/o_gmem_WID -into $wdata_group -radix hex
+## add_wave /apatb_fsa_stream_split_d_top/o_gmem_WLAST -into $ctrl_group -color #ffff00 -radix hex
+## add_wave /apatb_fsa_stream_split_d_top/o_gmem_WSTRB -into $wdata_group -radix hex
+## add_wave /apatb_fsa_stream_split_d_top/o_gmem_WDATA -into $wdata_group -radix hex
+## add_wave /apatb_fsa_stream_split_d_top/o_gmem_WREADY -into $ctrl_group -color #ffff00 -radix hex
+## add_wave /apatb_fsa_stream_split_d_top/o_gmem_WVALID -into $ctrl_group -color #ffff00 -radix hex
+## add_wave /apatb_fsa_stream_split_d_top/o_gmem_AWUSER -into $wdata_group -radix hex
+## add_wave /apatb_fsa_stream_split_d_top/o_gmem_AWREGION -into $wdata_group -radix hex
+## add_wave /apatb_fsa_stream_split_d_top/o_gmem_AWQOS -into $wdata_group -radix hex
+## add_wave /apatb_fsa_stream_split_d_top/o_gmem_AWPROT -into $wdata_group -radix hex
+## add_wave /apatb_fsa_stream_split_d_top/o_gmem_AWCACHE -into $wdata_group -radix hex
+## add_wave /apatb_fsa_stream_split_d_top/o_gmem_AWLOCK -into $wdata_group -radix hex
+## add_wave /apatb_fsa_stream_split_d_top/o_gmem_AWBURST -into $wdata_group -radix hex
+## add_wave /apatb_fsa_stream_split_d_top/o_gmem_AWSIZE -into $wdata_group -radix hex
+## add_wave /apatb_fsa_stream_split_d_top/o_gmem_AWLEN -into $wdata_group -radix hex
+## add_wave /apatb_fsa_stream_split_d_top/o_gmem_AWID -into $wdata_group -radix hex
+## add_wave /apatb_fsa_stream_split_d_top/o_gmem_AWADDR -into $wdata_group -radix hex
+## add_wave /apatb_fsa_stream_split_d_top/o_gmem_AWREADY -into $ctrl_group -color #ffff00 -radix hex
+## add_wave /apatb_fsa_stream_split_d_top/o_gmem_AWVALID -into $ctrl_group -color #ffff00 -radix hex
+## set tbcinputgroup [add_wave_group "C Inputs" -into $testbenchgroup]
+## set tb_v_address_group [add_wave_group v_address(axi_master) -into $tbcinputgroup]
+## set rdata_group [add_wave_group "Read Channel" -into $tb_v_address_group]
+## set wdata_group [add_wave_group "Write Channel" -into $tb_v_address_group]
+## set ctrl_group [add_wave_group "Handshakes" -into $tb_v_address_group]
+## add_wave /apatb_fsa_stream_split_d_top/v_gmem_BUSER -into $wdata_group -radix hex
+## add_wave /apatb_fsa_stream_split_d_top/v_gmem_BID -into $wdata_group -radix hex
+## add_wave /apatb_fsa_stream_split_d_top/v_gmem_BRESP -into $wdata_group -radix hex
+## add_wave /apatb_fsa_stream_split_d_top/v_gmem_BREADY -into $ctrl_group -color #ffff00 -radix hex
+## add_wave /apatb_fsa_stream_split_d_top/v_gmem_BVALID -into $ctrl_group -color #ffff00 -radix hex
+## add_wave /apatb_fsa_stream_split_d_top/v_gmem_RRESP -into $rdata_group -radix hex
+## add_wave /apatb_fsa_stream_split_d_top/v_gmem_RUSER -into $rdata_group -radix hex
+## add_wave /apatb_fsa_stream_split_d_top/v_gmem_RID -into $rdata_group -radix hex
+## add_wave /apatb_fsa_stream_split_d_top/v_gmem_RLAST -into $ctrl_group -color #ffff00 -radix hex
+## add_wave /apatb_fsa_stream_split_d_top/v_gmem_RDATA -into $rdata_group -radix hex
+## add_wave /apatb_fsa_stream_split_d_top/v_gmem_RREADY -into $ctrl_group -color #ffff00 -radix hex
+## add_wave /apatb_fsa_stream_split_d_top/v_gmem_RVALID -into $ctrl_group -color #ffff00 -radix hex
+## add_wave /apatb_fsa_stream_split_d_top/v_gmem_ARUSER -into $rdata_group -radix hex
+## add_wave /apatb_fsa_stream_split_d_top/v_gmem_ARREGION -into $rdata_group -radix hex
+## add_wave /apatb_fsa_stream_split_d_top/v_gmem_ARQOS -into $rdata_group -radix hex
+## add_wave /apatb_fsa_stream_split_d_top/v_gmem_ARPROT -into $rdata_group -radix hex
+## add_wave /apatb_fsa_stream_split_d_top/v_gmem_ARCACHE -into $rdata_group -radix hex
+## add_wave /apatb_fsa_stream_split_d_top/v_gmem_ARLOCK -into $rdata_group -radix hex
+## add_wave /apatb_fsa_stream_split_d_top/v_gmem_ARBURST -into $rdata_group -radix hex
+## add_wave /apatb_fsa_stream_split_d_top/v_gmem_ARSIZE -into $rdata_group -radix hex
+## add_wave /apatb_fsa_stream_split_d_top/v_gmem_ARLEN -into $rdata_group -radix hex
+## add_wave /apatb_fsa_stream_split_d_top/v_gmem_ARID -into $rdata_group -radix hex
+## add_wave /apatb_fsa_stream_split_d_top/v_gmem_ARADDR -into $rdata_group -radix hex
+## add_wave /apatb_fsa_stream_split_d_top/v_gmem_ARREADY -into $ctrl_group -color #ffff00 -radix hex
+## add_wave /apatb_fsa_stream_split_d_top/v_gmem_ARVALID -into $ctrl_group -color #ffff00 -radix hex
+## add_wave /apatb_fsa_stream_split_d_top/v_gmem_WUSER -into $wdata_group -radix hex
+## add_wave /apatb_fsa_stream_split_d_top/v_gmem_WID -into $wdata_group -radix hex
+## add_wave /apatb_fsa_stream_split_d_top/v_gmem_WLAST -into $ctrl_group -color #ffff00 -radix hex
+## add_wave /apatb_fsa_stream_split_d_top/v_gmem_WSTRB -into $wdata_group -radix hex
+## add_wave /apatb_fsa_stream_split_d_top/v_gmem_WDATA -into $wdata_group -radix hex
+## add_wave /apatb_fsa_stream_split_d_top/v_gmem_WREADY -into $ctrl_group -color #ffff00 -radix hex
+## add_wave /apatb_fsa_stream_split_d_top/v_gmem_WVALID -into $ctrl_group -color #ffff00 -radix hex
+## add_wave /apatb_fsa_stream_split_d_top/v_gmem_AWUSER -into $wdata_group -radix hex
+## add_wave /apatb_fsa_stream_split_d_top/v_gmem_AWREGION -into $wdata_group -radix hex
+## add_wave /apatb_fsa_stream_split_d_top/v_gmem_AWQOS -into $wdata_group -radix hex
+## add_wave /apatb_fsa_stream_split_d_top/v_gmem_AWPROT -into $wdata_group -radix hex
+## add_wave /apatb_fsa_stream_split_d_top/v_gmem_AWCACHE -into $wdata_group -radix hex
+## add_wave /apatb_fsa_stream_split_d_top/v_gmem_AWLOCK -into $wdata_group -radix hex
+## add_wave /apatb_fsa_stream_split_d_top/v_gmem_AWBURST -into $wdata_group -radix hex
+## add_wave /apatb_fsa_stream_split_d_top/v_gmem_AWSIZE -into $wdata_group -radix hex
+## add_wave /apatb_fsa_stream_split_d_top/v_gmem_AWLEN -into $wdata_group -radix hex
+## add_wave /apatb_fsa_stream_split_d_top/v_gmem_AWID -into $wdata_group -radix hex
+## add_wave /apatb_fsa_stream_split_d_top/v_gmem_AWADDR -into $wdata_group -radix hex
+## add_wave /apatb_fsa_stream_split_d_top/v_gmem_AWREADY -into $ctrl_group -color #ffff00 -radix hex
+## add_wave /apatb_fsa_stream_split_d_top/v_gmem_AWVALID -into $ctrl_group -color #ffff00 -radix hex
+## set tb_k_address_group [add_wave_group k_address(axi_master) -into $tbcinputgroup]
+## set rdata_group [add_wave_group "Read Channel" -into $tb_k_address_group]
+## set wdata_group [add_wave_group "Write Channel" -into $tb_k_address_group]
+## set ctrl_group [add_wave_group "Handshakes" -into $tb_k_address_group]
+## add_wave /apatb_fsa_stream_split_d_top/k_gmem_BUSER -into $wdata_group -radix hex
+## add_wave /apatb_fsa_stream_split_d_top/k_gmem_BID -into $wdata_group -radix hex
+## add_wave /apatb_fsa_stream_split_d_top/k_gmem_BRESP -into $wdata_group -radix hex
+## add_wave /apatb_fsa_stream_split_d_top/k_gmem_BREADY -into $ctrl_group -color #ffff00 -radix hex
+## add_wave /apatb_fsa_stream_split_d_top/k_gmem_BVALID -into $ctrl_group -color #ffff00 -radix hex
+## add_wave /apatb_fsa_stream_split_d_top/k_gmem_RRESP -into $rdata_group -radix hex
+## add_wave /apatb_fsa_stream_split_d_top/k_gmem_RUSER -into $rdata_group -radix hex
+## add_wave /apatb_fsa_stream_split_d_top/k_gmem_RID -into $rdata_group -radix hex
+## add_wave /apatb_fsa_stream_split_d_top/k_gmem_RLAST -into $ctrl_group -color #ffff00 -radix hex
+## add_wave /apatb_fsa_stream_split_d_top/k_gmem_RDATA -into $rdata_group -radix hex
+## add_wave /apatb_fsa_stream_split_d_top/k_gmem_RREADY -into $ctrl_group -color #ffff00 -radix hex
+## add_wave /apatb_fsa_stream_split_d_top/k_gmem_RVALID -into $ctrl_group -color #ffff00 -radix hex
+## add_wave /apatb_fsa_stream_split_d_top/k_gmem_ARUSER -into $rdata_group -radix hex
+## add_wave /apatb_fsa_stream_split_d_top/k_gmem_ARREGION -into $rdata_group -radix hex
+## add_wave /apatb_fsa_stream_split_d_top/k_gmem_ARQOS -into $rdata_group -radix hex
+## add_wave /apatb_fsa_stream_split_d_top/k_gmem_ARPROT -into $rdata_group -radix hex
+## add_wave /apatb_fsa_stream_split_d_top/k_gmem_ARCACHE -into $rdata_group -radix hex
+## add_wave /apatb_fsa_stream_split_d_top/k_gmem_ARLOCK -into $rdata_group -radix hex
+## add_wave /apatb_fsa_stream_split_d_top/k_gmem_ARBURST -into $rdata_group -radix hex
+## add_wave /apatb_fsa_stream_split_d_top/k_gmem_ARSIZE -into $rdata_group -radix hex
+## add_wave /apatb_fsa_stream_split_d_top/k_gmem_ARLEN -into $rdata_group -radix hex
+## add_wave /apatb_fsa_stream_split_d_top/k_gmem_ARID -into $rdata_group -radix hex
+## add_wave /apatb_fsa_stream_split_d_top/k_gmem_ARADDR -into $rdata_group -radix hex
+## add_wave /apatb_fsa_stream_split_d_top/k_gmem_ARREADY -into $ctrl_group -color #ffff00 -radix hex
+## add_wave /apatb_fsa_stream_split_d_top/k_gmem_ARVALID -into $ctrl_group -color #ffff00 -radix hex
+## add_wave /apatb_fsa_stream_split_d_top/k_gmem_WUSER -into $wdata_group -radix hex
+## add_wave /apatb_fsa_stream_split_d_top/k_gmem_WID -into $wdata_group -radix hex
+## add_wave /apatb_fsa_stream_split_d_top/k_gmem_WLAST -into $ctrl_group -color #ffff00 -radix hex
+## add_wave /apatb_fsa_stream_split_d_top/k_gmem_WSTRB -into $wdata_group -radix hex
+## add_wave /apatb_fsa_stream_split_d_top/k_gmem_WDATA -into $wdata_group -radix hex
+## add_wave /apatb_fsa_stream_split_d_top/k_gmem_WREADY -into $ctrl_group -color #ffff00 -radix hex
+## add_wave /apatb_fsa_stream_split_d_top/k_gmem_WVALID -into $ctrl_group -color #ffff00 -radix hex
+## add_wave /apatb_fsa_stream_split_d_top/k_gmem_AWUSER -into $wdata_group -radix hex
+## add_wave /apatb_fsa_stream_split_d_top/k_gmem_AWREGION -into $wdata_group -radix hex
+## add_wave /apatb_fsa_stream_split_d_top/k_gmem_AWQOS -into $wdata_group -radix hex
+## add_wave /apatb_fsa_stream_split_d_top/k_gmem_AWPROT -into $wdata_group -radix hex
+## add_wave /apatb_fsa_stream_split_d_top/k_gmem_AWCACHE -into $wdata_group -radix hex
+## add_wave /apatb_fsa_stream_split_d_top/k_gmem_AWLOCK -into $wdata_group -radix hex
+## add_wave /apatb_fsa_stream_split_d_top/k_gmem_AWBURST -into $wdata_group -radix hex
+## add_wave /apatb_fsa_stream_split_d_top/k_gmem_AWSIZE -into $wdata_group -radix hex
+## add_wave /apatb_fsa_stream_split_d_top/k_gmem_AWLEN -into $wdata_group -radix hex
+## add_wave /apatb_fsa_stream_split_d_top/k_gmem_AWID -into $wdata_group -radix hex
+## add_wave /apatb_fsa_stream_split_d_top/k_gmem_AWADDR -into $wdata_group -radix hex
+## add_wave /apatb_fsa_stream_split_d_top/k_gmem_AWREADY -into $ctrl_group -color #ffff00 -radix hex
+## add_wave /apatb_fsa_stream_split_d_top/k_gmem_AWVALID -into $ctrl_group -color #ffff00 -radix hex
+## set tb_q_address_group [add_wave_group q_address(axi_master) -into $tbcinputgroup]
+## set rdata_group [add_wave_group "Read Channel" -into $tb_q_address_group]
+## set wdata_group [add_wave_group "Write Channel" -into $tb_q_address_group]
+## set ctrl_group [add_wave_group "Handshakes" -into $tb_q_address_group]
+## add_wave /apatb_fsa_stream_split_d_top/q_gmem_BUSER -into $wdata_group -radix hex
+## add_wave /apatb_fsa_stream_split_d_top/q_gmem_BID -into $wdata_group -radix hex
+## add_wave /apatb_fsa_stream_split_d_top/q_gmem_BRESP -into $wdata_group -radix hex
+## add_wave /apatb_fsa_stream_split_d_top/q_gmem_BREADY -into $ctrl_group -color #ffff00 -radix hex
+## add_wave /apatb_fsa_stream_split_d_top/q_gmem_BVALID -into $ctrl_group -color #ffff00 -radix hex
+## add_wave /apatb_fsa_stream_split_d_top/q_gmem_RRESP -into $rdata_group -radix hex
+## add_wave /apatb_fsa_stream_split_d_top/q_gmem_RUSER -into $rdata_group -radix hex
+## add_wave /apatb_fsa_stream_split_d_top/q_gmem_RID -into $rdata_group -radix hex
+## add_wave /apatb_fsa_stream_split_d_top/q_gmem_RLAST -into $ctrl_group -color #ffff00 -radix hex
+## add_wave /apatb_fsa_stream_split_d_top/q_gmem_RDATA -into $rdata_group -radix hex
+## add_wave /apatb_fsa_stream_split_d_top/q_gmem_RREADY -into $ctrl_group -color #ffff00 -radix hex
+## add_wave /apatb_fsa_stream_split_d_top/q_gmem_RVALID -into $ctrl_group -color #ffff00 -radix hex
+## add_wave /apatb_fsa_stream_split_d_top/q_gmem_ARUSER -into $rdata_group -radix hex
+## add_wave /apatb_fsa_stream_split_d_top/q_gmem_ARREGION -into $rdata_group -radix hex
+## add_wave /apatb_fsa_stream_split_d_top/q_gmem_ARQOS -into $rdata_group -radix hex
+## add_wave /apatb_fsa_stream_split_d_top/q_gmem_ARPROT -into $rdata_group -radix hex
+## add_wave /apatb_fsa_stream_split_d_top/q_gmem_ARCACHE -into $rdata_group -radix hex
+## add_wave /apatb_fsa_stream_split_d_top/q_gmem_ARLOCK -into $rdata_group -radix hex
+## add_wave /apatb_fsa_stream_split_d_top/q_gmem_ARBURST -into $rdata_group -radix hex
+## add_wave /apatb_fsa_stream_split_d_top/q_gmem_ARSIZE -into $rdata_group -radix hex
+## add_wave /apatb_fsa_stream_split_d_top/q_gmem_ARLEN -into $rdata_group -radix hex
+## add_wave /apatb_fsa_stream_split_d_top/q_gmem_ARID -into $rdata_group -radix hex
+## add_wave /apatb_fsa_stream_split_d_top/q_gmem_ARADDR -into $rdata_group -radix hex
+## add_wave /apatb_fsa_stream_split_d_top/q_gmem_ARREADY -into $ctrl_group -color #ffff00 -radix hex
+## add_wave /apatb_fsa_stream_split_d_top/q_gmem_ARVALID -into $ctrl_group -color #ffff00 -radix hex
+## add_wave /apatb_fsa_stream_split_d_top/q_gmem_WUSER -into $wdata_group -radix hex
+## add_wave /apatb_fsa_stream_split_d_top/q_gmem_WID -into $wdata_group -radix hex
+## add_wave /apatb_fsa_stream_split_d_top/q_gmem_WLAST -into $ctrl_group -color #ffff00 -radix hex
+## add_wave /apatb_fsa_stream_split_d_top/q_gmem_WSTRB -into $wdata_group -radix hex
+## add_wave /apatb_fsa_stream_split_d_top/q_gmem_WDATA -into $wdata_group -radix hex
+## add_wave /apatb_fsa_stream_split_d_top/q_gmem_WREADY -into $ctrl_group -color #ffff00 -radix hex
+## add_wave /apatb_fsa_stream_split_d_top/q_gmem_WVALID -into $ctrl_group -color #ffff00 -radix hex
+## add_wave /apatb_fsa_stream_split_d_top/q_gmem_AWUSER -into $wdata_group -radix hex
+## add_wave /apatb_fsa_stream_split_d_top/q_gmem_AWREGION -into $wdata_group -radix hex
+## add_wave /apatb_fsa_stream_split_d_top/q_gmem_AWQOS -into $wdata_group -radix hex
+## add_wave /apatb_fsa_stream_split_d_top/q_gmem_AWPROT -into $wdata_group -radix hex
+## add_wave /apatb_fsa_stream_split_d_top/q_gmem_AWCACHE -into $wdata_group -radix hex
+## add_wave /apatb_fsa_stream_split_d_top/q_gmem_AWLOCK -into $wdata_group -radix hex
+## add_wave /apatb_fsa_stream_split_d_top/q_gmem_AWBURST -into $wdata_group -radix hex
+## add_wave /apatb_fsa_stream_split_d_top/q_gmem_AWSIZE -into $wdata_group -radix hex
+## add_wave /apatb_fsa_stream_split_d_top/q_gmem_AWLEN -into $wdata_group -radix hex
+## add_wave /apatb_fsa_stream_split_d_top/q_gmem_AWID -into $wdata_group -radix hex
+## add_wave /apatb_fsa_stream_split_d_top/q_gmem_AWADDR -into $wdata_group -radix hex
+## add_wave /apatb_fsa_stream_split_d_top/q_gmem_AWREADY -into $ctrl_group -color #ffff00 -radix hex
+## add_wave /apatb_fsa_stream_split_d_top/q_gmem_AWVALID -into $ctrl_group -color #ffff00 -radix hex
+## save_wave_config fsa_stream_split_d.wcfg
+## run all
+////////////////////////////////////////////////////////////////////////////////////
+// Inter-Transaction Progress: Completed Transaction / Total Transaction
+// Intra-Transaction Progress: Measured Latency / Latency Estimation * 100%
+//
+// RTL Simulation : "Inter-Transaction Progress" ["Intra-Transaction Progress"] @ "Simulation Time"
+////////////////////////////////////////////////////////////////////////////////////
+// RTL Simulation : 0 / 1 [0.00%] @ "125000"
+// RTL Simulation : 1 / 1 [100.00%] @ "105985000"
+////////////////////////////////////////////////////////////////////////////////////
+$finish called at time : 106045 ns : File "/home/xiexinyu/H1_H2_20261201/H1/hls/fsa_stream_split_d/build/solution1/sim/verilog/fsa_stream_split_d.autotb.v" Line 905
+run: Time (s): cpu = 00:01:26 ; elapsed = 00:01:26 . Memory (MB): peak = 5530.695 ; gain = 128.000 ; free physical = 24925 ; free virtual = 63485
+## quit
+INFO: xsimkernel Simulation Memory Usage: 591840 KB (Peak: 600036 KB), Simulation CPU Usage: 43070 ms
+INFO: [Common 17-206] Exiting xsim at Tue Dec  1 12:20:12 2026...
+INFO: [COSIM 212-316] Starting C post checking ...
+[rtl-timeline-input] L=16 causal=0 seed=20261129 hash=0x73c226fe031dd65
+[rtl-timeline-output] words=1024 hash=0xa24e0e102f141790
+[rtl-timeline-result] PASS
+INFO: [COSIM 212-1000] *** C/RTL co-simulation finished: PASS ***
+INFO: [COSIM 212-211] II is measurable only when transaction number is greater than 1 in RTL simulation. Otherwise, they will be marked as all NA. If user wants to calculate them, please make sure there are at least 2 transactions in RTL simulation.
+INFO: [HLS 200-2161] Finished Command cosim_design Elapsed time: 00:58:45; Allocated memory: 62.730 MB.
+INFO: [HLS 200-112] Total CPU user time: 4291.6 seconds. Total CPU system time: 41.03 seconds. Total elapsed time: 3542.17 seconds; peak allocated memory: 703.336 MB.
+INFO: [vitis-run 60-791] Total elapsed time: 0h 59m 3s
+INFO: [vitis-run 60-1662] Stopping dispatch session having empty uuid.

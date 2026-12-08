@@ -1,0 +1,128 @@
+--- B/src/stream/split_d/split_d_controller.cpp
++++ H1H2/src/stream/split_d/split_d_controller.cpp
+@@ -357,7 +357,7 @@
+             constexpr int pv_wave_operations =
+                 PE_DIM+detail::PV_INTERLEAVE-1;
+             constexpr int pv_group_operations =
+-                pv_wave_operations+detail::PV_INTERLEAVE;
++                PE_DIM+detail::PV_INTERLEAVE;
+             constexpr int pv_groups =
+                 (HEAD_DIM+detail::PV_INTERLEAVE-1)/
+                 detail::PV_INTERLEAVE;
+@@ -383,6 +383,26 @@
+                     remaining_features<detail::PV_INTERLEAVE
+                         ? remaining_features : detail::PV_INTERLEAVE;
+ 
++                // The previous wave has completed one more context at the
++                // last PE row.  Update it while the next wave is in flight.
++                const int completed_context = pv_group_operation-PE_DIM;
++                if(completed_context>=0 &&
++                        completed_context<active_contexts){
++                    const int feature = feature_base+completed_context;
++                    for(int col=0; col<QUERY_BLOCK_COLS; ++col){
++                        #pragma HLS UNROLL
++                        acc_a[col] = alpha[col];
++                        acc_b[col] = output_acc[col][feature];
++                        acc_c[col] = pv_sum[completed_context][col];
++                    }
++                    detail::runAccumulatorColumns(
++                        false, acc_a, acc_b, acc_c, acc_result
++                    );
++                    for(int col=0; col<QUERY_BLOCK_COLS; ++col){
++                        #pragma HLS UNROLL
++                        output_acc[col][feature] = acc_result[col];
++                    }
++                }
+                 if(pv_group_operation<pv_wave_operations){
+                     const int wave = pv_group_operation;
+                     detail::clearOperands(operand_b, operand_c);
+@@ -418,26 +438,6 @@
+                             }
+                         }
+                     }
+-                }else{
+-                    const int context =
+-                        pv_group_operation-pv_wave_operations;
+-                    if(context<active_contexts){
+-                        const int feature = feature_base+context;
+-                        for(int col=0; col<QUERY_BLOCK_COLS; ++col){
+-                            #pragma HLS UNROLL
+-                            acc_a[col] = alpha[col];
+-                            acc_b[col] = output_acc[col][feature];
+-                            acc_c[col] = pv_sum[context][col];
+-                        }
+-                        detail::runAccumulatorColumns(
+-                            false, acc_a, acc_b, acc_c, acc_result
+-                        );
+-                        for(int col=0; col<QUERY_BLOCK_COLS; ++col){
+-                            #pragma HLS UNROLL
+-                            output_acc[col][feature] = acc_result[col];
+-                            pv_sum[context][col] = accZero();
+-                        }
+-                    }
+                 }
+                 ++pv_group_operation;
+                 if(pv_group_operation==pv_group_operations){
+@@ -531,17 +531,31 @@
+         }
+     }
+ 
+-    void gatherQueryTile(dma_word_t o_address[MAX_O_WORDS], const unsigned query_base, const unsigned active_queries, hls::stream<acc_t>& output0, hls::stream<acc_t>& output1){
++    void packQueryTile(const unsigned active_queries, hls::stream<acc_t>& output0, hls::stream<acc_t>& output1, hls::stream<dma_word_t>& packed_output){
+         #pragma HLS INLINE off
+-        acc_t normalized[PE_DIM][HEAD_DIM]{};
+-        #pragma HLS ARRAY_PARTITION variable=normalized complete dim=1
+         for(int col=0; col<PE_DIM; ++col){
++            acc_t first = accZero();
+             for(int feature=0; feature<HEAD_DIM; ++feature){
+                 #pragma HLS PIPELINE II=1
+-                normalized[col][feature] = col<QUERY_BLOCK_COLS ? output0.read() : output1.read();
+-            }
+-        }
+-        storeOutputTile(o_address, query_base, active_queries, normalized);
++                const acc_t value = col<QUERY_BLOCK_COLS ? output0.read() : output1.read();
++                if((feature & 1)==0){
++                    first = value;
++                }else if((unsigned)col<active_queries){
++                    acc_t values[O_ACCS_PER_WORD] = {first, value};
++                    #pragma HLS ARRAY_PARTITION variable=values complete dim=1
++                    packed_output.write(dma_pack_acc_word(values));
++                }
++            }
++        }
++    }
++    void writeQueryTile(dma_word_t o_address[MAX_O_WORDS], const unsigned query_base, const unsigned active_queries, hls::stream<dma_word_t>& packed_output){
++        #pragma HLS INLINE off
++        const unsigned output_base = query_base*(unsigned)O_WORDS_PER_TOKEN;
++        const unsigned total_words = active_queries*(unsigned)O_WORDS_PER_TOKEN;
++        for(unsigned index=0; index<total_words; ++index){
++            #pragma HLS PIPELINE II=1
++            o_address[output_base+index] = packed_output.read();
++        }
+     }
+ 
+     void runQueryTile(const dma_word_t q_address[MAX_QKV_WORDS], const dma_word_t k_address[MAX_QKV_WORDS], const dma_word_t v_address[MAX_QKV_WORDS], dma_word_t o_address[MAX_O_WORDS], const QueryTileHeader header){
+@@ -551,6 +565,7 @@
+         hls::stream<dma_word_t> q0("q0"), q1("q1");
+         hls::stream<KeyValuePacket> kv0("kv0"), kv1("kv1");
+         hls::stream<acc_t> output0("output0"), output1("output1");
++        hls::stream<dma_word_t> packed_output("packed_output");
+         #pragma HLS STREAM variable=header0 depth=2
+         #pragma HLS STREAM variable=header1 depth=2
+         #pragma HLS STREAM variable=q0 depth=8
+@@ -559,12 +574,14 @@
+         #pragma HLS STREAM variable=kv1 depth=8
+         #pragma HLS STREAM variable=output0 depth=8
+         #pragma HLS STREAM variable=output1 depth=8
++        #pragma HLS STREAM variable=packed_output depth=64
+         distributeQueryTile(q_address, k_address, v_address, header, header0, header1, q0, q1, kv0, kv1);
+         runQueryBlock<0>(header0, q0, kv0, output0);
+ #if FSA_SPLIT_D_QUERY_BLOCK_COLS<FSA_SPLIT_D_PE_DIM
+         runQueryBlock<1>(header1, q1, kv1, output1);
+ #endif
+-        gatherQueryTile(o_address, header.query_base, header.active_queries, output0, output1);
++        packQueryTile(header.active_queries, output0, output1, packed_output);
++        writeQueryTile(o_address, header.query_base, header.active_queries, packed_output);
+     }
+ 
+ }  // namespace detail

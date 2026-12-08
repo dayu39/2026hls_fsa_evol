@@ -1,0 +1,8 @@
+﻿B ap_start [0, 36216] ap_done [36178, 47838] W 2112 AW 33
+B tx 1 cycles 36178 W 1088 AW 17 bursts 17 address beats 1088 unique addresses 1088
+B tx 2 cycles 11622 W 1024 AW 16 bursts 16 address beats 1024 unique addresses 1024
+H2 ap_start [0, 33171] ap_done [33130, 45454] W 2112 AW 33
+H2 tx 1 cycles 33130 W 1088 AW 17 bursts 17 address beats 1088 unique addresses 1088
+H2 tx 2 cycles 12283 W 1024 AW 16 bursts 16 address beats 1024 unique addresses 1024
+compare tx 1 different WDATA 0 first difference [] AW equal True beat addresses equal True
+compare tx 2 different WDATA 0 first difference [] AW equal True beat addresses equal True

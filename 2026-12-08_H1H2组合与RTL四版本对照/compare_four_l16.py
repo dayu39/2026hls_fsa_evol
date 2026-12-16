@@ -32,7 +32,9 @@ for name, trace in traces.items():
           "last_W", trace["w"][-1]["cycle"],
           "last_B", trace["bvalid"][-1])
 
-bitwise = (root / "H2_L16_bitwise_compare.txt").read_text(encoding="utf-8")
+bitwise_path = root / "H2_L16_bitwise_compare.txt"
+bitwise_raw = bitwise_path.read_bytes()
+bitwise = bitwise_raw.decode("utf-16" if bitwise_raw.startswith((b"\xff\xfe", b"\xfe\xff")) else "utf-8")
 assert "bitwise_equal=PASS" in bitwise and "different_words=0" in bitwise
 print("H2", "ap_done", 10563, "W", 1024, "different_words", 0,
       "source", "archived fixed-input RTL report")

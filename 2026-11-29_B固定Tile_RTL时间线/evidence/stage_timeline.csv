@@ -1,0 +1,28 @@
+﻿阶段,首次有效/开始拍,全部完成/最后一拍,取值依据
+worker0: QK PE 部分和,1560,2830,PE 完成事件 1..128；第 128 次完成后全部 score 可用
+worker0: SUB_MAX 与 SCALE,2864,2874,PE 完成事件 129..130
+worker0: 有效指数权重,2886,2901,PWL PE 完成事件 131..138 且 out_exp2 命中
+worker0: 全部 8 段 PWL 扫描,2886,2921,PE 完成事件 131..138
+worker0: 行和 PE 部分和,2941,3091,PE 完成事件 139..154
+worker0: running_sum 更新,3099,3099,Accumulator 完成事件 3
+worker0: PV PE 部分和,3113,7983,PE 完成事件 155..522
+worker0: PV feature 写入 output_acc,3341,8061,output_acc_we0；每 bank 128 次写入
+worker0: 倒数,8066,8234,reciprocalColumns ap_start 至 ap_ready/ap_done
+worker0: 最终归一化,8243,8370,Accumulator 完成事件 132..259
+worker0: 内部结果流,8373,9396,output_write && output_full_n
+worker1: QK PE 部分和,1560,2830,PE 完成事件 1..128；第 128 次完成后全部 score 可用
+worker1: SUB_MAX 与 SCALE,2864,2874,PE 完成事件 129..130
+worker1: 有效指数权重,2886,2906,PWL PE 完成事件 131..138 且 out_exp2 命中
+worker1: 全部 8 段 PWL 扫描,2886,2921,PE 完成事件 131..138
+worker1: 行和 PE 部分和,2941,3091,PE 完成事件 139..154
+worker1: running_sum 更新,3099,3099,Accumulator 完成事件 3
+worker1: PV PE 部分和,3113,7983,PE 完成事件 155..522
+worker1: PV feature 写入 output_acc,3341,8061,output_acc_we0；每 bank 128 次写入
+worker1: 倒数,8066,8234,reciprocalColumns ap_start 至 ap_ready/ap_done
+worker1: 最终归一化,8243,8370,Accumulator 完成事件 132..259
+worker1: 内部结果流,8373,10414,output_write && output_full_n
+顶层: ap_start 到 ap_done,0,11622,顶层 ap_start/ap_done
+顶层: Q 读入,78,588,AXI RVALID && RREADY
+顶层: K/V 读入,669,1179,两个 AXI 通道的 RVALID && RREADY
+顶层: 输出 AXI 写入,10498,11551,AXI WVALID && WREADY
+顶层: 最后写响应,11617,11617,AXI BVALID

@@ -1,0 +1,14 @@
+Generated RTL from the exact B/H2 PE16/head128 Vitis HLS 2024.2 builds:
+
+B_runQueryTile.v:1294: assign ap_done = gatherQueryTile_U0_ap_done;
+H2_runQueryTile.v:1394: assign ap_done = writeQueryTile_U0_ap_done;
+
+Both instantiate output1_U as fsa_stream_split_d_fifo_w32_d8_S.
+H2_runQueryTile.v:1275 connects output1_U.reset to runQueryTile.ap_rst.
+H2_runQueryTile.v:1280 connects its if_write to worker 1 output1_write.
+H2_runQueryTile.v:1283 connects its if_read to packQueryTile output1_read.
+
+In the one-request L17 H2 VCD, queue reset occurs only before the first top ap_start.
+The first tile drains to count 0; the second tile count reaches 8 and stays 8 through
+runQueryTile.ap_done and top ap_done. Neither worker 1 nor packQueryTile reports ap_done
+for the second tile before simulation ends.

@@ -1,0 +1,58 @@
+{
+  "first_pe": 3104,
+  "first_group_pe_starts": [
+    3104,
+    3114,
+    3124,
+    3134,
+    3144,
+    3154,
+    3164,
+    3174,
+    3184,
+    3194,
+    3204,
+    3214,
+    3224,
+    3234,
+    3244,
+    3254,
+    3264,
+    3274,
+    3284,
+    3294,
+    3304,
+    3314,
+    3324
+  ],
+  "first_group_acc_starts": [
+    3264,
+    3274,
+    3284,
+    3294,
+    3304,
+    3314,
+    3324,
+    3334
+  ],
+  "first_group_output_writes": [
+    3271,
+    3281,
+    3291,
+    3301,
+    3311,
+    3321,
+    3331,
+    3341
+  ],
+  "last_pe_start": 6924,
+  "last_output_acc_write": 6941,
+  "last_worker1_output_acc_write": 6941,
+  "all_event_counts": {
+    "pe_start": 368,
+    "acc_start": 128,
+    "output_write": 128,
+    "ap_start": 1,
+    "worker1_output_write": 128
+  }
+}

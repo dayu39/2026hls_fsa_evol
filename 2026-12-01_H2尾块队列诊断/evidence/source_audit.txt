@@ -1,0 +1,3 @@
+B_two versus B, all src/ and include/ files: 0 differences.
+H2_two versus H2, all src/ and include/ files: 0 differences.
+The only two-request changes are identical testbench and Tcl macro additions in B_two/H2_two.

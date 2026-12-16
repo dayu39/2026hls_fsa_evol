@@ -1,0 +1,11 @@
+event,baseline_cycle,candidate_cycle,candidate_minus_baseline,source
+last_normalized_value,8370,8370,0,selected_internal_VCD
+worker1_last_output_accepted,10414,10414,0,top_VCD
+first_axi_write_handshake,10498,8510,-1988,top_VCD
+last_axi_write_handshake,11551,10492,-1059,top_VCD
+last_axi_write_response_BVALID,11617,10558,-1059,top_VCD
+top_ap_done,11622,10563,-1059,top_VCD
+axi_write_beats,1024,1024,0,top_VCD
+axi_bursts_WLAST,16,16,0,top_VCD
+cosim_tool_transaction_cycles,11704,10647,-1057,cosim_report
+HLS_run_static_min_cycles,9403,9403,0,csynth_report

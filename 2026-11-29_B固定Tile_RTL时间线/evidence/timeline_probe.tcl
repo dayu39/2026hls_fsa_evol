@@ -1,0 +1,7 @@
+open_vcd timeline_probe.vcd
+log_vcd /apatb_fsa_stream_split_d_top/AESL_inst_fsa_stream_split_d/ap_clk
+log_vcd /apatb_fsa_stream_split_d_top/AESL_inst_fsa_stream_split_d/ap_start
+log_vcd /apatb_fsa_stream_split_d_top/AESL_inst_fsa_stream_split_d/ap_done
+run 100 ns
+close_vcd
+quit

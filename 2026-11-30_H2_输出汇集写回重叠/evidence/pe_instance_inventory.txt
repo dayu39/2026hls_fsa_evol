@@ -1,0 +1,6 @@
+Candidate generated Verilog instance search:
+
+candidate_worker0_outline.v:13763: fsa_stream_split_d_runPeArray grp_runPeArray_fu_5762(
+candidate_worker1_outline.v:13763: fsa_stream_split_d_runPeArray grp_runPeArray_fu_5762(
+
+One runPeArray instance per query worker; two total. The candidate top-level CSynth report also keeps DSP=352, equal to B.

@@ -1,0 +1,52 @@
+[
+  {
+    "target": 2,
+    "R": 8,
+    "D": 128,
+    "W": 8,
+    "L": 8,
+    "causal": 0,
+    "ipe": 2,
+    "latency": 5,
+    "F": 6,
+    "ii": 6,
+    "pv": 1540,
+    "qk": 769,
+    "req": 5122,
+    "observed_pv_min_gap": 6,
+    "raw_warning": true,
+    "hls_C": 9,
+    "rtl_C": 10,
+    "qk_ii": 6,
+    "feedback_range": [
+      5,
+      6
+    ],
+    "basis": "H1 RAW, PE latency plus one feedback register as point assumption; actual resource floor from instance report. Same QK and C, delta_other=0. If constraints duplicate probe targets 4 then 8."
+  },
+  {
+    "target": 10,
+    "R": 8,
+    "D": 128,
+    "W": 8,
+    "L": 8,
+    "causal": 0,
+    "ipe": 10,
+    "latency": 19,
+    "F": 20,
+    "ii": 20,
+    "pv": 5122,
+    "qk": 2561,
+    "req": 10717,
+    "observed_pv_min_gap": 20,
+    "raw_warning": true,
+    "hls_C": 21,
+    "rtl_C": 22,
+    "qk_ii": 20,
+    "feedback_range": [
+      19,
+      20
+    ],
+    "basis": "H1 RAW, PE latency plus one feedback register as point assumption; actual resource floor from instance report. Same QK and C, delta_other=0. If constraints duplicate probe targets 4 then 8."
+  }
+]

@@ -1,0 +1,60 @@
+extracting raw_A.tgz
+extracting raw_B.tgz
+extracting raw_B0.tgz
+extracting raw_C.tgz
+extracting raw_C0.tgz
+8 8 0 1 6725 5450 1275
+16 16 0 1 10502 8587 1915
+16 17 0 4 31698 24038 1915
+16 33 0 9 65837 48602 1915
+16 33 1 6 48107 36617 1915
+PASS history
+i5k1 8 0 PASS 6725 2562 {10: 224, 20: 15} H1 single
+i5k2 8 0 PASS 5450 1287 {5: 232, 15: 7} combinational bank at operation advance
+i5k3 8 0 PASS 5611 1447 {5: 220, 15: 14, 20: 5} combinational bank at operation advance
+i5k4 8 0 PASS 5451 1287 {5: 236, 25: 3} combinational bank at operation advance
+i2k1 8 0 PASS 5122 1540 {6: 224, 12: 15} H1 single
+i2k2 8 0 PASS 4611 1029 {4: 232, 12: 7} combinational bank at operation advance
+i2k3 8 0 PASS 4168 585 {2: 220, 6: 14, 8: 5} combinational bank at operation advance
+i2k4 8 0 PASS 4102 519 {2: 236, 10: 3} combinational bank at operation advance
+i10k1 8 0 PASS 10717 5122 {20: 224, 40: 15} H1 single
+i10k2 8 0 PASS 8167 2572 {10: 232, 30: 7} combinational bank at operation advance
+i10k3 8 0 PASS 8488 2892 {10: 220, 30: 14, 40: 5} combinational bank at operation advance
+i10k4 8 0 PASS 8168 2572 {10: 236, 50: 3} combinational bank at operation advance
+i3k1 8 0 PASS 5128 1539 {6: 224, 12: 15} H1 single
+i3k2 8 0 PASS 4363 774 {3: 232, 9: 7} combinational bank at operation advance
+i3k3 8 0 PASS 4460 870 {3: 220, 9: 14, 12: 5} combinational bank at operation advance
+i3k4 8 0 PASS 4364 774 {3: 236, 15: 3} combinational bank at operation advance
+i3k1 17 0 PASS 30990 1539 {6: 224, 12: 15} H1 single
+i3k2 17 0 PASS 24105 774 {3: 232, 9: 7} combinational bank at operation advance
+i3k1 17 1 PASS 22926 1539 {6: 224, 12: 15} H1 single
+i3k2 17 1 PASS 18336 774 {3: 232, 9: 7} combinational bank at operation advance
+A i5k1 8 0 OK 2 6725
+A i5k2 8 0 OK 2 5450
+A i5k3 8 0 OK 2 5611
+A i5k4 8 0 OK 2 5451
+B i2k1 8 0 OK 2 5122
+B i2k2 8 0 OK 2 4611
+B i2k3 8 0 OK 2 4168
+B i2k4 8 0 OK 2 4102
+B i10k1 8 0 OK 2 10717
+B i10k2 8 0 OK 2 8167
+B i10k3 8 0 OK 2 8488
+B i10k4 8 0 OK 2 8168
+C i3k1 8 0 OK 2 5128
+C i3k2 8 0 OK 2 4363
+C i3k3 8 0 OK 2 4460
+C i3k4 8 0 OK 2 4364
+C i3k1 17 0 OK 2 30990
+C i3k2 17 0 OK 2 24105
+C i3k1 17 1 OK 2 22926
+C i3k2 17 1 OK 2 18336
+A 5 8 0 model 2 best [2] gain 0 [(1, 10, 10, 6725, 6725, 12), (2, 5, 5, 5450, 5450, 12), (3, 5, 5, 5610, 5611, 12), (4, 5, 5, 5450, 5451, 12)]
+B 2 8 0 model 4 best [4] gain 509 [(1, 6, 6, 5122, 5122, 10), (2, 4, 4, 4612, 4611, 9), (3, 2, 2, 4166, 4168, 11), (4, 2, 2, 4102, 4102, 9)]
+B 10 8 0 model 2 best [2] gain 0 [(1, 20, 20, 10717, 10717, 22), (2, 10, 10, 8167, 8167, 22), (3, 10, 10, 8487, 8488, 22), (4, 10, 10, 8167, 8168, 22)]
+C 3 8 0 model 2 best [2] gain 0 [(1, 6, 6, 5128, 5128, 9), (2, 3, 3, 4363, 4363, 9), (3, 3, 3, 4459, 4460, 9), (4, 3, 3, 4363, 4364, 9)]
+C 3 17 0 model 2 best [2] gain 0 [(1, 6, 6, 30990, 30990, 9), (2, 3, 3, 24105, 24105, 9)]
+C 3 17 1 model 2 best [2] gain 0 [(1, 6, 6, 22926, 22926, 9), (2, 3, 3, 18336, 18336, 9)]
+rows 20 worker x tile rows 92
+Forecast replay PASS
+PASS offline

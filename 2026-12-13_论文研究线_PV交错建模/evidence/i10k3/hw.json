@@ -1,0 +1,85 @@
+{
+  "hls_clock_ns": 7.3,
+  "LUT": 327069,
+  "FF": 98535,
+  "DSP": 112,
+  "BRAM_18K": 8,
+  "URAM": 0,
+  "workers": {
+    "0": {
+      "pv": {
+        "steps": 288,
+        "latency": 2891,
+        "iteration_latency": 22,
+        "achieved_ii": 10,
+        "target_ii": 1
+      },
+      "qk": {
+        "steps": 128,
+        "latency": 2561,
+        "iteration_latency": 22,
+        "achieved_ii": 20,
+        "target_ii": 5
+      },
+      "shared_pe": {
+        "latency": 19,
+        "ii": 10
+      },
+      "accumulator": {
+        "latency": 7,
+        "ii": 1
+      },
+      "pv_control_FF": 6891,
+      "pv_control_LUT": 5655,
+      "pv_multiplexer_LUT": 1816
+    },
+    "1": {
+      "pv": {
+        "steps": 288,
+        "latency": 2891,
+        "iteration_latency": 22,
+        "achieved_ii": 10,
+        "target_ii": 1
+      },
+      "qk": {
+        "steps": 128,
+        "latency": 2561,
+        "iteration_latency": 22,
+        "achieved_ii": 20,
+        "target_ii": 5
+      },
+      "shared_pe": {
+        "latency": 19,
+        "ii": 10
+      },
+      "accumulator": {
+        "latency": 7,
+        "ii": 1
+      },
+      "pv_control_FF": 6891,
+      "pv_control_LUT": 5655,
+      "pv_multiplexer_LUT": 1816
+    }
+  },
+  "actual_pe_instances": {
+    "fsa_stream_split_d_runQueryBlock_0_Outline_VITIS_LOOP_117_5.v": [
+      "grp_runPeArray_fu_2536"
+    ],
+    "fsa_stream_split_d_runQueryBlock_1_Outline_VITIS_LOOP_117_5.v": [
+      "grp_runPeArray_fu_2536"
+    ]
+  },
+  "actual_accumulator_instances": {
+    "fsa_stream_split_d_runQueryBlock_0_s.v": [
+      "grp_runAccumulatorColumns_fu_697"
+    ],
+    "fsa_stream_split_d_runQueryBlock_1_s.v": [
+      "grp_runAccumulatorColumns_fu_738"
+    ]
+  },
+  "actual_pe_instances_count": 2,
+  "actual_accumulator_instances_count": 2,
+  "cosim": 8568,
+  "eligible": true,
+  "CSim": "22/22"
+}

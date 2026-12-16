@@ -1,0 +1,1 @@
+[{"R":8,"D":128,"W":8,"L":8,"causal":0,"target":5,"ipe":5,"latency":9,"F":10,"ii":10,"pv":2562,"qk":1281,"req":6725,"basis":"archived H1_pe8, pv_row_sum RAW distance 1, PE latency + one forwarding cycle, PV II 10, C_HLS 11, C_RTL 12, QK II 10. K1 and K2 known. No QK/other penalty. Supplemental targets 4 then 8 if C repeats."}]

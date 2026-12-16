@@ -1,0 +1,5 @@
+﻿batch,target,K,L,causal,reason
+C,3,3,17,0,outside transfer subset
+C,3,4,17,0,outside transfer subset
+C,3,3,17,1,outside transfer subset
+C,3,4,17,1,outside transfer subset

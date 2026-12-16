@@ -1,0 +1,5 @@
+﻿batch,target,L,causal,ipe,coverage,forecast_ties,winners,best,evidence,H1,H1_cycles,H1_gap,H1_loss,H1_hit,fixed2,fixed2_cycles,fixed2_gap,fixed2_loss,fixed2_hit,ii_only,ii_only_cycles,ii_only_gap,ii_only_loss,ii_only_hit,model,model_cycles,model_gap,model_loss,model_hit,gain_over_fixed2
+A,5,8,0,5,4,"[2, 4]",[2],5450,evidence/i5k*_L8_c0/events.json,1,6725,1275,0.23394495412844038,False,2,5450,0,0.0,True,2,5450,0,0.0,True,2,5450,0,0.0,True,0
+B,2,8,0,2,4,[4],[4],4102,evidence/i2k*_L8_c0/events.json,1,5122,1020,0.24865919063871283,False,2,4611,509,0.12408581179912238,False,3,4168,66,0.016089712335446125,False,4,4102,0,0.0,True,509
+B,10,8,0,10,4,"[2, 4]",[2],8167,evidence/i10k*_L8_c0/events.json,1,10717,2550,0.31223215378964125,False,2,8167,0,0.0,True,2,8167,0,0.0,True,2,8167,0,0.0,True,0
+C,3,8,0,3,4,"[2, 4]",[2],4363,evidence/i3k*_L8_c0/events.json,1,5128,765,0.17533807013522806,False,2,4363,0,0.0,True,2,4363,0,0.0,True,2,4363,0,0.0,True,0

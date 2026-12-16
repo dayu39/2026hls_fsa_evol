@@ -1,0 +1,16 @@
+H1 L=16 causal=0 ap_done=10502 beats=1024 bursts=16 output=0xa24e0e102f141790
+H1 L=16 causal=0 ap_done=10502 beats=1024 bursts=16 output=0xa24e0e102f141790
+direct L=16 causal=0 ap_done=8587 beats=1024 bursts=16 output=0xa24e0e102f141790
+fixed L=16 causal=0 ap_done=8587 beats=1024 bursts=16 output=0xa24e0e102f141790
+H1 L=17 causal=0 ap_done=31698 beats=1088 bursts=17 output=0xad5ee011531ae15f
+H1 L=17 causal=0 ap_done=31698 beats=1088 bursts=17 output=0xad5ee011531ae15f
+direct L=17 causal=0 ap_done=24038 beats=1088 bursts=17 output=0xad5ee011531ae15f
+fixed L=17 causal=0 ap_done=24038 beats=1088 bursts=17 output=0xad5ee011531ae15f
+H1 L=33 causal=0 ap_done=65837 beats=2112 bursts=33 output=0x577f4ad5e09445aa
+H1 L=33 causal=0 ap_done=65837 beats=2112 bursts=33 output=0x577f4ad5e09445aa
+direct L=33 causal=0 ap_done=48602 beats=2112 bursts=33 output=0x577f4ad5e09445aa
+fixed L=33 causal=0 ap_done=48602 beats=2112 bursts=33 output=0x577f4ad5e09445aa
+H1 L=33 causal=1 ap_done=48107 beats=2112 bursts=33 output=0xb7d96501828023e6
+H1 L=33 causal=1 ap_done=48107 beats=2112 bursts=33 output=0xb7d96501828023e6
+direct L=33 causal=1 ap_done=36617 beats=2112 bursts=33 output=0xb7d96501828023e6
+fixed L=33 causal=1 ap_done=36617 beats=2112 bursts=33 output=0xb7d96501828023e6

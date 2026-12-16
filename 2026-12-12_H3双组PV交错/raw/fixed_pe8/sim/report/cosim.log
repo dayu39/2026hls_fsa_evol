@@ -1,0 +1,19 @@
+INFO: [COSIM-47] Using XSIM for RTL simulation.
+INFO: [COSIM-14] Instrumenting C test bench ...
+   Build using "/opt/Xilinx_2024.2/Vitis/2024.2/vcxx/libexec//clang++"
+   Compiling accumulator.cpp_pre.cpp.tb.cpp
+   Compiling apatb_fsa_stream_split_d.cpp
+   Compiling arithmetic.cpp_pre.cpp.tb.cpp
+   Compiling dma.cpp_pre.cpp.tb.cpp
+   Compiling fp32_raw_fma.cpp_pre.cpp.tb.cpp
+   Compiling fsa_stream_split_d.cpp_pre.cpp.tb.cpp
+   Compiling pe_raw_fma.cpp_pre.cpp.tb.cpp
+   Compiling split_d_compute.cpp_pre.cpp.tb.cpp
+   Compiling split_d_controller.cpp_pre.cpp.tb.cpp
+   Compiling split_d_dma.cpp_pre.cpp.tb.cpp
+   Compiling test_fsa_stream_split_d.cpp_pre.cpp.tb.cpp
+   Compiling apatb_fsa_stream_split_d_ir.ll
+   Generating cosim.tv.exe
+INFO: [COSIM-302] Starting C TB testing ... 
+INFO: [COSIM-333] Generating C post check test bench ...
+INFO: [COSIM-12] Generating RTL test bench ...

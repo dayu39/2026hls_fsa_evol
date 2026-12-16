@@ -1,0 +1,408 @@
+verilog/xsim.dir/fsa_stream_split_d/xsimk: 成功
+verilog/xsim.dir/fsa_stream_split_d/xsim.mem: 成功
+   Build using "/opt/Xilinx_2024.2/Vitis/2024.2/vcxx/libexec//clang++"
+   Compiling test_fsa_stream_split_d.cpp_pre.cpp.tb.cpp
+In file included from /home/fpga_user/FSA_four_20261208/H1_L17_RTL/tests/stream/test_fsa_stream_split_d.cpp:1:
+In file included from /home/fpga_user/FSA_four_20261208/H1_L17_RTL/include/fsa/stream/split_d/fsa_stream_split_d.hpp:8:
+In file included from /opt/Xilinx_2024.2/Vitis/2024.2/include/ap_int.h:10:
+In file included from /opt/Xilinx_2024.2/Vitis/2024.2/include/etc/ap_common.h:658:
+In file included from /opt/Xilinx_2024.2/Vitis/2024.2/include/etc/ap_private.h:68:
+In file included from /opt/Xilinx_2024.2/Vitis/2024.2/include/hls_half.h:26:
+In file included from /opt/Xilinx_2024.2/Vitis/2024.2/include/etc/hls_half_fpo.h:19:
+In file included from /opt/Xilinx_2024.2/Vitis/2024.2/include/hls_fpo.h:140:
+In file included from /opt/Xilinx_2024.2/Vitis/2024.2/include/floating_point_v7_1_bitacc_cmodel.h:150:
+/opt/Xilinx_2024.2/Vitis/2024.2/include/gmp.h:2304:345: warning: equality comparison with extraneous parentheses [-Wparentheses-equality]
+  do { mp_size_t __gmp_i; mp_limb_t __gmp_x; __gmp_i = (__gmp_ysize); if (__gmp_i != 0) { if (__gmpn_add_n (__gmp_wp, __gmp_xp, __gmp_yp, __gmp_i)) { do { if (__gmp_i >= (__gmp_xsize)) { (__gmp_c) = 1; goto __gmp_done; } __gmp_x = (__gmp_xp)[__gmp_i]; } while ((((__gmp_wp)[__gmp_i++] = (__gmp_x + 1) & ((~ (static_cast<mp_limb_t> (0))) >> 0)) == 0)); } } if ((__gmp_wp) != (__gmp_xp)) do { mp_size_t __gmp_j; for (__gmp_j = (__gmp_i); __gmp_j < (__gmp_xsize); __gmp_j++) (__gmp_wp)[__gmp_j] = (__gmp_xp)[__gmp_j]; } while (0); (__gmp_c) = 0; __gmp_done: ; } while (0);
+                                                                                                                                                                                                                                                                      ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~^~~~
+/opt/Xilinx_2024.2/Vitis/2024.2/include/gmp.h:2304:345: note: remove extraneous parentheses around the comparison to silence this warning
+  do { mp_size_t __gmp_i; mp_limb_t __gmp_x; __gmp_i = (__gmp_ysize); if (__gmp_i != 0) { if (__gmpn_add_n (__gmp_wp, __gmp_xp, __gmp_yp, __gmp_i)) { do { if (__gmp_i >= (__gmp_xsize)) { (__gmp_c) = 1; goto __gmp_done; } __gmp_x = (__gmp_xp)[__gmp_i]; } while ((((__gmp_wp)[__gmp_i++] = (__gmp_x + 1) & ((~ (static_cast<mp_limb_t> (0))) >> 0)) == 0)); } } if ((__gmp_wp) != (__gmp_xp)) do { mp_size_t __gmp_j; for (__gmp_j = (__gmp_i); __gmp_j < (__gmp_xsize); __gmp_j++) (__gmp_wp)[__gmp_j] = (__gmp_xp)[__gmp_j]; } while (0); (__gmp_c) = 0; __gmp_done: ; } while (0);
+                                                                                                                                                                                                                                                                     ~                                                                                  ^   ~
+/opt/Xilinx_2024.2/Vitis/2024.2/include/gmp.h:2304:345: note: use '=' to turn this equality comparison into an assignment
+  do { mp_size_t __gmp_i; mp_limb_t __gmp_x; __gmp_i = (__gmp_ysize); if (__gmp_i != 0) { if (__gmpn_add_n (__gmp_wp, __gmp_xp, __gmp_yp, __gmp_i)) { do { if (__gmp_i >= (__gmp_xsize)) { (__gmp_c) = 1; goto __gmp_done; } __gmp_x = (__gmp_xp)[__gmp_i]; } while ((((__gmp_wp)[__gmp_i++] = (__gmp_x + 1) & ((~ (static_cast<mp_limb_t> (0))) >> 0)) == 0)); } } if ((__gmp_wp) != (__gmp_xp)) do { mp_size_t __gmp_j; for (__gmp_j = (__gmp_i); __gmp_j < (__gmp_xsize); __gmp_j++) (__gmp_wp)[__gmp_j] = (__gmp_xp)[__gmp_j]; } while (0); (__gmp_c) = 0; __gmp_done: ; } while (0);
+                                                                                                                                                                                                                                                                                                                                                        ^~
+                                                                                                                                                                                                                                                                                                                                                        =
+In file included from /home/fpga_user/FSA_four_20261208/H1_L17_RTL/tests/stream/test_fsa_stream_split_d.cpp:1:
+In file included from /home/fpga_user/FSA_four_20261208/H1_L17_RTL/include/fsa/stream/split_d/fsa_stream_split_d.hpp:8:
+In file included from /opt/Xilinx_2024.2/Vitis/2024.2/include/ap_int.h:10:
+In file included from /opt/Xilinx_2024.2/Vitis/2024.2/include/etc/ap_common.h:658:
+In file included from /opt/Xilinx_2024.2/Vitis/2024.2/include/etc/ap_private.h:68:
+In file included from /opt/Xilinx_2024.2/Vitis/2024.2/include/hls_half.h:26:
+/opt/Xilinx_2024.2/Vitis/2024.2/include/etc/hls_half_fpo.h:375:30: warning: equality comparison with extraneous parentheses [-Wparentheses-equality]
+        if (((fr)->_mpfr_exp == (0 - ((mpfr_exp_t) (((mpfr_uexp_t) -1) >> 1))))) {
+             ~~~~~~~~~~~~~~~~^~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
+/opt/Xilinx_2024.2/Vitis/2024.2/include/etc/hls_half_fpo.h:375:30: note: remove extraneous parentheses around the comparison to silence this warning
+        if (((fr)->_mpfr_exp == (0 - ((mpfr_exp_t) (((mpfr_uexp_t) -1) >> 1))))) {
+            ~                ^                                                ~
+/opt/Xilinx_2024.2/Vitis/2024.2/include/etc/hls_half_fpo.h:375:30: note: use '=' to turn this equality comparison into an assignment
+        if (((fr)->_mpfr_exp == (0 - ((mpfr_exp_t) (((mpfr_uexp_t) -1) >> 1))))) {
+                             ^~
+                             =
+/opt/Xilinx_2024.2/Vitis/2024.2/include/etc/hls_half_fpo.h:377:37: warning: equality comparison with extraneous parentheses [-Wparentheses-equality]
+        } else if (((fr)->_mpfr_exp == (2 - ((mpfr_exp_t) (((mpfr_uexp_t) -1) >> 1))))) {
+                    ~~~~~~~~~~~~~~~~^~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
+/opt/Xilinx_2024.2/Vitis/2024.2/include/etc/hls_half_fpo.h:377:37: note: remove extraneous parentheses around the comparison to silence this warning
+        } else if (((fr)->_mpfr_exp == (2 - ((mpfr_exp_t) (((mpfr_uexp_t) -1) >> 1))))) {
+                   ~                ^                                                ~
+/opt/Xilinx_2024.2/Vitis/2024.2/include/etc/hls_half_fpo.h:377:37: note: use '=' to turn this equality comparison into an assignment
+        } else if (((fr)->_mpfr_exp == (2 - ((mpfr_exp_t) (((mpfr_uexp_t) -1) >> 1))))) {
+                                    ^~
+                                    =
+/opt/Xilinx_2024.2/Vitis/2024.2/include/etc/hls_half_fpo.h:379:37: warning: equality comparison with extraneous parentheses [-Wparentheses-equality]
+        } else if (((fr)->_mpfr_exp == (1 - ((mpfr_exp_t) (((mpfr_uexp_t) -1) >> 1))))) {
+                    ~~~~~~~~~~~~~~~~^~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
+/opt/Xilinx_2024.2/Vitis/2024.2/include/etc/hls_half_fpo.h:379:37: note: remove extraneous parentheses around the comparison to silence this warning
+        } else if (((fr)->_mpfr_exp == (1 - ((mpfr_exp_t) (((mpfr_uexp_t) -1) >> 1))))) {
+                   ~                ^                                                ~
+/opt/Xilinx_2024.2/Vitis/2024.2/include/etc/hls_half_fpo.h:379:37: note: use '=' to turn this equality comparison into an assignment
+        } else if (((fr)->_mpfr_exp == (1 - ((mpfr_exp_t) (((mpfr_uexp_t) -1) >> 1))))) {
+                                    ^~
+                                    =
+In file included from /home/fpga_user/FSA_four_20261208/H1_L17_RTL/tests/stream/test_fsa_stream_split_d.cpp:1:
+In file included from /home/fpga_user/FSA_four_20261208/H1_L17_RTL/include/fsa/stream/split_d/fsa_stream_split_d.hpp:8:
+In file included from /opt/Xilinx_2024.2/Vitis/2024.2/include/ap_int.h:11:
+/opt/Xilinx_2024.2/Vitis/2024.2/include/etc/ap_int_base.h:394:22: warning: equality comparison with extraneous parentheses [-Wparentheses-equality]
+    do { if ((length == 0)) { fprintf(stderr, "WARNING: " "ap_int<> is being initialized with an empty C string, which can result in undefined behavior during simulation/synthesis"); fprintf(stderr, "\n"); } } while (0);
+              ~~~~~~~^~~~
+/opt/Xilinx_2024.2/Vitis/2024.2/include/etc/ap_int_base.h:394:22: note: remove extraneous parentheses around the comparison to silence this warning
+    do { if ((length == 0)) { fprintf(stderr, "WARNING: " "ap_int<> is being initialized with an empty C string, which can result in undefined behavior during simulation/synthesis"); fprintf(stderr, "\n"); } } while (0);
+             ~       ^   ~
+/opt/Xilinx_2024.2/Vitis/2024.2/include/etc/ap_int_base.h:394:22: note: use '=' to turn this equality comparison into an assignment
+    do { if ((length == 0)) { fprintf(stderr, "WARNING: " "ap_int<> is being initialized with an empty C string, which can result in undefined behavior during simulation/synthesis"); fprintf(stderr, "\n"); } } while (0);
+                     ^~
+                     =
+In file included from /home/fpga_user/FSA_four_20261208/H1_L17_RTL/tests/stream/test_fsa_stream_split_d.cpp:1:
+In file included from /home/fpga_user/FSA_four_20261208/H1_L17_RTL/include/fsa/stream/split_d/fsa_stream_split_d.hpp:8:
+In file included from /opt/Xilinx_2024.2/Vitis/2024.2/include/ap_int.h:364:
+In file included from /opt/Xilinx_2024.2/Vitis/2024.2/include/ap_fixed.h:10:
+/opt/Xilinx_2024.2/Vitis/2024.2/include/etc/ap_fixed_base.h:447:21: warning: equality comparison with extraneous parentheses [-Wparentheses-equality]
+    do { if ((radix == 0)) { fprintf(stderr, "ERROR: " "ap_fixed_base(const char* \"%s\", %d), str=%s, radix = %d", s, rd, str.c_str(), radix); fprintf(stderr, "\n"); abort(); } } while (0);
+              ~~~~~~^~~~
+/opt/Xilinx_2024.2/Vitis/2024.2/include/etc/ap_fixed_base.h:447:21: note: remove extraneous parentheses around the comparison to silence this warning
+    do { if ((radix == 0)) { fprintf(stderr, "ERROR: " "ap_fixed_base(const char* \"%s\", %d), str=%s, radix = %d", s, rd, str.c_str(), radix); fprintf(stderr, "\n"); abort(); } } while (0);
+             ~      ^   ~
+/opt/Xilinx_2024.2/Vitis/2024.2/include/etc/ap_fixed_base.h:447:21: note: use '=' to turn this equality comparison into an assignment
+    do { if ((radix == 0)) { fprintf(stderr, "ERROR: " "ap_fixed_base(const char* \"%s\", %d), str=%s, radix = %d", s, rd, str.c_str(), radix); fprintf(stderr, "\n"); abort(); } } while (0);
+                    ^~
+                    =
+6 warnings generated.
+   Generating cosim.tv.exe
+Starting C pre checking
+[rtl-timeline-input] L=16 causal=0 seed=20261129 hash=0x73c226fe031dd65
+[rtl-timeline-output] words=1024 hash=0xa24e0e102f141790
+[rtl-timeline-result] PASS
+INFO [HLS SIM]: The maximum depth reached by any hls::stream() instance in the design is 1024
+Starting Verilog RTL replay
+
+****** xsim v2024.2 (64-bit)
+  **** SW Build 5239630 on Fri Nov 08 22:34:34 MST 2024
+  **** IP Build 5239520 on Sun Nov 10 16:12:51 MST 2024
+  **** SharedData Build 5239561 on Fri Nov 08 14:39:27 MST 2024
+  **** Start of session at: Sat Dec 12 15:29:16 2026
+    ** Copyright 1986-2022 Xilinx, Inc. All Rights Reserved.
+    ** Copyright 2022-2024 Advanced Micro Devices, Inc. All Rights Reserved.
+
+source xsim.dir/fsa_stream_split_d/xsim_script.tcl
+# xsim {fsa_stream_split_d} -autoloadwcfg -tclbatch {/home/fpga_user/FSA_h3_20261212/capture_h3.tcl}
+Time resolution is 1 ps
+open_wave_config /home/fpga_user/FSA_h3_20261212/replay/H1_L16_c0/sim/verilog/fsa_stream_split_d.wcfg
+WARNING: Simulation object /apatb_fsa_stream_split_d_top/AESL_inst_fsa_stream_split_d/AESL_inst_fsa_stream_split_d_activity was not found in the design.
+WARNING: Simulation object /apatb_fsa_stream_split_d_top/AESL_inst_fsa_stream_split_d/grp_run_fu_161/grp_run_fu_161_activity was not found in the design.
+WARNING: Simulation object /apatb_fsa_stream_split_d_top/AESL_inst_fsa_stream_split_d/grp_run_fu_161/grp_runController_fu_106/grp_runController_fu_106_activity was not found in the design.
+WARNING: Simulation object /apatb_fsa_stream_split_d_top/AESL_inst_fsa_stream_split_d/grp_run_fu_161/grp_runController_fu_106/grp_runQueryTile_fu_142/grp_runQueryTile_fu_142_activity was not found in the design.
+WARNING: Simulation object /apatb_fsa_stream_split_d_top/AESL_inst_fsa_stream_split_d/grp_run_fu_161/grp_runController_fu_106/grp_runQueryTile_fu_142/entry_proc_U0/entry_proc_U0_activity was not found in the design.
+WARNING: Simulation object /apatb_fsa_stream_split_d_top/AESL_inst_fsa_stream_split_d/grp_run_fu_161/grp_runController_fu_106/grp_runQueryTile_fu_142/distributeQueryTile_U0/distributeQueryTile_U0_activity was not found in the design.
+WARNING: Simulation object /apatb_fsa_stream_split_d_top/AESL_inst_fsa_stream_split_d/grp_run_fu_161/grp_runController_fu_106/grp_runQueryTile_fu_142/runQueryBlock_0_U0/runQueryBlock_0_U0_activity was not found in the design.
+WARNING: Simulation object /apatb_fsa_stream_split_d_top/AESL_inst_fsa_stream_split_d/grp_run_fu_161/grp_runController_fu_106/grp_runQueryTile_fu_142/runQueryBlock_1_U0/runQueryBlock_1_U0_activity was not found in the design.
+WARNING: Simulation object /apatb_fsa_stream_split_d_top/AESL_inst_fsa_stream_split_d/grp_run_fu_161/grp_runController_fu_106/grp_runQueryTile_fu_142/gatherQueryTile_U0/gatherQueryTile_U0_activity was not found in the design.
+WARNING: Simulation object /apatb_fsa_stream_split_d_top/AESL_inst_fsa_stream_split_d/grp_run_fu_161/grp_runController_fu_106/grp_runQueryTile_fu_142/distributeQueryTile_U0/grp_distributeQueryTile_Pipeline_VITIS_LOOP_501_1_VITIS_LOOP_502_2_fu_210/grp_distributeQueryTile_Pipeline_VITIS_LOOP_501_1_VITIS_LOOP_502_2_fu_210_activity was not found in the design.
+WARNING: Simulation object /apatb_fsa_stream_split_d_top/AESL_inst_fsa_stream_split_d/grp_run_fu_161/grp_runController_fu_106/grp_runQueryTile_fu_142/distributeQueryTile_U0/grp_distributeQueryTile_Pipeline_VITIS_LOOP_513_3_VITIS_LOOP_518_4_VITIS_LOOP_519_5_fu_222/grp_distributeQueryTile_Pipeline_VITIS_LOOP_513_3_VITIS_LOOP_518_4_VITIS_LOOP_519_5_fu_222_activity was not found in the design.
+WARNING: Simulation object /apatb_fsa_stream_split_d_top/AESL_inst_fsa_stream_split_d/grp_run_fu_161/grp_runController_fu_106/grp_runQueryTile_fu_142/runQueryBlock_0_U0/grp_runQueryBlock_0_Pipeline_VITIS_LOOP_90_1_VITIS_LOOP_91_2_fu_326/grp_runQueryBlock_0_Pipeline_VITIS_LOOP_90_1_VITIS_LOOP_91_2_fu_326_activity was not found in the design.
+WARNING: Simulation object /apatb_fsa_stream_split_d_top/AESL_inst_fsa_stream_split_d/grp_run_fu_161/grp_runController_fu_106/grp_runQueryTile_fu_142/runQueryBlock_0_U0/grp_runQueryBlock_0_Pipeline_2_fu_364/grp_runQueryBlock_0_Pipeline_2_fu_364_activity was not found in the design.
+WARNING: Simulation object /apatb_fsa_stream_split_d_top/AESL_inst_fsa_stream_split_d/grp_run_fu_161/grp_runController_fu_106/grp_runQueryTile_fu_142/runQueryBlock_0_U0/grp_runQueryBlock_0_Pipeline_25_fu_376/grp_runQueryBlock_0_Pipeline_25_fu_376_activity was not found in the design.
+WARNING: Simulation object /apatb_fsa_stream_split_d_top/AESL_inst_fsa_stream_split_d/grp_run_fu_161/grp_runController_fu_106/grp_runQueryTile_fu_142/runQueryBlock_0_U0/grp_runQueryBlock_0_Outline_VITIS_LOOP_117_5_fu_388/grp_runQueryBlock_0_Outline_VITIS_LOOP_117_5_fu_388_activity was not found in the design.
+WARNING: Simulation object /apatb_fsa_stream_split_d_top/AESL_inst_fsa_stream_split_d/grp_run_fu_161/grp_runController_fu_106/grp_runQueryTile_fu_142/runQueryBlock_0_U0/grp_reciprocalColumns_fu_465/grp_reciprocalColumns_fu_465_activity was not found in the design.
+WARNING: Simulation object /apatb_fsa_stream_split_d_top/AESL_inst_fsa_stream_split_d/grp_run_fu_161/grp_runController_fu_106/grp_runQueryTile_fu_142/runQueryBlock_0_U0/grp_runQueryBlock_0_Pipeline_VITIS_LOOP_463_41_fu_477/grp_runQueryBlock_0_Pipeline_VITIS_LOOP_463_41_fu_477_activity was not found in the design.
+WARNING: Simulation object /apatb_fsa_stream_split_d_top/AESL_inst_fsa_stream_split_d/grp_run_fu_161/grp_runController_fu_106/grp_runQueryTile_fu_142/runQueryBlock_0_U0/grp_runQueryBlock_0_Pipeline_VITIS_LOOP_486_44_VITIS_LOOP_487_45_fu_509/grp_runQueryBlock_0_Pipeline_VITIS_LOOP_486_44_VITIS_LOOP_487_45_fu_509_activity was not found in the design.
+WARNING: Simulation object /apatb_fsa_stream_split_d_top/AESL_inst_fsa_stream_split_d/grp_run_fu_161/grp_runController_fu_106/grp_runQueryTile_fu_142/runQueryBlock_0_U0/grp_runAccumulatorColumns_fu_1048/grp_runAccumulatorColumns_fu_1048_activity was not found in the design.
+WARNING: Simulation object /apatb_fsa_stream_split_d_top/AESL_inst_fsa_stream_split_d/grp_run_fu_161/grp_runController_fu_106/grp_runQueryTile_fu_142/runQueryBlock_0_U0/grp_runQueryBlock_0_Outline_VITIS_LOOP_117_5_fu_388/grp_runQueryBlock_0_Pipeline_4_fu_4324/grp_runQueryBlock_0_Pipeline_4_fu_4324_activity was not found in the design.
+WARNING: Simulation object /apatb_fsa_stream_split_d_top/AESL_inst_fsa_stream_split_d/grp_run_fu_161/grp_runController_fu_106/grp_runQueryTile_fu_142/runQueryBlock_0_U0/grp_runQueryBlock_0_Outline_VITIS_LOOP_117_5_fu_388/grp_runQueryBlock_0_Pipeline_5_fu_4328/grp_runQueryBlock_0_Pipeline_5_fu_4328_activity was not found in the design.
+WARNING: Simulation object /apatb_fsa_stream_split_d_top/AESL_inst_fsa_stream_split_d/grp_run_fu_161/grp_runController_fu_106/grp_runQueryTile_fu_142/runQueryBlock_0_U0/grp_runQueryBlock_0_Outline_VITIS_LOOP_117_5_fu_388/grp_runQueryBlock_0_Pipeline_6_fu_4332/grp_runQueryBlock_0_Pipeline_6_fu_4332_activity was not found in the design.
+WARNING: Simulation object /apatb_fsa_stream_split_d_top/AESL_inst_fsa_stream_split_d/grp_run_fu_161/grp_runController_fu_106/grp_runQueryTile_fu_142/runQueryBlock_0_U0/grp_runQueryBlock_0_Outline_VITIS_LOOP_117_5_fu_388/grp_runQueryBlock_0_Pipeline_7_fu_4336/grp_runQueryBlock_0_Pipeline_7_fu_4336_activity was not found in the design.
+WARNING: Simulation object /apatb_fsa_stream_split_d_top/AESL_inst_fsa_stream_split_d/grp_run_fu_161/grp_runController_fu_106/grp_runQueryTile_fu_142/runQueryBlock_0_U0/grp_runQueryBlock_0_Outline_VITIS_LOOP_117_5_fu_388/grp_runQueryBlock_0_Pipeline_8_fu_4340/grp_runQueryBlock_0_Pipeline_8_fu_4340_activity was not found in the design.
+WARNING: Simulation object /apatb_fsa_stream_split_d_top/AESL_inst_fsa_stream_split_d/grp_run_fu_161/grp_runController_fu_106/grp_runQueryTile_fu_142/runQueryBlock_0_U0/grp_runQueryBlock_0_Outline_VITIS_LOOP_117_5_fu_388/grp_runQueryBlock_0_Pipeline_VITIS_LOOP_144_6_VITIS_LOOP_145_7_fu_4344/grp_runQueryBlock_0_Pipeline_VITIS_LOOP_144_6_VITIS_LOOP_145_7_fu_4344_activity was not found in the design.
+WARNING: Simulation object /apatb_fsa_stream_split_d_top/AESL_inst_fsa_stream_split_d/grp_run_fu_161/grp_runController_fu_106/grp_runQueryTile_fu_142/runQueryBlock_0_U0/grp_runQueryBlock_0_Outline_VITIS_LOOP_117_5_fu_388/grp_runQueryBlock_0_Pipeline_20_fu_4478/grp_runQueryBlock_0_Pipeline_20_fu_4478_activity was not found in the design.
+WARNING: Simulation object /apatb_fsa_stream_split_d_top/AESL_inst_fsa_stream_split_d/grp_run_fu_161/grp_runController_fu_106/grp_runQueryTile_fu_142/runQueryBlock_0_U0/grp_runQueryBlock_0_Outline_VITIS_LOOP_117_5_fu_388/grp_runQueryBlock_0_Pipeline_23_fu_4610/grp_runQueryBlock_0_Pipeline_23_fu_4610_activity was not found in the design.
+WARNING: Simulation object /apatb_fsa_stream_split_d_top/AESL_inst_fsa_stream_split_d/grp_run_fu_161/grp_runController_fu_106/grp_runQueryTile_fu_142/runQueryBlock_0_U0/grp_runQueryBlock_0_Outline_VITIS_LOOP_117_5_fu_388/grp_runQueryBlock_0_Pipeline_VITIS_LOOP_109_1_VITIS_LOOP_110_2_fu_4734/grp_runQueryBlock_0_Pipeline_VITIS_LOOP_109_1_VITIS_LOOP_110_2_fu_4734_activity was not found in the design.
+WARNING: Simulation object /apatb_fsa_stream_split_d_top/AESL_inst_fsa_stream_split_d/grp_run_fu_161/grp_runController_fu_106/grp_runQueryTile_fu_142/runQueryBlock_0_U0/grp_runQueryBlock_0_Outline_VITIS_LOOP_117_5_fu_388/grp_runQueryBlock_0_Pipeline_VITIS_LOOP_190_12_fu_5011/grp_runQueryBlock_0_Pipeline_VITIS_LOOP_190_12_fu_5011_activity was not found in the design.
+WARNING: Simulation object /apatb_fsa_stream_split_d_top/AESL_inst_fsa_stream_split_d/grp_run_fu_161/grp_runController_fu_106/grp_runQueryTile_fu_142/runQueryBlock_0_U0/grp_runQueryBlock_0_Outline_VITIS_LOOP_117_5_fu_388/grp_runQueryBlock_0_Pipeline_VITIS_LOOP_190_128_fu_5049/grp_runQueryBlock_0_Pipeline_VITIS_LOOP_190_128_fu_5049_activity was not found in the design.
+WARNING: Simulation object /apatb_fsa_stream_split_d_top/AESL_inst_fsa_stream_split_d/grp_run_fu_161/grp_runController_fu_106/grp_runQueryTile_fu_142/runQueryBlock_0_U0/grp_runQueryBlock_0_Outline_VITIS_LOOP_117_5_fu_388/grp_runQueryBlock_0_Pipeline_VITIS_LOOP_190_129_fu_5087/grp_runQueryBlock_0_Pipeline_VITIS_LOOP_190_129_fu_5087_activity was not found in the design.
+WARNING: Simulation object /apatb_fsa_stream_split_d_top/AESL_inst_fsa_stream_split_d/grp_run_fu_161/grp_runController_fu_106/grp_runQueryTile_fu_142/runQueryBlock_0_U0/grp_runQueryBlock_0_Outline_VITIS_LOOP_117_5_fu_388/grp_runQueryBlock_0_Pipeline_VITIS_LOOP_190_1210_fu_5125/grp_runQueryBlock_0_Pipeline_VITIS_LOOP_190_1210_fu_5125_activity was not found in the design.
+WARNING: Simulation object /apatb_fsa_stream_split_d_top/AESL_inst_fsa_stream_split_d/grp_run_fu_161/grp_runController_fu_106/grp_runQueryTile_fu_142/runQueryBlock_0_U0/grp_runQueryBlock_0_Outline_VITIS_LOOP_117_5_fu_388/grp_runQueryBlock_0_Pipeline_VITIS_LOOP_190_1211_fu_5163/grp_runQueryBlock_0_Pipeline_VITIS_LOOP_190_1211_fu_5163_activity was not found in the design.
+WARNING: Simulation object /apatb_fsa_stream_split_d_top/AESL_inst_fsa_stream_split_d/grp_run_fu_161/grp_runController_fu_106/grp_runQueryTile_fu_142/runQueryBlock_0_U0/grp_runQueryBlock_0_Outline_VITIS_LOOP_117_5_fu_388/grp_runQueryBlock_0_Pipeline_VITIS_LOOP_190_1212_fu_5201/grp_runQueryBlock_0_Pipeline_VITIS_LOOP_190_1212_fu_5201_activity was not found in the design.
+WARNING: Simulation object /apatb_fsa_stream_split_d_top/AESL_inst_fsa_stream_split_d/grp_run_fu_161/grp_runController_fu_106/grp_runQueryTile_fu_142/runQueryBlock_0_U0/grp_runQueryBlock_0_Outline_VITIS_LOOP_117_5_fu_388/grp_runQueryBlock_0_Pipeline_VITIS_LOOP_190_1213_fu_5239/grp_runQueryBlock_0_Pipeline_VITIS_LOOP_190_1213_fu_5239_activity was not found in the design.
+WARNING: Simulation object /apatb_fsa_stream_split_d_top/AESL_inst_fsa_stream_split_d/grp_run_fu_161/grp_runController_fu_106/grp_runQueryTile_fu_142/runQueryBlock_0_U0/grp_runQueryBlock_0_Outline_VITIS_LOOP_117_5_fu_388/grp_runQueryBlock_0_Pipeline_VITIS_LOOP_190_1214_fu_5277/grp_runQueryBlock_0_Pipeline_VITIS_LOOP_190_1214_fu_5277_activity was not found in the design.
+WARNING: Simulation object /apatb_fsa_stream_split_d_top/AESL_inst_fsa_stream_split_d/grp_run_fu_161/grp_runController_fu_106/grp_runQueryTile_fu_142/runQueryBlock_0_U0/grp_runQueryBlock_0_Outline_VITIS_LOOP_117_5_fu_388/grp_runQueryBlock_0_Pipeline_VITIS_LOOP_242_15_fu_5315/grp_runQueryBlock_0_Pipeline_VITIS_LOOP_242_15_fu_5315_activity was not found in the design.
+WARNING: Simulation object /apatb_fsa_stream_split_d_top/AESL_inst_fsa_stream_split_d/grp_run_fu_161/grp_runController_fu_106/grp_runQueryTile_fu_142/runQueryBlock_0_U0/grp_runQueryBlock_0_Outline_VITIS_LOOP_117_5_fu_388/grp_runPeArray_fu_5762/grp_runPeArray_fu_5762_activity was not found in the design.
+WARNING: Simulation object /apatb_fsa_stream_split_d_top/AESL_inst_fsa_stream_split_d/grp_run_fu_161/grp_runController_fu_106/grp_runQueryTile_fu_142/runQueryBlock_0_U0/grp_runQueryBlock_0_Outline_VITIS_LOOP_117_5_fu_388/grp_runQueryBlock_0_Pipeline_VITIS_LOOP_300_25_fu_6536/grp_runQueryBlock_0_Pipeline_VITIS_LOOP_300_25_fu_6536_activity was not found in the design.
+WARNING: Simulation object /apatb_fsa_stream_split_d_top/AESL_inst_fsa_stream_split_d/grp_run_fu_161/grp_runController_fu_106/grp_runQueryTile_fu_142/runQueryBlock_0_U0/grp_runQueryBlock_0_Outline_VITIS_LOOP_117_5_fu_388/grp_runQueryBlock_0_Pipeline_VITIS_LOOP_162_1_fu_7312/grp_runQueryBlock_0_Pipeline_VITIS_LOOP_162_1_fu_7312_activity was not found in the design.
+WARNING: Simulation object /apatb_fsa_stream_split_d_top/AESL_inst_fsa_stream_split_d/grp_run_fu_161/grp_runController_fu_106/grp_runQueryTile_fu_142/runQueryBlock_0_U0/grp_runQueryBlock_0_Outline_VITIS_LOOP_117_5_fu_388/grp_runQueryBlock_0_Pipeline_VITIS_LOOP_373_33_fu_7452/grp_runQueryBlock_0_Pipeline_VITIS_LOOP_373_33_fu_7452_activity was not found in the design.
+WARNING: Simulation object /apatb_fsa_stream_split_d_top/AESL_inst_fsa_stream_split_d/grp_run_fu_161/grp_runController_fu_106/grp_runQueryTile_fu_142/runQueryBlock_0_U0/grp_runQueryBlock_0_Outline_VITIS_LOOP_117_5_fu_388/grp_runQueryBlock_0_Pipeline_VITIS_LOOP_242_15_fu_5315/grp_cvtAtoE_fu_3944/grp_cvtAtoE_fu_3944_activity was not found in the design.
+WARNING: Simulation object /apatb_fsa_stream_split_d_top/AESL_inst_fsa_stream_split_d/grp_run_fu_161/grp_runController_fu_106/grp_runQueryTile_fu_142/runQueryBlock_0_U0/grp_runQueryBlock_0_Outline_VITIS_LOOP_117_5_fu_388/grp_runQueryBlock_0_Pipeline_VITIS_LOOP_242_15_fu_5315/grp_cvtAtoE_fu_3950/grp_cvtAtoE_fu_3950_activity was not found in the design.
+WARNING: Simulation object /apatb_fsa_stream_split_d_top/AESL_inst_fsa_stream_split_d/grp_run_fu_161/grp_runController_fu_106/grp_runQueryTile_fu_142/runQueryBlock_0_U0/grp_runQueryBlock_0_Outline_VITIS_LOOP_117_5_fu_388/grp_runQueryBlock_0_Pipeline_VITIS_LOOP_242_15_fu_5315/grp_cvtAtoE_fu_3956/grp_cvtAtoE_fu_3956_activity was not found in the design.
+WARNING: Simulation object /apatb_fsa_stream_split_d_top/AESL_inst_fsa_stream_split_d/grp_run_fu_161/grp_runController_fu_106/grp_runQueryTile_fu_142/runQueryBlock_0_U0/grp_runQueryBlock_0_Outline_VITIS_LOOP_117_5_fu_388/grp_runQueryBlock_0_Pipeline_VITIS_LOOP_242_15_fu_5315/grp_cvtAtoE_fu_3962/grp_cvtAtoE_fu_3962_activity was not found in the design.
+WARNING: Simulation object /apatb_fsa_stream_split_d_top/AESL_inst_fsa_stream_split_d/grp_run_fu_161/grp_runController_fu_106/grp_runQueryTile_fu_142/runQueryBlock_0_U0/grp_runQueryBlock_0_Outline_VITIS_LOOP_117_5_fu_388/grp_runQueryBlock_0_Pipeline_VITIS_LOOP_242_15_fu_5315/grp_cvtAtoE_fu_3968/grp_cvtAtoE_fu_3968_activity was not found in the design.
+WARNING: Simulation object /apatb_fsa_stream_split_d_top/AESL_inst_fsa_stream_split_d/grp_run_fu_161/grp_runController_fu_106/grp_runQueryTile_fu_142/runQueryBlock_0_U0/grp_runQueryBlock_0_Outline_VITIS_LOOP_117_5_fu_388/grp_runQueryBlock_0_Pipeline_VITIS_LOOP_242_15_fu_5315/grp_cvtAtoE_fu_3974/grp_cvtAtoE_fu_3974_activity was not found in the design.
+WARNING: Simulation object /apatb_fsa_stream_split_d_top/AESL_inst_fsa_stream_split_d/grp_run_fu_161/grp_runController_fu_106/grp_runQueryTile_fu_142/runQueryBlock_0_U0/grp_runQueryBlock_0_Outline_VITIS_LOOP_117_5_fu_388/grp_runQueryBlock_0_Pipeline_VITIS_LOOP_242_15_fu_5315/grp_cvtAtoE_fu_3980/grp_cvtAtoE_fu_3980_activity was not found in the design.
+WARNING: Simulation object /apatb_fsa_stream_split_d_top/AESL_inst_fsa_stream_split_d/grp_run_fu_161/grp_runController_fu_106/grp_runQueryTile_fu_142/runQueryBlock_0_U0/grp_runQueryBlock_0_Outline_VITIS_LOOP_117_5_fu_388/grp_runQueryBlock_0_Pipeline_VITIS_LOOP_242_15_fu_5315/grp_cvtAtoE_fu_3986/grp_cvtAtoE_fu_3986_activity was not found in the design.
+WARNING: Simulation object /apatb_fsa_stream_split_d_top/AESL_inst_fsa_stream_split_d/grp_run_fu_161/grp_runController_fu_106/grp_runQueryTile_fu_142/runQueryBlock_0_U0/grp_reciprocalColumns_fu_465/grp_p_anonymous_namespace_begin_reciprocal_fu_293/grp_p_anonymous_namespace_begin_reciprocal_fu_293_activity was not found in the design.
+WARNING: Simulation object /apatb_fsa_stream_split_d_top/AESL_inst_fsa_stream_split_d/grp_run_fu_161/grp_runController_fu_106/grp_runQueryTile_fu_142/runQueryBlock_0_U0/grp_reciprocalColumns_fu_465/grp_reciprocalColumns_Pipeline_VITIS_LOOP_369_1_fu_298/grp_reciprocalColumns_Pipeline_VITIS_LOOP_369_1_fu_298_activity was not found in the design.
+WARNING: Simulation object /apatb_fsa_stream_split_d_top/AESL_inst_fsa_stream_split_d/grp_run_fu_161/grp_runController_fu_106/grp_runQueryTile_fu_142/runQueryBlock_0_U0/grp_reciprocalColumns_fu_465/grp_p_anonymous_namespace_divider_tick_fu_311/grp_p_anonymous_namespace_divider_tick_fu_311_activity was not found in the design.
+WARNING: Simulation object /apatb_fsa_stream_split_d_top/AESL_inst_fsa_stream_split_d/grp_run_fu_161/grp_runController_fu_106/grp_runQueryTile_fu_142/runQueryBlock_0_U0/grp_reciprocalColumns_fu_465/grp_reciprocalColumns_Pipeline_VITIS_LOOP_369_115_fu_323/grp_reciprocalColumns_Pipeline_VITIS_LOOP_369_115_fu_323_activity was not found in the design.
+WARNING: Simulation object /apatb_fsa_stream_split_d_top/AESL_inst_fsa_stream_split_d/grp_run_fu_161/grp_runController_fu_106/grp_runQueryTile_fu_142/runQueryBlock_0_U0/grp_reciprocalColumns_fu_465/grp_reciprocalColumns_Pipeline_VITIS_LOOP_369_116_fu_336/grp_reciprocalColumns_Pipeline_VITIS_LOOP_369_116_fu_336_activity was not found in the design.
+WARNING: Simulation object /apatb_fsa_stream_split_d_top/AESL_inst_fsa_stream_split_d/grp_run_fu_161/grp_runController_fu_106/grp_runQueryTile_fu_142/runQueryBlock_0_U0/grp_reciprocalColumns_fu_465/grp_reciprocalColumns_Pipeline_VITIS_LOOP_369_117_fu_349/grp_reciprocalColumns_Pipeline_VITIS_LOOP_369_117_fu_349_activity was not found in the design.
+WARNING: Simulation object /apatb_fsa_stream_split_d_top/AESL_inst_fsa_stream_split_d/grp_run_fu_161/grp_runController_fu_106/grp_runQueryTile_fu_142/runQueryBlock_0_U0/grp_reciprocalColumns_fu_465/grp_reciprocalColumns_Pipeline_VITIS_LOOP_369_118_fu_362/grp_reciprocalColumns_Pipeline_VITIS_LOOP_369_118_fu_362_activity was not found in the design.
+WARNING: Simulation object /apatb_fsa_stream_split_d_top/AESL_inst_fsa_stream_split_d/grp_run_fu_161/grp_runController_fu_106/grp_runQueryTile_fu_142/runQueryBlock_0_U0/grp_reciprocalColumns_fu_465/grp_reciprocalColumns_Pipeline_VITIS_LOOP_369_119_fu_375/grp_reciprocalColumns_Pipeline_VITIS_LOOP_369_119_fu_375_activity was not found in the design.
+WARNING: Simulation object /apatb_fsa_stream_split_d_top/AESL_inst_fsa_stream_split_d/grp_run_fu_161/grp_runController_fu_106/grp_runQueryTile_fu_142/runQueryBlock_0_U0/grp_reciprocalColumns_fu_465/grp_reciprocalColumns_Pipeline_VITIS_LOOP_369_120_fu_388/grp_reciprocalColumns_Pipeline_VITIS_LOOP_369_120_fu_388_activity was not found in the design.
+WARNING: Simulation object /apatb_fsa_stream_split_d_top/AESL_inst_fsa_stream_split_d/grp_run_fu_161/grp_runController_fu_106/grp_runQueryTile_fu_142/runQueryBlock_0_U0/grp_reciprocalColumns_fu_465/grp_reciprocalColumns_Pipeline_VITIS_LOOP_369_121_fu_401/grp_reciprocalColumns_Pipeline_VITIS_LOOP_369_121_fu_401_activity was not found in the design.
+WARNING: Simulation object /apatb_fsa_stream_split_d_top/AESL_inst_fsa_stream_split_d/grp_run_fu_161/grp_runController_fu_106/grp_runQueryTile_fu_142/runQueryBlock_0_U0/grp_runAccumulatorColumns_fu_1048/grp_stageAccumulatorResult_fu_2462/grp_stageAccumulatorResult_fu_2462_activity was not found in the design.
+WARNING: Simulation object /apatb_fsa_stream_split_d_top/AESL_inst_fsa_stream_split_d/grp_run_fu_161/grp_runController_fu_106/grp_runQueryTile_fu_142/runQueryBlock_1_U0/grp_runQueryBlock_1_Pipeline_VITIS_LOOP_90_1_VITIS_LOOP_91_2_fu_334/grp_runQueryBlock_1_Pipeline_VITIS_LOOP_90_1_VITIS_LOOP_91_2_fu_334_activity was not found in the design.
+WARNING: Simulation object /apatb_fsa_stream_split_d_top/AESL_inst_fsa_stream_split_d/grp_run_fu_161/grp_runController_fu_106/grp_runQueryTile_fu_142/runQueryBlock_1_U0/grp_runQueryBlock_1_Pipeline_2_fu_372/grp_runQueryBlock_1_Pipeline_2_fu_372_activity was not found in the design.
+WARNING: Simulation object /apatb_fsa_stream_split_d_top/AESL_inst_fsa_stream_split_d/grp_run_fu_161/grp_runController_fu_106/grp_runQueryTile_fu_142/runQueryBlock_1_U0/grp_runQueryBlock_1_Pipeline_25_fu_384/grp_runQueryBlock_1_Pipeline_25_fu_384_activity was not found in the design.
+WARNING: Simulation object /apatb_fsa_stream_split_d_top/AESL_inst_fsa_stream_split_d/grp_run_fu_161/grp_runController_fu_106/grp_runQueryTile_fu_142/runQueryBlock_1_U0/grp_runQueryBlock_1_Outline_VITIS_LOOP_117_5_fu_396/grp_runQueryBlock_1_Outline_VITIS_LOOP_117_5_fu_396_activity was not found in the design.
+WARNING: Simulation object /apatb_fsa_stream_split_d_top/AESL_inst_fsa_stream_split_d/grp_run_fu_161/grp_runController_fu_106/grp_runQueryTile_fu_142/runQueryBlock_1_U0/grp_reciprocalColumns_fu_473/grp_reciprocalColumns_fu_473_activity was not found in the design.
+WARNING: Simulation object /apatb_fsa_stream_split_d_top/AESL_inst_fsa_stream_split_d/grp_run_fu_161/grp_runController_fu_106/grp_runQueryTile_fu_142/runQueryBlock_1_U0/grp_runQueryBlock_1_Pipeline_VITIS_LOOP_463_41_fu_485/grp_runQueryBlock_1_Pipeline_VITIS_LOOP_463_41_fu_485_activity was not found in the design.
+WARNING: Simulation object /apatb_fsa_stream_split_d_top/AESL_inst_fsa_stream_split_d/grp_run_fu_161/grp_runController_fu_106/grp_runQueryTile_fu_142/runQueryBlock_1_U0/grp_runQueryBlock_1_Pipeline_VITIS_LOOP_486_44_VITIS_LOOP_487_45_fu_517/grp_runQueryBlock_1_Pipeline_VITIS_LOOP_486_44_VITIS_LOOP_487_45_fu_517_activity was not found in the design.
+WARNING: Simulation object /apatb_fsa_stream_split_d_top/AESL_inst_fsa_stream_split_d/grp_run_fu_161/grp_runController_fu_106/grp_runQueryTile_fu_142/runQueryBlock_1_U0/grp_runAccumulatorColumns_fu_1091/grp_runAccumulatorColumns_fu_1091_activity was not found in the design.
+WARNING: Simulation object /apatb_fsa_stream_split_d_top/AESL_inst_fsa_stream_split_d/grp_run_fu_161/grp_runController_fu_106/grp_runQueryTile_fu_142/runQueryBlock_1_U0/grp_runQueryBlock_1_Outline_VITIS_LOOP_117_5_fu_396/grp_runQueryBlock_1_Pipeline_4_fu_4324/grp_runQueryBlock_1_Pipeline_4_fu_4324_activity was not found in the design.
+WARNING: Simulation object /apatb_fsa_stream_split_d_top/AESL_inst_fsa_stream_split_d/grp_run_fu_161/grp_runController_fu_106/grp_runQueryTile_fu_142/runQueryBlock_1_U0/grp_runQueryBlock_1_Outline_VITIS_LOOP_117_5_fu_396/grp_runQueryBlock_1_Pipeline_5_fu_4328/grp_runQueryBlock_1_Pipeline_5_fu_4328_activity was not found in the design.
+WARNING: Simulation object /apatb_fsa_stream_split_d_top/AESL_inst_fsa_stream_split_d/grp_run_fu_161/grp_runController_fu_106/grp_runQueryTile_fu_142/runQueryBlock_1_U0/grp_runQueryBlock_1_Outline_VITIS_LOOP_117_5_fu_396/grp_runQueryBlock_1_Pipeline_6_fu_4332/grp_runQueryBlock_1_Pipeline_6_fu_4332_activity was not found in the design.
+WARNING: Simulation object /apatb_fsa_stream_split_d_top/AESL_inst_fsa_stream_split_d/grp_run_fu_161/grp_runController_fu_106/grp_runQueryTile_fu_142/runQueryBlock_1_U0/grp_runQueryBlock_1_Outline_VITIS_LOOP_117_5_fu_396/grp_runQueryBlock_1_Pipeline_7_fu_4336/grp_runQueryBlock_1_Pipeline_7_fu_4336_activity was not found in the design.
+WARNING: Simulation object /apatb_fsa_stream_split_d_top/AESL_inst_fsa_stream_split_d/grp_run_fu_161/grp_runController_fu_106/grp_runQueryTile_fu_142/runQueryBlock_1_U0/grp_runQueryBlock_1_Outline_VITIS_LOOP_117_5_fu_396/grp_runQueryBlock_1_Pipeline_8_fu_4340/grp_runQueryBlock_1_Pipeline_8_fu_4340_activity was not found in the design.
+WARNING: Simulation object /apatb_fsa_stream_split_d_top/AESL_inst_fsa_stream_split_d/grp_run_fu_161/grp_runController_fu_106/grp_runQueryTile_fu_142/runQueryBlock_1_U0/grp_runQueryBlock_1_Outline_VITIS_LOOP_117_5_fu_396/grp_runQueryBlock_1_Pipeline_VITIS_LOOP_144_6_VITIS_LOOP_145_7_fu_4344/grp_runQueryBlock_1_Pipeline_VITIS_LOOP_144_6_VITIS_LOOP_145_7_fu_4344_activity was not found in the design.
+WARNING: Simulation object /apatb_fsa_stream_split_d_top/AESL_inst_fsa_stream_split_d/grp_run_fu_161/grp_runController_fu_106/grp_runQueryTile_fu_142/runQueryBlock_1_U0/grp_runQueryBlock_1_Outline_VITIS_LOOP_117_5_fu_396/grp_runQueryBlock_1_Pipeline_20_fu_4478/grp_runQueryBlock_1_Pipeline_20_fu_4478_activity was not found in the design.
+WARNING: Simulation object /apatb_fsa_stream_split_d_top/AESL_inst_fsa_stream_split_d/grp_run_fu_161/grp_runController_fu_106/grp_runQueryTile_fu_142/runQueryBlock_1_U0/grp_runQueryBlock_1_Outline_VITIS_LOOP_117_5_fu_396/grp_runQueryBlock_1_Pipeline_23_fu_4610/grp_runQueryBlock_1_Pipeline_23_fu_4610_activity was not found in the design.
+WARNING: Simulation object /apatb_fsa_stream_split_d_top/AESL_inst_fsa_stream_split_d/grp_run_fu_161/grp_runController_fu_106/grp_runQueryTile_fu_142/runQueryBlock_1_U0/grp_runQueryBlock_1_Outline_VITIS_LOOP_117_5_fu_396/grp_runQueryBlock_1_Pipeline_VITIS_LOOP_109_1_VITIS_LOOP_110_2_fu_4734/grp_runQueryBlock_1_Pipeline_VITIS_LOOP_109_1_VITIS_LOOP_110_2_fu_4734_activity was not found in the design.
+WARNING: Simulation object /apatb_fsa_stream_split_d_top/AESL_inst_fsa_stream_split_d/grp_run_fu_161/grp_runController_fu_106/grp_runQueryTile_fu_142/runQueryBlock_1_U0/grp_runQueryBlock_1_Outline_VITIS_LOOP_117_5_fu_396/grp_runQueryBlock_1_Pipeline_VITIS_LOOP_190_12_fu_5011/grp_runQueryBlock_1_Pipeline_VITIS_LOOP_190_12_fu_5011_activity was not found in the design.
+WARNING: Simulation object /apatb_fsa_stream_split_d_top/AESL_inst_fsa_stream_split_d/grp_run_fu_161/grp_runController_fu_106/grp_runQueryTile_fu_142/runQueryBlock_1_U0/grp_runQueryBlock_1_Outline_VITIS_LOOP_117_5_fu_396/grp_runQueryBlock_1_Pipeline_VITIS_LOOP_190_121_fu_5049/grp_runQueryBlock_1_Pipeline_VITIS_LOOP_190_121_fu_5049_activity was not found in the design.
+WARNING: Simulation object /apatb_fsa_stream_split_d_top/AESL_inst_fsa_stream_split_d/grp_run_fu_161/grp_runController_fu_106/grp_runQueryTile_fu_142/runQueryBlock_1_U0/grp_runQueryBlock_1_Outline_VITIS_LOOP_117_5_fu_396/grp_runQueryBlock_1_Pipeline_VITIS_LOOP_190_122_fu_5087/grp_runQueryBlock_1_Pipeline_VITIS_LOOP_190_122_fu_5087_activity was not found in the design.
+WARNING: Simulation object /apatb_fsa_stream_split_d_top/AESL_inst_fsa_stream_split_d/grp_run_fu_161/grp_runController_fu_106/grp_runQueryTile_fu_142/runQueryBlock_1_U0/grp_runQueryBlock_1_Outline_VITIS_LOOP_117_5_fu_396/grp_runQueryBlock_1_Pipeline_VITIS_LOOP_190_123_fu_5125/grp_runQueryBlock_1_Pipeline_VITIS_LOOP_190_123_fu_5125_activity was not found in the design.
+WARNING: Simulation object /apatb_fsa_stream_split_d_top/AESL_inst_fsa_stream_split_d/grp_run_fu_161/grp_runController_fu_106/grp_runQueryTile_fu_142/runQueryBlock_1_U0/grp_runQueryBlock_1_Outline_VITIS_LOOP_117_5_fu_396/grp_runQueryBlock_1_Pipeline_VITIS_LOOP_190_124_fu_5163/grp_runQueryBlock_1_Pipeline_VITIS_LOOP_190_124_fu_5163_activity was not found in the design.
+WARNING: Simulation object /apatb_fsa_stream_split_d_top/AESL_inst_fsa_stream_split_d/grp_run_fu_161/grp_runController_fu_106/grp_runQueryTile_fu_142/runQueryBlock_1_U0/grp_runQueryBlock_1_Outline_VITIS_LOOP_117_5_fu_396/grp_runQueryBlock_1_Pipeline_VITIS_LOOP_190_125_fu_5201/grp_runQueryBlock_1_Pipeline_VITIS_LOOP_190_125_fu_5201_activity was not found in the design.
+WARNING: Simulation object /apatb_fsa_stream_split_d_top/AESL_inst_fsa_stream_split_d/grp_run_fu_161/grp_runController_fu_106/grp_runQueryTile_fu_142/runQueryBlock_1_U0/grp_runQueryBlock_1_Outline_VITIS_LOOP_117_5_fu_396/grp_runQueryBlock_1_Pipeline_VITIS_LOOP_190_126_fu_5239/grp_runQueryBlock_1_Pipeline_VITIS_LOOP_190_126_fu_5239_activity was not found in the design.
+WARNING: Simulation object /apatb_fsa_stream_split_d_top/AESL_inst_fsa_stream_split_d/grp_run_fu_161/grp_runController_fu_106/grp_runQueryTile_fu_142/runQueryBlock_1_U0/grp_runQueryBlock_1_Outline_VITIS_LOOP_117_5_fu_396/grp_runQueryBlock_1_Pipeline_VITIS_LOOP_190_127_fu_5277/grp_runQueryBlock_1_Pipeline_VITIS_LOOP_190_127_fu_5277_activity was not found in the design.
+WARNING: Simulation object /apatb_fsa_stream_split_d_top/AESL_inst_fsa_stream_split_d/grp_run_fu_161/grp_runController_fu_106/grp_runQueryTile_fu_142/runQueryBlock_1_U0/grp_runQueryBlock_1_Outline_VITIS_LOOP_117_5_fu_396/grp_runQueryBlock_1_Pipeline_VITIS_LOOP_242_15_fu_5315/grp_runQueryBlock_1_Pipeline_VITIS_LOOP_242_15_fu_5315_activity was not found in the design.
+WARNING: Simulation object /apatb_fsa_stream_split_d_top/AESL_inst_fsa_stream_split_d/grp_run_fu_161/grp_runController_fu_106/grp_runQueryTile_fu_142/runQueryBlock_1_U0/grp_runQueryBlock_1_Outline_VITIS_LOOP_117_5_fu_396/grp_runPeArray_fu_5762/grp_runPeArray_fu_5762_activity was not found in the design.
+WARNING: Simulation object /apatb_fsa_stream_split_d_top/AESL_inst_fsa_stream_split_d/grp_run_fu_161/grp_runController_fu_106/grp_runQueryTile_fu_142/runQueryBlock_1_U0/grp_runQueryBlock_1_Outline_VITIS_LOOP_117_5_fu_396/grp_runQueryBlock_1_Pipeline_VITIS_LOOP_300_25_fu_6536/grp_runQueryBlock_1_Pipeline_VITIS_LOOP_300_25_fu_6536_activity was not found in the design.
+WARNING: Simulation object /apatb_fsa_stream_split_d_top/AESL_inst_fsa_stream_split_d/grp_run_fu_161/grp_runController_fu_106/grp_runQueryTile_fu_142/runQueryBlock_1_U0/grp_runQueryBlock_1_Outline_VITIS_LOOP_117_5_fu_396/grp_runQueryBlock_1_Pipeline_VITIS_LOOP_162_1_fu_7312/grp_runQueryBlock_1_Pipeline_VITIS_LOOP_162_1_fu_7312_activity was not found in the design.
+WARNING: Simulation object /apatb_fsa_stream_split_d_top/AESL_inst_fsa_stream_split_d/grp_run_fu_161/grp_runController_fu_106/grp_runQueryTile_fu_142/runQueryBlock_1_U0/grp_runQueryBlock_1_Outline_VITIS_LOOP_117_5_fu_396/grp_runQueryBlock_1_Pipeline_VITIS_LOOP_373_33_fu_7452/grp_runQueryBlock_1_Pipeline_VITIS_LOOP_373_33_fu_7452_activity was not found in the design.
+WARNING: Simulation object /apatb_fsa_stream_split_d_top/AESL_inst_fsa_stream_split_d/grp_run_fu_161/grp_runController_fu_106/grp_runQueryTile_fu_142/runQueryBlock_1_U0/grp_runQueryBlock_1_Outline_VITIS_LOOP_117_5_fu_396/grp_runQueryBlock_1_Pipeline_VITIS_LOOP_242_15_fu_5315/grp_cvtAtoE_fu_3944/grp_cvtAtoE_fu_3944_activity was not found in the design.
+WARNING: Simulation object /apatb_fsa_stream_split_d_top/AESL_inst_fsa_stream_split_d/grp_run_fu_161/grp_runController_fu_106/grp_runQueryTile_fu_142/runQueryBlock_1_U0/grp_runQueryBlock_1_Outline_VITIS_LOOP_117_5_fu_396/grp_runQueryBlock_1_Pipeline_VITIS_LOOP_242_15_fu_5315/grp_cvtAtoE_fu_3950/grp_cvtAtoE_fu_3950_activity was not found in the design.
+WARNING: Simulation object /apatb_fsa_stream_split_d_top/AESL_inst_fsa_stream_split_d/grp_run_fu_161/grp_runController_fu_106/grp_runQueryTile_fu_142/runQueryBlock_1_U0/grp_runQueryBlock_1_Outline_VITIS_LOOP_117_5_fu_396/grp_runQueryBlock_1_Pipeline_VITIS_LOOP_242_15_fu_5315/grp_cvtAtoE_fu_3956/grp_cvtAtoE_fu_3956_activity was not found in the design.
+WARNING: Simulation object /apatb_fsa_stream_split_d_top/AESL_inst_fsa_stream_split_d/grp_run_fu_161/grp_runController_fu_106/grp_runQueryTile_fu_142/runQueryBlock_1_U0/grp_runQueryBlock_1_Outline_VITIS_LOOP_117_5_fu_396/grp_runQueryBlock_1_Pipeline_VITIS_LOOP_242_15_fu_5315/grp_cvtAtoE_fu_3962/grp_cvtAtoE_fu_3962_activity was not found in the design.
+WARNING: Simulation object /apatb_fsa_stream_split_d_top/AESL_inst_fsa_stream_split_d/grp_run_fu_161/grp_runController_fu_106/grp_runQueryTile_fu_142/runQueryBlock_1_U0/grp_runQueryBlock_1_Outline_VITIS_LOOP_117_5_fu_396/grp_runQueryBlock_1_Pipeline_VITIS_LOOP_242_15_fu_5315/grp_cvtAtoE_fu_3968/grp_cvtAtoE_fu_3968_activity was not found in the design.
+WARNING: Simulation object /apatb_fsa_stream_split_d_top/AESL_inst_fsa_stream_split_d/grp_run_fu_161/grp_runController_fu_106/grp_runQueryTile_fu_142/runQueryBlock_1_U0/grp_runQueryBlock_1_Outline_VITIS_LOOP_117_5_fu_396/grp_runQueryBlock_1_Pipeline_VITIS_LOOP_242_15_fu_5315/grp_cvtAtoE_fu_3974/grp_cvtAtoE_fu_3974_activity was not found in the design.
+WARNING: Simulation object /apatb_fsa_stream_split_d_top/AESL_inst_fsa_stream_split_d/grp_run_fu_161/grp_runController_fu_106/grp_runQueryTile_fu_142/runQueryBlock_1_U0/grp_runQueryBlock_1_Outline_VITIS_LOOP_117_5_fu_396/grp_runQueryBlock_1_Pipeline_VITIS_LOOP_242_15_fu_5315/grp_cvtAtoE_fu_3980/grp_cvtAtoE_fu_3980_activity was not found in the design.
+WARNING: Simulation object /apatb_fsa_stream_split_d_top/AESL_inst_fsa_stream_split_d/grp_run_fu_161/grp_runController_fu_106/grp_runQueryTile_fu_142/runQueryBlock_1_U0/grp_runQueryBlock_1_Outline_VITIS_LOOP_117_5_fu_396/grp_runQueryBlock_1_Pipeline_VITIS_LOOP_242_15_fu_5315/grp_cvtAtoE_fu_3986/grp_cvtAtoE_fu_3986_activity was not found in the design.
+WARNING: Simulation object /apatb_fsa_stream_split_d_top/AESL_inst_fsa_stream_split_d/grp_run_fu_161/grp_runController_fu_106/grp_runQueryTile_fu_142/runQueryBlock_1_U0/grp_reciprocalColumns_fu_473/grp_p_anonymous_namespace_begin_reciprocal_fu_293/grp_p_anonymous_namespace_begin_reciprocal_fu_293_activity was not found in the design.
+WARNING: Simulation object /apatb_fsa_stream_split_d_top/AESL_inst_fsa_stream_split_d/grp_run_fu_161/grp_runController_fu_106/grp_runQueryTile_fu_142/runQueryBlock_1_U0/grp_reciprocalColumns_fu_473/grp_reciprocalColumns_Pipeline_VITIS_LOOP_369_1_fu_298/grp_reciprocalColumns_Pipeline_VITIS_LOOP_369_1_fu_298_activity was not found in the design.
+WARNING: Simulation object /apatb_fsa_stream_split_d_top/AESL_inst_fsa_stream_split_d/grp_run_fu_161/grp_runController_fu_106/grp_runQueryTile_fu_142/runQueryBlock_1_U0/grp_reciprocalColumns_fu_473/grp_p_anonymous_namespace_divider_tick_fu_311/grp_p_anonymous_namespace_divider_tick_fu_311_activity was not found in the design.
+WARNING: Simulation object /apatb_fsa_stream_split_d_top/AESL_inst_fsa_stream_split_d/grp_run_fu_161/grp_runController_fu_106/grp_runQueryTile_fu_142/runQueryBlock_1_U0/grp_reciprocalColumns_fu_473/grp_reciprocalColumns_Pipeline_VITIS_LOOP_369_115_fu_323/grp_reciprocalColumns_Pipeline_VITIS_LOOP_369_115_fu_323_activity was not found in the design.
+WARNING: Simulation object /apatb_fsa_stream_split_d_top/AESL_inst_fsa_stream_split_d/grp_run_fu_161/grp_runController_fu_106/grp_runQueryTile_fu_142/runQueryBlock_1_U0/grp_reciprocalColumns_fu_473/grp_reciprocalColumns_Pipeline_VITIS_LOOP_369_116_fu_336/grp_reciprocalColumns_Pipeline_VITIS_LOOP_369_116_fu_336_activity was not found in the design.
+WARNING: Simulation object /apatb_fsa_stream_split_d_top/AESL_inst_fsa_stream_split_d/grp_run_fu_161/grp_runController_fu_106/grp_runQueryTile_fu_142/runQueryBlock_1_U0/grp_reciprocalColumns_fu_473/grp_reciprocalColumns_Pipeline_VITIS_LOOP_369_117_fu_349/grp_reciprocalColumns_Pipeline_VITIS_LOOP_369_117_fu_349_activity was not found in the design.
+WARNING: Simulation object /apatb_fsa_stream_split_d_top/AESL_inst_fsa_stream_split_d/grp_run_fu_161/grp_runController_fu_106/grp_runQueryTile_fu_142/runQueryBlock_1_U0/grp_reciprocalColumns_fu_473/grp_reciprocalColumns_Pipeline_VITIS_LOOP_369_118_fu_362/grp_reciprocalColumns_Pipeline_VITIS_LOOP_369_118_fu_362_activity was not found in the design.
+WARNING: Simulation object /apatb_fsa_stream_split_d_top/AESL_inst_fsa_stream_split_d/grp_run_fu_161/grp_runController_fu_106/grp_runQueryTile_fu_142/runQueryBlock_1_U0/grp_reciprocalColumns_fu_473/grp_reciprocalColumns_Pipeline_VITIS_LOOP_369_119_fu_375/grp_reciprocalColumns_Pipeline_VITIS_LOOP_369_119_fu_375_activity was not found in the design.
+WARNING: Simulation object /apatb_fsa_stream_split_d_top/AESL_inst_fsa_stream_split_d/grp_run_fu_161/grp_runController_fu_106/grp_runQueryTile_fu_142/runQueryBlock_1_U0/grp_reciprocalColumns_fu_473/grp_reciprocalColumns_Pipeline_VITIS_LOOP_369_120_fu_388/grp_reciprocalColumns_Pipeline_VITIS_LOOP_369_120_fu_388_activity was not found in the design.
+WARNING: Simulation object /apatb_fsa_stream_split_d_top/AESL_inst_fsa_stream_split_d/grp_run_fu_161/grp_runController_fu_106/grp_runQueryTile_fu_142/runQueryBlock_1_U0/grp_reciprocalColumns_fu_473/grp_reciprocalColumns_Pipeline_VITIS_LOOP_369_121_fu_401/grp_reciprocalColumns_Pipeline_VITIS_LOOP_369_121_fu_401_activity was not found in the design.
+WARNING: Simulation object /apatb_fsa_stream_split_d_top/AESL_inst_fsa_stream_split_d/grp_run_fu_161/grp_runController_fu_106/grp_runQueryTile_fu_142/runQueryBlock_1_U0/grp_runAccumulatorColumns_fu_1091/grp_stageAccumulatorResult_fu_2462/grp_stageAccumulatorResult_fu_2462_activity was not found in the design.
+WARNING: Simulation object /apatb_fsa_stream_split_d_top/AESL_inst_fsa_stream_split_d/grp_run_fu_161/grp_runController_fu_106/grp_runQueryTile_fu_142/gatherQueryTile_U0/grp_gatherQueryTile_Pipeline_1_fu_142/grp_gatherQueryTile_Pipeline_1_fu_142_activity was not found in the design.
+WARNING: Simulation object /apatb_fsa_stream_split_d_top/AESL_inst_fsa_stream_split_d/grp_run_fu_161/grp_runController_fu_106/grp_runQueryTile_fu_142/gatherQueryTile_U0/grp_gatherQueryTile_Pipeline_VITIS_LOOP_538_1_VITIS_LOOP_539_2_fu_178/grp_gatherQueryTile_Pipeline_VITIS_LOOP_538_1_VITIS_LOOP_539_2_fu_178_activity was not found in the design.
+WARNING: Simulation object /apatb_fsa_stream_split_d_top/AESL_inst_fsa_stream_split_d/grp_run_fu_161/grp_runController_fu_106/grp_runQueryTile_fu_142/gatherQueryTile_U0/grp_storeOutputTile_fu_202/grp_storeOutputTile_fu_202_activity was not found in the design.
+WARNING: Simulation object /apatb_fsa_stream_split_d_top/AESL_inst_fsa_stream_split_d/grp_run_fu_161/grp_runController_fu_106/grp_runQueryTile_fu_142/gatherQueryTile_U0/grp_storeOutputTile_fu_202/grp_storeOutputTile_Pipeline_VITIS_LOOP_76_1_fu_113/grp_storeOutputTile_Pipeline_VITIS_LOOP_76_1_fu_113_activity was not found in the design.
+source /home/fpga_user/FSA_h3_20261212/capture_h3.tcl
+## set top /apatb_fsa_stream_split_d_top/AESL_inst_fsa_stream_split_d
+## set pvScopes [dict create]
+## set qkScopes [dict create]
+## foreach start [get_objects -r ap_start] {
+##     if {![regexp {/runQueryBlock_([01])_U0/(.+)/ap_start$} $start -> worker local]} {continue}
+##     set leaf [lindex [split $local /] end]
+##     set scope [string range $start 0 end-9]
+##     if {[regexp -nocase {^grp_.*Pipeline_.*(h3_pv_steps|VITIS_LOOP_373_33)_fu_[0-9]+$} $leaf]} {
+##         dict lappend pvScopes $worker $scope
+##     }
+##     if {[regexp {^grp_.*Pipeline_VITIS_LOOP_109_1_VITIS_LOOP_110_2_fu_[0-9]+$} $leaf]} {
+##         dict lappend qkScopes $worker $scope
+##     }
+## }
+## proc one_signal {name} {
+##     set s [get_objects $name]
+##     if {[llength $s] != 1} {error "Missing or ambiguous signal: $name ($s)"}
+##     puts "CAPTURE $s"
+##     log_vcd [lindex $s 0]
+## }
+## proc unique_scope {scopes worker phase} {
+##     if {![dict exists $scopes $worker] || [llength [dict get $scopes $worker]] != 1} {
+##         error "Expected exactly one $phase loop for worker $worker; found $scopes"
+##     }
+##     return [lindex [dict get $scopes $worker] 0]
+## }
+## proc one_suffix {scope pattern} {
+##     set s [get_objects $scope/$pattern]
+##     if {[llength $s] != 1} {error "Missing or ambiguous signal: $scope/$pattern ($s)"}
+##     one_signal [lindex $s 0]
+## }
+## open_vcd h3.vcd
+## foreach name {ap_clk ap_start ap_done m_axi_o_gmem_AWVALID m_axi_o_gmem_AWREADY m_axi_o_gmem_AWADDR m_axi_o_gmem_AWLEN m_axi_o_gmem_AWSIZE m_axi_o_gmem_AWBURST m_axi_o_gmem_WVALID m_axi_o_gmem_WREADY m_axi_o_gmem_WDATA m_axi_o_gmem_WSTRB m_axi_o_gmem_WLAST m_axi_o_gmem_BVALID m_axi_o_gmem_BREADY m_axi_o_gmem_BRESP} {
+##     one_signal $top/$name
+## }
+CAPTURE /apatb_fsa_stream_split_d_top/AESL_inst_fsa_stream_split_d/ap_clk
+CAPTURE /apatb_fsa_stream_split_d_top/AESL_inst_fsa_stream_split_d/ap_start
+CAPTURE /apatb_fsa_stream_split_d_top/AESL_inst_fsa_stream_split_d/ap_done
+CAPTURE /apatb_fsa_stream_split_d_top/AESL_inst_fsa_stream_split_d/m_axi_o_gmem_AWVALID
+CAPTURE /apatb_fsa_stream_split_d_top/AESL_inst_fsa_stream_split_d/m_axi_o_gmem_AWREADY
+CAPTURE /apatb_fsa_stream_split_d_top/AESL_inst_fsa_stream_split_d/m_axi_o_gmem_AWADDR
+CAPTURE /apatb_fsa_stream_split_d_top/AESL_inst_fsa_stream_split_d/m_axi_o_gmem_AWLEN
+CAPTURE /apatb_fsa_stream_split_d_top/AESL_inst_fsa_stream_split_d/m_axi_o_gmem_AWSIZE
+CAPTURE /apatb_fsa_stream_split_d_top/AESL_inst_fsa_stream_split_d/m_axi_o_gmem_AWBURST
+CAPTURE /apatb_fsa_stream_split_d_top/AESL_inst_fsa_stream_split_d/m_axi_o_gmem_WVALID
+CAPTURE /apatb_fsa_stream_split_d_top/AESL_inst_fsa_stream_split_d/m_axi_o_gmem_WREADY
+CAPTURE /apatb_fsa_stream_split_d_top/AESL_inst_fsa_stream_split_d/m_axi_o_gmem_WDATA
+CAPTURE /apatb_fsa_stream_split_d_top/AESL_inst_fsa_stream_split_d/m_axi_o_gmem_WSTRB
+CAPTURE /apatb_fsa_stream_split_d_top/AESL_inst_fsa_stream_split_d/m_axi_o_gmem_WLAST
+CAPTURE /apatb_fsa_stream_split_d_top/AESL_inst_fsa_stream_split_d/m_axi_o_gmem_BVALID
+CAPTURE /apatb_fsa_stream_split_d_top/AESL_inst_fsa_stream_split_d/m_axi_o_gmem_BREADY
+CAPTURE /apatb_fsa_stream_split_d_top/AESL_inst_fsa_stream_split_d/m_axi_o_gmem_BRESP
+## foreach worker {0 1} {
+##     set pv [unique_scope $pvScopes $worker PV]
+##     set qk [unique_scope $qkScopes $worker QK]
+##     foreach s [list $pv $qk] {
+##         one_signal $s/ap_start
+##         one_signal $s/ap_done
+##     }
+##     one_suffix $pv *grp_runPeArray*_ap_start_reg
+##     one_suffix $pv *grp_runPeArray*_ap_ready
+##     one_suffix $pv *grp_runAccumulatorColumns*_ap_start_reg
+##     one_signal $pv/output_acc_we0
+## }
+CAPTURE /apatb_fsa_stream_split_d_top/AESL_inst_fsa_stream_split_d/grp_run_fu_161/grp_runController_fu_106/grp_runQueryTile_fu_142/runQueryBlock_0_U0/grp_runQueryBlock_0_Outline_VITIS_LOOP_117_5_fu_388/grp_runQueryBlock_0_Pipeline_VITIS_LOOP_373_33_fu_7452/ap_start
+CAPTURE /apatb_fsa_stream_split_d_top/AESL_inst_fsa_stream_split_d/grp_run_fu_161/grp_runController_fu_106/grp_runQueryTile_fu_142/runQueryBlock_0_U0/grp_runQueryBlock_0_Outline_VITIS_LOOP_117_5_fu_388/grp_runQueryBlock_0_Pipeline_VITIS_LOOP_373_33_fu_7452/ap_done
+CAPTURE /apatb_fsa_stream_split_d_top/AESL_inst_fsa_stream_split_d/grp_run_fu_161/grp_runController_fu_106/grp_runQueryTile_fu_142/runQueryBlock_0_U0/grp_runQueryBlock_0_Outline_VITIS_LOOP_117_5_fu_388/grp_runQueryBlock_0_Pipeline_VITIS_LOOP_109_1_VITIS_LOOP_110_2_fu_4734/ap_start
+CAPTURE /apatb_fsa_stream_split_d_top/AESL_inst_fsa_stream_split_d/grp_run_fu_161/grp_runController_fu_106/grp_runQueryTile_fu_142/runQueryBlock_0_U0/grp_runQueryBlock_0_Outline_VITIS_LOOP_117_5_fu_388/grp_runQueryBlock_0_Pipeline_VITIS_LOOP_109_1_VITIS_LOOP_110_2_fu_4734/ap_done
+CAPTURE /apatb_fsa_stream_split_d_top/AESL_inst_fsa_stream_split_d/grp_run_fu_161/grp_runController_fu_106/grp_runQueryTile_fu_142/runQueryBlock_0_U0/grp_runQueryBlock_0_Outline_VITIS_LOOP_117_5_fu_388/grp_runQueryBlock_0_Pipeline_VITIS_LOOP_373_33_fu_7452/grp_runPeArray_fu_4050_ap_start_reg
+CAPTURE /apatb_fsa_stream_split_d_top/AESL_inst_fsa_stream_split_d/grp_run_fu_161/grp_runController_fu_106/grp_runQueryTile_fu_142/runQueryBlock_0_U0/grp_runQueryBlock_0_Outline_VITIS_LOOP_117_5_fu_388/grp_runQueryBlock_0_Pipeline_VITIS_LOOP_373_33_fu_7452/grp_runPeArray_fu_4050_ap_ready
+CAPTURE /apatb_fsa_stream_split_d_top/AESL_inst_fsa_stream_split_d/grp_run_fu_161/grp_runController_fu_106/grp_runQueryTile_fu_142/runQueryBlock_0_U0/grp_runQueryBlock_0_Outline_VITIS_LOOP_117_5_fu_388/grp_runQueryBlock_0_Pipeline_VITIS_LOOP_373_33_fu_7452/grp_runAccumulatorColumns_fu_4016_ap_start_reg
+CAPTURE /apatb_fsa_stream_split_d_top/AESL_inst_fsa_stream_split_d/grp_run_fu_161/grp_runController_fu_106/grp_runQueryTile_fu_142/runQueryBlock_0_U0/grp_runQueryBlock_0_Outline_VITIS_LOOP_117_5_fu_388/grp_runQueryBlock_0_Pipeline_VITIS_LOOP_373_33_fu_7452/output_acc_we0
+CAPTURE /apatb_fsa_stream_split_d_top/AESL_inst_fsa_stream_split_d/grp_run_fu_161/grp_runController_fu_106/grp_runQueryTile_fu_142/runQueryBlock_1_U0/grp_runQueryBlock_1_Outline_VITIS_LOOP_117_5_fu_396/grp_runQueryBlock_1_Pipeline_VITIS_LOOP_373_33_fu_7452/ap_start
+CAPTURE /apatb_fsa_stream_split_d_top/AESL_inst_fsa_stream_split_d/grp_run_fu_161/grp_runController_fu_106/grp_runQueryTile_fu_142/runQueryBlock_1_U0/grp_runQueryBlock_1_Outline_VITIS_LOOP_117_5_fu_396/grp_runQueryBlock_1_Pipeline_VITIS_LOOP_373_33_fu_7452/ap_done
+CAPTURE /apatb_fsa_stream_split_d_top/AESL_inst_fsa_stream_split_d/grp_run_fu_161/grp_runController_fu_106/grp_runQueryTile_fu_142/runQueryBlock_1_U0/grp_runQueryBlock_1_Outline_VITIS_LOOP_117_5_fu_396/grp_runQueryBlock_1_Pipeline_VITIS_LOOP_109_1_VITIS_LOOP_110_2_fu_4734/ap_start
+CAPTURE /apatb_fsa_stream_split_d_top/AESL_inst_fsa_stream_split_d/grp_run_fu_161/grp_runController_fu_106/grp_runQueryTile_fu_142/runQueryBlock_1_U0/grp_runQueryBlock_1_Outline_VITIS_LOOP_117_5_fu_396/grp_runQueryBlock_1_Pipeline_VITIS_LOOP_109_1_VITIS_LOOP_110_2_fu_4734/ap_done
+CAPTURE /apatb_fsa_stream_split_d_top/AESL_inst_fsa_stream_split_d/grp_run_fu_161/grp_runController_fu_106/grp_runQueryTile_fu_142/runQueryBlock_1_U0/grp_runQueryBlock_1_Outline_VITIS_LOOP_117_5_fu_396/grp_runQueryBlock_1_Pipeline_VITIS_LOOP_373_33_fu_7452/grp_runPeArray_fu_4050_ap_start_reg
+CAPTURE /apatb_fsa_stream_split_d_top/AESL_inst_fsa_stream_split_d/grp_run_fu_161/grp_runController_fu_106/grp_runQueryTile_fu_142/runQueryBlock_1_U0/grp_runQueryBlock_1_Outline_VITIS_LOOP_117_5_fu_396/grp_runQueryBlock_1_Pipeline_VITIS_LOOP_373_33_fu_7452/grp_runPeArray_fu_4050_ap_ready
+CAPTURE /apatb_fsa_stream_split_d_top/AESL_inst_fsa_stream_split_d/grp_run_fu_161/grp_runController_fu_106/grp_runQueryTile_fu_142/runQueryBlock_1_U0/grp_runQueryBlock_1_Outline_VITIS_LOOP_117_5_fu_396/grp_runQueryBlock_1_Pipeline_VITIS_LOOP_373_33_fu_7452/grp_runAccumulatorColumns_fu_4016_ap_start_reg
+CAPTURE /apatb_fsa_stream_split_d_top/AESL_inst_fsa_stream_split_d/grp_run_fu_161/grp_runController_fu_106/grp_runQueryTile_fu_142/runQueryBlock_1_U0/grp_runQueryBlock_1_Outline_VITIS_LOOP_117_5_fu_396/grp_runQueryBlock_1_Pipeline_VITIS_LOOP_373_33_fu_7452/output_acc_we0
+## run all
+////////////////////////////////////////////////////////////////////////////////////
+// Inter-Transaction Progress: Completed Transaction / Total Transaction
+// Intra-Transaction Progress: Measured Latency / Latency Estimation * 100%
+//
+// RTL Simulation : "Inter-Transaction Progress" ["Intra-Transaction Progress"] @ "Simulation Time"
+////////////////////////////////////////////////////////////////////////////////////
+// RTL Simulation : 0 / 1 [0.00%] @ "125000"
+// RTL Simulation : 1 / 1 [100.00%] @ "105985000"
+////////////////////////////////////////////////////////////////////////////////////
+$finish called at time : 106045 ns : File "/home/fpga_user/FSA_four_20261208/H1_L17_RTL/hls/fsa_stream_split_d/build/solution1/sim/verilog/fsa_stream_split_d.autotb.v" Line 905
+run: Time (s): cpu = 00:00:00.14 ; elapsed = 00:00:19 . Memory (MB): peak = 1532.727 ; gain = 8.031 ; free physical = 35815 ; free virtual = 61020
+## close_vcd
+## quit
+INFO: xsimkernel Simulation Memory Usage: 579548 KB (Peak: 591844 KB), Simulation CPU Usage: 21110 ms
+INFO: [Common 17-206] Exiting xsim at Sat Dec 12 15:29:41 2026...
+   Build using "/opt/Xilinx_2024.2/Vitis/2024.2/vcxx/libexec//clang++"
+   Compiling test_fsa_stream_split_d.cpp_pre.cpp.tb.cpp
+In file included from /home/fpga_user/FSA_four_20261208/H1_L17_RTL/tests/stream/test_fsa_stream_split_d.cpp:1:
+In file included from /home/fpga_user/FSA_four_20261208/H1_L17_RTL/include/fsa/stream/split_d/fsa_stream_split_d.hpp:8:
+In file included from /opt/Xilinx_2024.2/Vitis/2024.2/include/ap_int.h:10:
+In file included from /opt/Xilinx_2024.2/Vitis/2024.2/include/etc/ap_common.h:658:
+In file included from /opt/Xilinx_2024.2/Vitis/2024.2/include/etc/ap_private.h:68:
+In file included from /opt/Xilinx_2024.2/Vitis/2024.2/include/hls_half.h:26:
+In file included from /opt/Xilinx_2024.2/Vitis/2024.2/include/etc/hls_half_fpo.h:19:
+In file included from /opt/Xilinx_2024.2/Vitis/2024.2/include/hls_fpo.h:140:
+In file included from /opt/Xilinx_2024.2/Vitis/2024.2/include/floating_point_v7_1_bitacc_cmodel.h:150:
+/opt/Xilinx_2024.2/Vitis/2024.2/include/gmp.h:2304:345: warning: equality comparison with extraneous parentheses [-Wparentheses-equality]
+  do { mp_size_t __gmp_i; mp_limb_t __gmp_x; __gmp_i = (__gmp_ysize); if (__gmp_i != 0) { if (__gmpn_add_n (__gmp_wp, __gmp_xp, __gmp_yp, __gmp_i)) { do { if (__gmp_i >= (__gmp_xsize)) { (__gmp_c) = 1; goto __gmp_done; } __gmp_x = (__gmp_xp)[__gmp_i]; } while ((((__gmp_wp)[__gmp_i++] = (__gmp_x + 1) & ((~ (static_cast<mp_limb_t> (0))) >> 0)) == 0)); } } if ((__gmp_wp) != (__gmp_xp)) do { mp_size_t __gmp_j; for (__gmp_j = (__gmp_i); __gmp_j < (__gmp_xsize); __gmp_j++) (__gmp_wp)[__gmp_j] = (__gmp_xp)[__gmp_j]; } while (0); (__gmp_c) = 0; __gmp_done: ; } while (0);
+                                                                                                                                                                                                                                                                      ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~^~~~
+/opt/Xilinx_2024.2/Vitis/2024.2/include/gmp.h:2304:345: note: remove extraneous parentheses around the comparison to silence this warning
+  do { mp_size_t __gmp_i; mp_limb_t __gmp_x; __gmp_i = (__gmp_ysize); if (__gmp_i != 0) { if (__gmpn_add_n (__gmp_wp, __gmp_xp, __gmp_yp, __gmp_i)) { do { if (__gmp_i >= (__gmp_xsize)) { (__gmp_c) = 1; goto __gmp_done; } __gmp_x = (__gmp_xp)[__gmp_i]; } while ((((__gmp_wp)[__gmp_i++] = (__gmp_x + 1) & ((~ (static_cast<mp_limb_t> (0))) >> 0)) == 0)); } } if ((__gmp_wp) != (__gmp_xp)) do { mp_size_t __gmp_j; for (__gmp_j = (__gmp_i); __gmp_j < (__gmp_xsize); __gmp_j++) (__gmp_wp)[__gmp_j] = (__gmp_xp)[__gmp_j]; } while (0); (__gmp_c) = 0; __gmp_done: ; } while (0);
+                                                                                                                                                                                                                                                                     ~                                                                                  ^   ~
+/opt/Xilinx_2024.2/Vitis/2024.2/include/gmp.h:2304:345: note: use '=' to turn this equality comparison into an assignment
+  do { mp_size_t __gmp_i; mp_limb_t __gmp_x; __gmp_i = (__gmp_ysize); if (__gmp_i != 0) { if (__gmpn_add_n (__gmp_wp, __gmp_xp, __gmp_yp, __gmp_i)) { do { if (__gmp_i >= (__gmp_xsize)) { (__gmp_c) = 1; goto __gmp_done; } __gmp_x = (__gmp_xp)[__gmp_i]; } while ((((__gmp_wp)[__gmp_i++] = (__gmp_x + 1) & ((~ (static_cast<mp_limb_t> (0))) >> 0)) == 0)); } } if ((__gmp_wp) != (__gmp_xp)) do { mp_size_t __gmp_j; for (__gmp_j = (__gmp_i); __gmp_j < (__gmp_xsize); __gmp_j++) (__gmp_wp)[__gmp_j] = (__gmp_xp)[__gmp_j]; } while (0); (__gmp_c) = 0; __gmp_done: ; } while (0);
+                                                                                                                                                                                                                                                                                                                                                        ^~
+                                                                                                                                                                                                                                                                                                                                                        =
+In file included from /home/fpga_user/FSA_four_20261208/H1_L17_RTL/tests/stream/test_fsa_stream_split_d.cpp:1:
+In file included from /home/fpga_user/FSA_four_20261208/H1_L17_RTL/include/fsa/stream/split_d/fsa_stream_split_d.hpp:8:
+In file included from /opt/Xilinx_2024.2/Vitis/2024.2/include/ap_int.h:10:
+In file included from /opt/Xilinx_2024.2/Vitis/2024.2/include/etc/ap_common.h:658:
+In file included from /opt/Xilinx_2024.2/Vitis/2024.2/include/etc/ap_private.h:68:
+In file included from /opt/Xilinx_2024.2/Vitis/2024.2/include/hls_half.h:26:
+/opt/Xilinx_2024.2/Vitis/2024.2/include/etc/hls_half_fpo.h:375:30: warning: equality comparison with extraneous parentheses [-Wparentheses-equality]
+        if (((fr)->_mpfr_exp == (0 - ((mpfr_exp_t) (((mpfr_uexp_t) -1) >> 1))))) {
+             ~~~~~~~~~~~~~~~~^~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
+/opt/Xilinx_2024.2/Vitis/2024.2/include/etc/hls_half_fpo.h:375:30: note: remove extraneous parentheses around the comparison to silence this warning
+        if (((fr)->_mpfr_exp == (0 - ((mpfr_exp_t) (((mpfr_uexp_t) -1) >> 1))))) {
+            ~                ^                                                ~
+/opt/Xilinx_2024.2/Vitis/2024.2/include/etc/hls_half_fpo.h:375:30: note: use '=' to turn this equality comparison into an assignment
+        if (((fr)->_mpfr_exp == (0 - ((mpfr_exp_t) (((mpfr_uexp_t) -1) >> 1))))) {
+                             ^~
+                             =
+/opt/Xilinx_2024.2/Vitis/2024.2/include/etc/hls_half_fpo.h:377:37: warning: equality comparison with extraneous parentheses [-Wparentheses-equality]
+        } else if (((fr)->_mpfr_exp == (2 - ((mpfr_exp_t) (((mpfr_uexp_t) -1) >> 1))))) {
+                    ~~~~~~~~~~~~~~~~^~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
+/opt/Xilinx_2024.2/Vitis/2024.2/include/etc/hls_half_fpo.h:377:37: note: remove extraneous parentheses around the comparison to silence this warning
+        } else if (((fr)->_mpfr_exp == (2 - ((mpfr_exp_t) (((mpfr_uexp_t) -1) >> 1))))) {
+                   ~                ^                                                ~
+/opt/Xilinx_2024.2/Vitis/2024.2/include/etc/hls_half_fpo.h:377:37: note: use '=' to turn this equality comparison into an assignment
+        } else if (((fr)->_mpfr_exp == (2 - ((mpfr_exp_t) (((mpfr_uexp_t) -1) >> 1))))) {
+                                    ^~
+                                    =
+/opt/Xilinx_2024.2/Vitis/2024.2/include/etc/hls_half_fpo.h:379:37: warning: equality comparison with extraneous parentheses [-Wparentheses-equality]
+        } else if (((fr)->_mpfr_exp == (1 - ((mpfr_exp_t) (((mpfr_uexp_t) -1) >> 1))))) {
+                    ~~~~~~~~~~~~~~~~^~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
+/opt/Xilinx_2024.2/Vitis/2024.2/include/etc/hls_half_fpo.h:379:37: note: remove extraneous parentheses around the comparison to silence this warning
+        } else if (((fr)->_mpfr_exp == (1 - ((mpfr_exp_t) (((mpfr_uexp_t) -1) >> 1))))) {
+                   ~                ^                                                ~
+/opt/Xilinx_2024.2/Vitis/2024.2/include/etc/hls_half_fpo.h:379:37: note: use '=' to turn this equality comparison into an assignment
+        } else if (((fr)->_mpfr_exp == (1 - ((mpfr_exp_t) (((mpfr_uexp_t) -1) >> 1))))) {
+                                    ^~
+                                    =
+In file included from /home/fpga_user/FSA_four_20261208/H1_L17_RTL/tests/stream/test_fsa_stream_split_d.cpp:1:
+In file included from /home/fpga_user/FSA_four_20261208/H1_L17_RTL/include/fsa/stream/split_d/fsa_stream_split_d.hpp:8:
+In file included from /opt/Xilinx_2024.2/Vitis/2024.2/include/ap_int.h:11:
+/opt/Xilinx_2024.2/Vitis/2024.2/include/etc/ap_int_base.h:394:22: warning: equality comparison with extraneous parentheses [-Wparentheses-equality]
+    do { if ((length == 0)) { fprintf(stderr, "WARNING: " "ap_int<> is being initialized with an empty C string, which can result in undefined behavior during simulation/synthesis"); fprintf(stderr, "\n"); } } while (0);
+              ~~~~~~~^~~~
+/opt/Xilinx_2024.2/Vitis/2024.2/include/etc/ap_int_base.h:394:22: note: remove extraneous parentheses around the comparison to silence this warning
+    do { if ((length == 0)) { fprintf(stderr, "WARNING: " "ap_int<> is being initialized with an empty C string, which can result in undefined behavior during simulation/synthesis"); fprintf(stderr, "\n"); } } while (0);
+             ~       ^   ~
+/opt/Xilinx_2024.2/Vitis/2024.2/include/etc/ap_int_base.h:394:22: note: use '=' to turn this equality comparison into an assignment
+    do { if ((length == 0)) { fprintf(stderr, "WARNING: " "ap_int<> is being initialized with an empty C string, which can result in undefined behavior during simulation/synthesis"); fprintf(stderr, "\n"); } } while (0);
+                     ^~
+                     =
+In file included from /home/fpga_user/FSA_four_20261208/H1_L17_RTL/tests/stream/test_fsa_stream_split_d.cpp:1:
+In file included from /home/fpga_user/FSA_four_20261208/H1_L17_RTL/include/fsa/stream/split_d/fsa_stream_split_d.hpp:8:
+In file included from /opt/Xilinx_2024.2/Vitis/2024.2/include/ap_int.h:364:
+In file included from /opt/Xilinx_2024.2/Vitis/2024.2/include/ap_fixed.h:10:
+/opt/Xilinx_2024.2/Vitis/2024.2/include/etc/ap_fixed_base.h:447:21: warning: equality comparison with extraneous parentheses [-Wparentheses-equality]
+    do { if ((radix == 0)) { fprintf(stderr, "ERROR: " "ap_fixed_base(const char* \"%s\", %d), str=%s, radix = %d", s, rd, str.c_str(), radix); fprintf(stderr, "\n"); abort(); } } while (0);
+              ~~~~~~^~~~
+/opt/Xilinx_2024.2/Vitis/2024.2/include/etc/ap_fixed_base.h:447:21: note: remove extraneous parentheses around the comparison to silence this warning
+    do { if ((radix == 0)) { fprintf(stderr, "ERROR: " "ap_fixed_base(const char* \"%s\", %d), str=%s, radix = %d", s, rd, str.c_str(), radix); fprintf(stderr, "\n"); abort(); } } while (0);
+             ~      ^   ~
+/opt/Xilinx_2024.2/Vitis/2024.2/include/etc/ap_fixed_base.h:447:21: note: use '=' to turn this equality comparison into an assignment
+    do { if ((radix == 0)) { fprintf(stderr, "ERROR: " "ap_fixed_base(const char* \"%s\", %d), str=%s, radix = %d", s, rd, str.c_str(), radix); fprintf(stderr, "\n"); abort(); } } while (0);
+                    ^~
+                    =
+6 warnings generated.
+   Generating cosim.pc.exe
+Starting C post checking
+[rtl-timeline-input] L=16 causal=0 seed=20261129 hash=0x73c226fe031dd65
+[rtl-timeline-output] words=1024 hash=0xa24e0e102f141790
+[rtl-timeline-result] PASS
+RTL replay with C pre/post checks finished: PASS

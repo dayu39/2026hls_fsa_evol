@@ -1,0 +1,202 @@
+
+
+================================================================
+== Vitis HLS Report for 'runQueryBlock_1_Pipeline_VITIS_LOOP_190_122'
+================================================================
+* Date:           Tue Dec  8 15:54:49 2026
+
+* Version:        2024.2 (Build 5238294 on Nov  8 2024)
+* Project:        build
+* Solution:       solution1 (Vivado IP Flow Target)
+* Product family: virtexuplusHBM
+* Target device:  xcvu37p_CIV-fsvh2892-2-e
+
+
+================================================================
+== Performance Estimates
+================================================================
++ Timing: 
+    * Summary: 
+    +--------+----------+----------+------------+
+    |  Clock |  Target  | Estimated| Uncertainty|
+    +--------+----------+----------+------------+
+    |ap_clk  |  10.00 ns|  2.440 ns|     2.70 ns|
+    +--------+----------+----------+------------+
+
++ Latency: 
+    * Summary: 
+    +---------+---------+----------+----------+-----+-----+------------------------------------------------+
+    |  Latency (cycles) |  Latency (absolute) |  Interval |                    Pipeline                    |
+    |   min   |   max   |    min   |    max   | min | max |                      Type                      |
+    +---------+---------+----------+----------+-----+-----+------------------------------------------------+
+    |       18|       18|  0.180 us|  0.180 us|   17|   17|  loop auto-rewind stp (delay=0 clock cycles(s))|
+    +---------+---------+----------+----------+-----+-----+------------------------------------------------+
+
+    + Detail: 
+        * Instance: 
+        N/A
+
+        * Loop: 
+        +---------------------+---------+---------+----------+-----------+-----------+------+----------+
+        |                     |  Latency (cycles) | Iteration|  Initiation Interval  | Trip |          |
+        |      Loop Name      |   min   |   max   |  Latency |  achieved |   target  | Count| Pipelined|
+        +---------------------+---------+---------+----------+-----------+-----------+------+----------+
+        |- VITIS_LOOP_190_12  |       16|       16|         1|          1|          1|    16|       yes|
+        +---------------------+---------+---------+----------+-----------+-----------+------+----------+
+
+
+
+================================================================
+== Utilization Estimates
+================================================================
+* Summary: 
++---------------------+---------+------+---------+---------+-----+
+|         Name        | BRAM_18K|  DSP |    FF   |   LUT   | URAM|
++---------------------+---------+------+---------+---------+-----+
+|DSP                  |        -|     -|        -|        -|    -|
+|Expression           |        -|     -|        0|      223|    -|
+|FIFO                 |        -|     -|        -|        -|    -|
+|Instance             |        -|     -|        0|      150|    -|
+|Memory               |        -|     -|        -|        -|    -|
+|Multiplexer          |        -|     -|        0|       45|    -|
+|Register             |        -|     -|       41|        -|    -|
++---------------------+---------+------+---------+---------+-----+
+|Total                |        0|     0|       41|      418|    0|
++---------------------+---------+------+---------+---------+-----+
+|Available SLR        |     1344|  3008|   869120|   434560|  320|
++---------------------+---------+------+---------+---------+-----+
+|Utilization SLR (%)  |        0|     0|       ~0|       ~0|    0|
++---------------------+---------+------+---------+---------+-----+
+|Available            |     4032|  9024|  2607360|  1303680|  960|
++---------------------+---------+------+---------+---------+-----+
+|Utilization (%)      |        0|     0|       ~0|       ~0|    0|
++---------------------+---------+------+---------+---------+-----+
+
++ Detail: 
+    * Instance: 
+    +-----------------------------+-----------------------+---------+----+---+----+-----+
+    |           Instance          |         Module        | BRAM_18K| DSP| FF| LUT| URAM|
+    +-----------------------------+-----------------------+---------+----+---+----+-----+
+    |sparsemux_11_4_32_1_1_U6194  |sparsemux_11_4_32_1_1  |        0|   0|  0|  20|    0|
+    |sparsemux_33_4_1_1_1_U6192   |sparsemux_33_4_1_1_1   |        0|   0|  0|  65|    0|
+    |sparsemux_33_4_32_1_1_U6193  |sparsemux_33_4_32_1_1  |        0|   0|  0|  65|    0|
+    +-----------------------------+-----------------------+---------+----+---+----+-----+
+    |Total                        |                       |        0|   0|  0| 150|    0|
+    +-----------------------------+-----------------------+---------+----+---+----+-----+
+
+    * DSP: 
+    N/A
+
+    * Memory: 
+    N/A
+
+    * FIFO: 
+    N/A
+
+    * Expression: 
+    +-----------------------+----------+----+---+----+------------+------------+
+    |     Variable Name     | Operation| DSP| FF| LUT| Bitwidth P0| Bitwidth P1|
+    +-----------------------+----------+----+---+----+------------+------------+
+    |add_ln190_fu_399_p2    |         +|   0|  0|  12|           5|           1|
+    |and_ln297_6_fu_638_p2  |       and|   0|  0|   2|           1|           1|
+    |and_ln297_fu_632_p2    |       and|   0|  0|   2|           1|           1|
+    |and_ln48_fu_608_p2     |       and|   0|  0|   2|           1|           1|
+    |ap_condition_430       |       and|   0|  0|   2|           1|           1|
+    |sel_tmp25_fu_602_p2    |       and|   0|  0|   2|           1|           1|
+    |sel_tmp28_fu_620_p2    |       and|   0|  0|   2|           1|           1|
+    |icmp_ln190_fu_393_p2   |      icmp|   0|  0|  13|           5|           6|
+    |icmp_ln52_fu_562_p2    |      icmp|   0|  0|  39|          32|          32|
+    |icmp_ln54_fu_576_p2    |      icmp|   0|  0|  39|          32|          32|
+    |has_value_5_fu_590_p2  |        or|   0|  0|   2|           1|           1|
+    |tile_max_fu_656_p10    |    select|   0|  0|  32|           1|          32|
+    |tile_max_fu_656_p4     |    select|   0|  0|  32|           1|          32|
+    |tile_max_fu_656_p8     |    select|   0|  0|  32|           1|          32|
+    |ap_enable_pp0          |       xor|   0|  0|   2|           1|           2|
+    |sel_tmp27_fu_614_p2    |       xor|   0|  0|   2|           1|           2|
+    |xor_ln191_fu_596_p2    |       xor|   0|  0|   2|           1|           2|
+    |xor_ln48_5_fu_548_p2   |       xor|   0|  0|   2|           1|           1|
+    |xor_ln48_fu_626_p2     |       xor|   0|  0|   2|           1|           2|
+    +-----------------------+----------+----+---+----+------------+------------+
+    |Total                  |          |   0|  0| 223|          89|         183|
+    +-----------------------+----------+----+---+----+------------+------------+
+
+    * Multiplexer: 
+    +-------------------------+----+-----------+-----+-----------+
+    |           Name          | LUT| Input Size| Bits| Total Bits|
+    +-------------------------+----+-----------+-----+-----------+
+    |ap_done_int              |   9|          2|    1|          2|
+    |ap_enable_reg_pp0_iter1  |   9|          2|    1|          2|
+    |dc_fu_154                |   9|          2|   32|         64|
+    |has_value_4_reg_368      |   9|          2|    1|          2|
+    |row_3_fu_158             |   9|          2|    5|         10|
+    +-------------------------+----+-----------+-----+-----------+
+    |Total                    |  45|         10|   40|         80|
+    +-------------------------+----+-----------+-----+-----------+
+
+    * Register: 
+    +-------------------------+----+----+-----+-----------+
+    |           Name          | FF | LUT| Bits| Const Bits|
+    +-------------------------+----+----+-----+-----------+
+    |ap_CS_fsm                |   1|   0|    1|          0|
+    |ap_done_reg              |   1|   0|    1|          0|
+    |ap_enable_reg_pp0_iter1  |   1|   0|    1|          0|
+    |dc_fu_154                |  32|   0|   32|          0|
+    |has_value_4_reg_368      |   1|   0|    1|          0|
+    |row_3_fu_158             |   5|   0|    5|          0|
+    +-------------------------+----+----+-----+-----------+
+    |Total                    |  41|   0|   41|          0|
+    +-------------------------+----+----+-----+-----------+
+
+
+
+================================================================
+== Interface
+================================================================
+* Summary: 
++------------------------+-----+-----+------------+----------------------------------------------+--------------+
+|        RTL Ports       | Dir | Bits|  Protocol  |                 Source Object                |    C Type    |
++------------------------+-----+-----+------------+----------------------------------------------+--------------+
+|ap_clk                  |   in|    1|  ap_ctrl_hs|  runQueryBlock<1>_Pipeline_VITIS_LOOP_190_122|  return value|
+|ap_rst                  |   in|    1|  ap_ctrl_hs|  runQueryBlock<1>_Pipeline_VITIS_LOOP_190_122|  return value|
+|ap_start                |   in|    1|  ap_ctrl_hs|  runQueryBlock<1>_Pipeline_VITIS_LOOP_190_122|  return value|
+|ap_done                 |  out|    1|  ap_ctrl_hs|  runQueryBlock<1>_Pipeline_VITIS_LOOP_190_122|  return value|
+|ap_idle                 |  out|    1|  ap_ctrl_hs|  runQueryBlock<1>_Pipeline_VITIS_LOOP_190_122|  return value|
+|ap_ready                |  out|    1|  ap_ctrl_hs|  runQueryBlock<1>_Pipeline_VITIS_LOOP_190_122|  return value|
+|score_valid_2           |   in|    1|     ap_none|                                 score_valid_2|        scalar|
+|score_valid_10          |   in|    1|     ap_none|                                score_valid_10|        scalar|
+|score_valid_18          |   in|    1|     ap_none|                                score_valid_18|        scalar|
+|score_valid_26          |   in|    1|     ap_none|                                score_valid_26|        scalar|
+|score_valid_34          |   in|    1|     ap_none|                                score_valid_34|        scalar|
+|score_valid_42          |   in|    1|     ap_none|                                score_valid_42|        scalar|
+|score_valid_50          |   in|    1|     ap_none|                                score_valid_50|        scalar|
+|score_valid_58          |   in|    1|     ap_none|                                score_valid_58|        scalar|
+|score_valid_66          |   in|    1|     ap_none|                                score_valid_66|        scalar|
+|score_valid_74          |   in|    1|     ap_none|                                score_valid_74|        scalar|
+|score_valid_82          |   in|    1|     ap_none|                                score_valid_82|        scalar|
+|score_valid_90          |   in|    1|     ap_none|                                score_valid_90|        scalar|
+|score_valid_98          |   in|    1|     ap_none|                                score_valid_98|        scalar|
+|score_valid_106         |   in|    1|     ap_none|                               score_valid_106|        scalar|
+|score_valid_114         |   in|    1|     ap_none|                               score_valid_114|        scalar|
+|score_valid_122         |   in|    1|     ap_none|                               score_valid_122|        scalar|
+|operand_c_2_reload      |   in|   32|     ap_none|                            operand_c_2_reload|        scalar|
+|operand_c_10_reload     |   in|   32|     ap_none|                           operand_c_10_reload|        scalar|
+|operand_c_18_reload     |   in|   32|     ap_none|                           operand_c_18_reload|        scalar|
+|operand_c_26_reload     |   in|   32|     ap_none|                           operand_c_26_reload|        scalar|
+|operand_c_34_reload     |   in|   32|     ap_none|                           operand_c_34_reload|        scalar|
+|operand_c_50_reload     |   in|   32|     ap_none|                           operand_c_50_reload|        scalar|
+|operand_c_74_reload     |   in|   32|     ap_none|                           operand_c_74_reload|        scalar|
+|operand_c_98_reload     |   in|   32|     ap_none|                           operand_c_98_reload|        scalar|
+|operand_c_122_reload    |   in|   32|     ap_none|                          operand_c_122_reload|        scalar|
+|operand_c_146_reload    |   in|   32|     ap_none|                          operand_c_146_reload|        scalar|
+|operand_c_170_reload    |   in|   32|     ap_none|                          operand_c_170_reload|        scalar|
+|operand_c_194_reload    |   in|   32|     ap_none|                          operand_c_194_reload|        scalar|
+|operand_c_218_reload    |   in|   32|     ap_none|                          operand_c_218_reload|        scalar|
+|operand_c_234_reload    |   in|   32|     ap_none|                          operand_c_234_reload|        scalar|
+|operand_c_250_reload    |   in|   32|     ap_none|                          operand_c_250_reload|        scalar|
+|operand_c_258_reload    |   in|   32|     ap_none|                          operand_c_258_reload|        scalar|
+|tile_max_17_out         |  out|   32|      ap_vld|                               tile_max_17_out|       pointer|
+|tile_max_17_out_ap_vld  |  out|    1|      ap_vld|                               tile_max_17_out|       pointer|
+|has_value_4_out         |  out|    1|      ap_vld|                               has_value_4_out|       pointer|
+|has_value_4_out_ap_vld  |  out|    1|      ap_vld|                               has_value_4_out|       pointer|
++------------------------+-----+-----+------------+----------------------------------------------+--------------+
+

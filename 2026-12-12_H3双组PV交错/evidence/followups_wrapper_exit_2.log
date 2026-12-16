@@ -1,0 +1,4 @@
+H1 L=16 causal=0 ap_done=10502 beats=1024 bursts=16 output=0xa24e0e102f141790
+L=16 failed: direct
+L=16 failed: fixed
+No H3 candidate passed L=16. Preserving its partial evidence.

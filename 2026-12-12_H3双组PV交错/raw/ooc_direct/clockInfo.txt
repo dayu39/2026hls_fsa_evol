@@ -1,0 +1,66 @@
+-------------------------------------
+| Tool Version : Vivado v.2024.2
+| Date         : Sun Dec 13 13:10:14 2026
+| Host         : fpga-workstation
+| Design       : design_1
+| Device       : xcvu37p_CIV-fsvh2892-2-E-
+-------------------------------------
+
+For more information on clockInfo.txt clock routing debug file see https://support.xilinx.com/s/article/000035660?language=en_US
+
+***********************
+Running Pre-CRP Checker
+***********************
+Number of global clocks: 1
+	Number of BUFGCE: 1
+	Number of BUFGCE_HDIO: 0
+	Number of BUFG_CTRL: 0
+	Number of BUFGCE_DIV: 0
+	Number of BUFG_GT: 0
+	Number of BUFG_PS: 0
+	Number of BUFG_FABRIC: 0
+********************************
+Clock Net Route Info (CRP Input)
+********************************
+Clock 1: grp_run_fu_161/grp_runController_fu_106/grp_runQueryTile_fu_142/runQueryBlock_0_U0/grp_runQueryBlock_0_Outline_VITIS_LOOP_117_5_fu_388/grp_runPeArray_fu_7008/Q[0]_bufg_place
+	Clock source type: BUFGCE
+	Clock source region: X4Y6
+	Clock regions with locked loads: X1Y4 X1Y5 X1Y6 X2Y4 X2Y5 X2Y6 X2Y7 X3Y4 X3Y5 X3Y6 X3Y7 X4Y4 X4Y5 X4Y6 X4Y7 X5Y4 X5Y5 X5Y6 X5Y7 X6Y4 X6Y5 X6Y6 X6Y7 X7Y4 X7Y5 X7Y6 X7Y7 
+	initial rect ((1, 4), (7, 7))
+
+
+
+*****************
+User Constraints:
+*****************
+No user constraints found
+
+
+***********************
+Running Pre-CRP Checker
+***********************
+Number of global clocks: 1
+	Number of BUFGCE: 1
+	Number of BUFGCE_HDIO: 0
+	Number of BUFG_CTRL: 0
+	Number of BUFGCE_DIV: 0
+	Number of BUFG_GT: 0
+	Number of BUFG_PS: 0
+	Number of BUFG_FABRIC: 0
+********************************
+Clock Net Route Info (CRP Input)
+********************************
+Clock 1: grp_run_fu_161/grp_runController_fu_106/grp_runQueryTile_fu_142/runQueryBlock_0_U0/grp_runQueryBlock_0_Outline_VITIS_LOOP_117_5_fu_388/grp_runPeArray_fu_7008/Q[0]
+	Clock source type: BUFGCE
+	Clock source region: X4Y6
+	Clock regions with locked loads: X1Y4 X1Y5 X1Y6 X2Y4 X2Y5 X2Y6 X2Y7 X3Y4 X3Y5 X3Y6 X3Y7 X4Y4 X4Y5 X4Y6 X4Y7 X5Y4 X5Y5 X5Y6 X5Y7 X6Y4 X6Y5 X6Y6 X6Y7 X7Y4 X7Y5 X7Y6 X7Y7 
+	initial rect ((1, 4), (7, 7))
+
+
+
+*****************
+User Constraints:
+*****************
+No user constraints found
+
+

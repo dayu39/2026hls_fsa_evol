@@ -1,0 +1,13 @@
+{
+  "status": "100 MHz PASS",
+  "WNS_ns": 0.39,
+  "TNS_ns": 0.0,
+  "setup_failures": 0,
+  "WHS_ns": 0.019,
+  "THS_ns": 0.0,
+  "hold_failures": 0,
+  "LUT": 414808,
+  "FF": 208254,
+  "DSP": 352,
+  "BRAM_tiles": 7
+}

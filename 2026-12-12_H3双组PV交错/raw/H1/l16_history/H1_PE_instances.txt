@@ -1,0 +1,8 @@
+Generated H1 Verilog, Vitis HLS 2024.2, PE16/head128:
+
+fsa_stream_split_d_runQueryBlock_0_Outline_VITIS_LOOP_117_5.v:13763:
+  fsa_stream_split_d_runPeArray grp_runPeArray_fu_5762(
+fsa_stream_split_d_runQueryBlock_1_Outline_VITIS_LOOP_117_5.v:13763:
+  fsa_stream_split_d_runPeArray grp_runPeArray_fu_5762(
+
+One runPeArray instance per worker, two total. H1 top CSynth DSP=352, same as B/H2.

@@ -1,0 +1,187 @@
+
+
+================================================================
+== Vitis HLS Report for 'runQueryBlock_0_Pipeline_VITIS_LOOP_485_43_VITIS_LOOP_486_44'
+================================================================
+* Date:           Sat Dec 12 16:02:58 2026
+
+* Version:        2024.2 (Build 5238294 on Nov  8 2024)
+* Project:        build
+* Solution:       solution1 (Vivado IP Flow Target)
+* Product family: virtexuplusHBM
+* Target device:  xcvu37p_CIV-fsvh2892-2-e
+
+
+================================================================
+== Performance Estimates
+================================================================
++ Timing: 
+    * Summary: 
+    +--------+----------+----------+------------+
+    |  Clock |  Target  | Estimated| Uncertainty|
+    +--------+----------+----------+------------+
+    |ap_clk  |  10.00 ns|  3.051 ns|     2.70 ns|
+    +--------+----------+----------+------------+
+
++ Latency: 
+    * Summary: 
+    +---------+---------+-----------+-----------+------+------+------------------------------------------------+
+    |  Latency (cycles) |   Latency (absolute)  |   Interval  |                    Pipeline                    |
+    |   min   |   max   |    min    |    max    |  min |  max |                      Type                      |
+    +---------+---------+-----------+-----------+------+------+------------------------------------------------+
+    |     1026|     1026|  10.260 us|  10.260 us|  1025|  1025|  loop auto-rewind stp (delay=0 clock cycles(s))|
+    +---------+---------+-----------+-----------+------+------+------------------------------------------------+
+
+    + Detail: 
+        * Instance: 
+        N/A
+
+        * Loop: 
+        +---------------------------------------+---------+---------+----------+-----------+-----------+------+----------+
+        |                                       |  Latency (cycles) | Iteration|  Initiation Interval  | Trip |          |
+        |               Loop Name               |   min   |   max   |  Latency |  achieved |   target  | Count| Pipelined|
+        +---------------------------------------+---------+---------+----------+-----------+-----------+------+----------+
+        |- VITIS_LOOP_485_43_VITIS_LOOP_486_44  |     1024|     1024|         2|          1|          1|  1024|       yes|
+        +---------------------------------------+---------+---------+----------+-----------+-----------+------+----------+
+
+
+
+================================================================
+== Utilization Estimates
+================================================================
+* Summary: 
++---------------------+---------+------+---------+---------+-----+
+|         Name        | BRAM_18K|  DSP |    FF   |   LUT   | URAM|
++---------------------+---------+------+---------+---------+-----+
+|DSP                  |        -|     -|        -|        -|    -|
+|Expression           |        -|     -|        0|       96|    -|
+|FIFO                 |        -|     -|        -|        -|    -|
+|Instance             |        -|     -|        0|       43|    -|
+|Memory               |        -|     -|        -|        -|    -|
+|Multiplexer          |        -|     -|        0|       72|    -|
+|Register             |        -|     -|       27|        -|    -|
++---------------------+---------+------+---------+---------+-----+
+|Total                |        0|     0|       27|      211|    0|
++---------------------+---------+------+---------+---------+-----+
+|Available SLR        |     1344|  3008|   869120|   434560|  320|
++---------------------+---------+------+---------+---------+-----+
+|Utilization SLR (%)  |        0|     0|       ~0|       ~0|    0|
++---------------------+---------+------+---------+---------+-----+
+|Available            |     4032|  9024|  2607360|  1303680|  960|
++---------------------+---------+------+---------+---------+-----+
+|Utilization (%)      |        0|     0|       ~0|       ~0|    0|
++---------------------+---------+------+---------+---------+-----+
+
++ Detail: 
+    * Instance: 
+    +-----------------------------+-----------------------+---------+----+---+----+-----+
+    |           Instance          |         Module        | BRAM_18K| DSP| FF| LUT| URAM|
+    +-----------------------------+-----------------------+---------+----+---+----+-----+
+    |sparsemux_17_3_32_1_1_U6170  |sparsemux_17_3_32_1_1  |        0|   0|  0|  43|    0|
+    +-----------------------------+-----------------------+---------+----+---+----+-----+
+    |Total                        |                       |        0|   0|  0|  43|    0|
+    +-----------------------------+-----------------------+---------+----+---+----+-----+
+
+    * DSP: 
+    N/A
+
+    * Memory: 
+    N/A
+
+    * FIFO: 
+    N/A
+
+    * Expression: 
+    +---------------------------+----------+----+---+----+------------+------------+
+    |       Variable Name       | Operation| DSP| FF| LUT| Bitwidth P0| Bitwidth P1|
+    +---------------------------+----------+----+---+----+------------+------------+
+    |add_ln485_2_fu_281_p2      |         +|   0|  0|  12|           4|           1|
+    |add_ln485_fu_227_p2        |         +|   0|  0|  18|          11|           1|
+    |add_ln486_fu_262_p2        |         +|   0|  0|  15|           8|           1|
+    |ap_block_pp0_stage0_01001  |       and|   0|  0|   2|           1|           1|
+    |icmp_ln485_fu_221_p2       |      icmp|   0|  0|  19|          11|          12|
+    |icmp_ln486_fu_236_p2       |      icmp|   0|  0|  16|           8|           9|
+    |select_ln485_2_fu_287_p3   |    select|   0|  0|   4|           1|           4|
+    |select_ln485_fu_242_p3     |    select|   0|  0|   8|           1|           1|
+    |ap_enable_pp0              |       xor|   0|  0|   2|           1|           2|
+    +---------------------------+----------+----+---+----+------------+------------+
+    |Total                      |          |   0|  0|  96|          46|          32|
+    +---------------------------+----------+----+---+----+------------+------------+
+
+    * Multiplexer: 
+    +-----------------------------------------+----+-----------+-----+-----------+
+    |                   Name                  | LUT| Input Size| Bits| Total Bits|
+    +-----------------------------------------+----+-----------+-----+-----------+
+    |ap_done_int                              |   9|          2|    1|          2|
+    |ap_enable_reg_pp0_iter1                  |   9|          2|    1|          2|
+    |ap_sig_allocacmp_feature_19_load         |   9|          2|    8|         16|
+    |ap_sig_allocacmp_indvar_flatten147_load  |   9|          2|   11|         22|
+    |col_fu_84                                |   9|          2|    4|          8|
+    |feature_19_fu_80                         |   9|          2|    8|         16|
+    |indvar_flatten147_fu_88                  |   9|          2|   11|         22|
+    |output0_blk_n                            |   9|          2|    1|          2|
+    +-----------------------------------------+----+-----------+-----+-----------+
+    |Total                                    |  72|         16|   45|         90|
+    +-----------------------------------------+----+-----------+-----+-----------+
+
+    * Register: 
+    +-------------------------+----+----+-----+-----------+
+    |           Name          | FF | LUT| Bits| Const Bits|
+    +-------------------------+----+----+-----+-----------+
+    |ap_CS_fsm                |   1|   0|    1|          0|
+    |ap_done_reg              |   1|   0|    1|          0|
+    |ap_enable_reg_pp0_iter1  |   1|   0|    1|          0|
+    |col_fu_84                |   4|   0|    4|          0|
+    |feature_19_fu_80         |   8|   0|    8|          0|
+    |icmp_ln486_reg_372       |   1|   0|    1|          0|
+    |indvar_flatten147_fu_88  |  11|   0|   11|          0|
+    +-------------------------+----+----+-----+-----------+
+    |Total                    |  27|   0|   27|          0|
+    +-------------------------+----+----+-----+-----------+
+
+
+
+================================================================
+== Interface
+================================================================
+* Summary: 
++------------------------+-----+-----+------------+---------------------------------------------------------------+--------------+
+|        RTL Ports       | Dir | Bits|  Protocol  |                         Source Object                         |    C Type    |
++------------------------+-----+-----+------------+---------------------------------------------------------------+--------------+
+|ap_clk                  |   in|    1|  ap_ctrl_hs|  runQueryBlock<0>_Pipeline_VITIS_LOOP_485_43_VITIS_LOOP_486_44|  return value|
+|ap_rst                  |   in|    1|  ap_ctrl_hs|  runQueryBlock<0>_Pipeline_VITIS_LOOP_485_43_VITIS_LOOP_486_44|  return value|
+|ap_start                |   in|    1|  ap_ctrl_hs|  runQueryBlock<0>_Pipeline_VITIS_LOOP_485_43_VITIS_LOOP_486_44|  return value|
+|ap_done                 |  out|    1|  ap_ctrl_hs|  runQueryBlock<0>_Pipeline_VITIS_LOOP_485_43_VITIS_LOOP_486_44|  return value|
+|ap_idle                 |  out|    1|  ap_ctrl_hs|  runQueryBlock<0>_Pipeline_VITIS_LOOP_485_43_VITIS_LOOP_486_44|  return value|
+|ap_ready                |  out|    1|  ap_ctrl_hs|  runQueryBlock<0>_Pipeline_VITIS_LOOP_485_43_VITIS_LOOP_486_44|  return value|
+|output0_din             |  out|   32|     ap_fifo|                                                        output0|       pointer|
+|output0_full_n          |   in|    1|     ap_fifo|                                                        output0|       pointer|
+|output0_write           |  out|    1|     ap_fifo|                                                        output0|       pointer|
+|output0_num_data_valid  |   in|   32|     ap_fifo|                                                        output0|       pointer|
+|output0_fifo_cap        |   in|   32|     ap_fifo|                                                        output0|       pointer|
+|normalized_address0     |  out|    7|   ap_memory|                                                     normalized|         array|
+|normalized_ce0          |  out|    1|   ap_memory|                                                     normalized|         array|
+|normalized_q0           |   in|   32|   ap_memory|                                                     normalized|         array|
+|normalized_1_address0   |  out|    7|   ap_memory|                                                   normalized_1|         array|
+|normalized_1_ce0        |  out|    1|   ap_memory|                                                   normalized_1|         array|
+|normalized_1_q0         |   in|   32|   ap_memory|                                                   normalized_1|         array|
+|normalized_2_address0   |  out|    7|   ap_memory|                                                   normalized_2|         array|
+|normalized_2_ce0        |  out|    1|   ap_memory|                                                   normalized_2|         array|
+|normalized_2_q0         |   in|   32|   ap_memory|                                                   normalized_2|         array|
+|normalized_3_address0   |  out|    7|   ap_memory|                                                   normalized_3|         array|
+|normalized_3_ce0        |  out|    1|   ap_memory|                                                   normalized_3|         array|
+|normalized_3_q0         |   in|   32|   ap_memory|                                                   normalized_3|         array|
+|normalized_4_address0   |  out|    7|   ap_memory|                                                   normalized_4|         array|
+|normalized_4_ce0        |  out|    1|   ap_memory|                                                   normalized_4|         array|
+|normalized_4_q0         |   in|   32|   ap_memory|                                                   normalized_4|         array|
+|normalized_5_address0   |  out|    7|   ap_memory|                                                   normalized_5|         array|
+|normalized_5_ce0        |  out|    1|   ap_memory|                                                   normalized_5|         array|
+|normalized_5_q0         |   in|   32|   ap_memory|                                                   normalized_5|         array|
+|normalized_6_address0   |  out|    7|   ap_memory|                                                   normalized_6|         array|
+|normalized_6_ce0        |  out|    1|   ap_memory|                                                   normalized_6|         array|
+|normalized_6_q0         |   in|   32|   ap_memory|                                                   normalized_6|         array|
+|normalized_7_address0   |  out|    7|   ap_memory|                                                   normalized_7|         array|
+|normalized_7_ce0        |  out|    1|   ap_memory|                                                   normalized_7|         array|
+|normalized_7_q0         |   in|   32|   ap_memory|                                                   normalized_7|         array|
++------------------------+-----+-----+------------+---------------------------------------------------------------+--------------+
+

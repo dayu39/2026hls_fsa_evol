@@ -1,3 +1,13 @@
+## 团队进度 · 2026-12-16
+
+**[打开最新实验、源码与复现说明](https://github.com/dayu39/2026hls_fsa_evol/tree/progress/2026-12-16)**
+
+- 工程线已完成 [H1+H2 核级 RTL 验收](https://github.com/dayu39/2026hls_fsa_evol/blob/9ae781d02a85e5ef7175a5fc8834ab00bffc466c/2026-12-08_H1H2组合与RTL四版本对照/验收报告.md) 和 [H3 双组交错及 PE16 核级布线](https://github.com/dayu39/2026hls_fsa_evol/blob/9ae781d02a85e5ef7175a5fc8834ab00bffc466c/2026-12-12_H3双组PV交错/实验报告.md)。系统集成和上板待验证。
+- 论文线已完成 [PE8 的 16 个设计点和独立留出验证](https://github.com/dayu39/2026hls_fsa_evol/blob/9ae781d02a85e5ef7175a5fc8834ab00bffc466c/2026-12-13_论文研究线_PV交错建模/研究报告.md)。模型在四档均选中最快 K，唯一独立档与固定双组打平。
+- 下方为早期实验记录。本分支 B 目录后来恢复了逐 key row 调度，复现原 B 请使用 [4bc3ca3](https://github.com/dayu39/2026hls_fsa_evol/tree/4bc3ca3fb11fb124107dba53707fce7343f17f51)。
+
+---
+
 # PV 计算瓶颈：三个独立候选实验
 
 日期：2026-11-18  

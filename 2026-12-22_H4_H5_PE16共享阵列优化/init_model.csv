@@ -1,0 +1,13 @@
+﻿id,I_target,K,W,base_calibration,base_without_PV,kv_load_module_latency,parallel_state_max,extra_init,PV,explained_run_min,actual_run_min,error,classification
+H3,5,2,8,H3,4442,514,514,0,1926,6368,6368,0,posthoc explanation using measured HLS values
+H4-A,2,2,8,H4-A,3829,514,514,0,1540,5369,5369,0,posthoc explanation using measured HLS values
+H4-B,2,3,8,H4-A,3829,514,514,0,872,4701,4701,0,posthoc explanation using measured HLS values
+H4-C,2,4,8,H4-A,3829,514,514,0,774,4603,4603,0,posthoc explanation using measured HLS values
+H4-D,1,4,8,H4-D,3940,514,514,0,392,4332,4332,0,posthoc explanation using measured HLS values
+H5-A,5,2,16,H3,4442,514,514,0,1286,5728,5728,0,posthoc explanation using measured HLS values
+H5-B,5,2,32,H3,4442,514,514,0,966,5408,5408,0,posthoc explanation using measured HLS values
+H5-C,5,2,64,H3,4442,514,1026,512,806,5760,5760,0,posthoc explanation using measured HLS values
+H5-D,2,4,16,H4-A,3829,514,514,0,518,4347,4347,0,posthoc explanation using measured HLS values
+H5-E,2,4,32,H4-A,3829,514,1026,512,390,4731,4731,0,posthoc explanation using measured HLS values
+H5-F,2,2,32,H4-A,3829,514,514,0,772,4601,4601,0,posthoc explanation using measured HLS values
+H5-G,2,2,64,H4-A,3829,514,1026,512,644,4985,4985,0,posthoc explanation using measured HLS values

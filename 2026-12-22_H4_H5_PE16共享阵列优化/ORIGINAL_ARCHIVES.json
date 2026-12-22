@@ -1,4 +1,8 @@
 {
+  "evidence_remote.tgz": {
+    "original_sha256": "b2d6f8cbe3600456ff2dff707c1218c4568621247e7ff71f067e800af69f09e8",
+    "bytes": 169682621
+  },
   "h3_evidence.tgz": {
     "original_sha256": "c642092a7bb97bb350ff0a6f64dd6c56a7e540cc798a22291573606ee89f97a3",
     "bytes": 13540374
@@ -22,5 +26,13 @@
   "input.tgz": {
     "original_sha256": "d3b1b480127c7ec4ebcf9268e098b5136e74bc648cd032718011ee29e6044a0a",
     "bytes": 2592530
+  },
+  "parent_4.tgz": {
+    "original_sha256": "03cdcc7195014eee62872453aa51208ea7c304feba4b284d295291f7fd08a9b6",
+    "bytes": 1264934
+  },
+  "parent_8.tgz": {
+    "original_sha256": "35983cf4ecaf9f2b227ac43547d1b81d8b7843d9c3c287407201d4485c48b3e2",
+    "bytes": 2286284
   }
 }

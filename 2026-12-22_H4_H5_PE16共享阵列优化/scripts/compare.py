@@ -47,8 +47,10 @@ eligible=[x for x in out if x.get("eligible")]
 for x in eligible:
     keys=("qk_plus_pv","top_LUT","top_FF","top_DSP")
     x["pareto_phase_area"]=not any(all(y[k]<=x[k] for k in keys) and any(y[k]<x[k] for k in keys) for y in eligible)
+    static_keys=("run_static_min","top_LUT","top_FF","top_DSP")
+    x["pareto_static_area"]=not any(all(y[k]<=x[k] for k in static_keys) and any(y[k]<x[k] for k in static_keys) for y in eligible)
 save("comparison.csv",out);save("prediction_errors.csv",errors)
 measured_points=[x for x in out if x.get("status")=="measured"]
-summary={"fastest_PV_all":min(measured_points,key=lambda x:x["pv_latency"])["id"] if measured_points else None,"fastest_phase_all":min(measured_points,key=lambda x:x["qk_plus_pv"])["id"] if measured_points else None,"measured":len(results),"eligible":[x["id"] for x in eligible],"PV_fastest":min(eligible,key=lambda x:x["pv_latency"])["id"] if eligible else None,"phase_fastest":min(eligible,key=lambda x:x["qk_plus_pv"])["id"] if eligible else None,"pareto":[x["id"] for x in eligible if x["pareto_phase_area"]]}
+summary={"static_fastest_all":min(measured_points,key=lambda x:x["run_static_min"])["id"] if measured_points else None,"static_fastest_eligible":min(eligible,key=lambda x:x["run_static_min"])["id"] if eligible else None,"pareto_static":[x["id"] for x in eligible if x["pareto_static_area"]],"fastest_PV_all":min(measured_points,key=lambda x:x["pv_latency"])["id"] if measured_points else None,"fastest_phase_all":min(measured_points,key=lambda x:x["qk_plus_pv"])["id"] if measured_points else None,"measured":len(results),"eligible":[x["id"] for x in eligible],"PV_fastest":min(eligible,key=lambda x:x["pv_latency"])["id"] if eligible else None,"phase_fastest":min(eligible,key=lambda x:x["qk_plus_pv"])["id"] if eligible else None,"pareto":[x["id"] for x in eligible if x["pareto_phase_area"]]}
 (root/"selection.json").write_text(json.dumps(summary,indent=2),encoding="utf-8")
 print(summary)

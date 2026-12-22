@@ -1,15 +1,29 @@
 {
+  "static_fastest_all": "H4-D",
+  "static_fastest_eligible": "H5-D",
+  "pareto_static": [
+    "H3",
+    "H4-A",
+    "H4-B",
+    "H4-C",
+    "H5-A",
+    "H5-D"
+  ],
   "fastest_PV_all": "H5-E",
   "fastest_phase_all": "H4-D",
-  "measured": 8,
+  "measured": 12,
   "eligible": [
     "H3",
     "H4-A",
     "H4-B",
     "H4-C",
+    "H5-A",
     "H5-B",
+    "H5-C",
+    "H5-D",
     "H5-E",
-    "H5-F"
+    "H5-F",
+    "H5-G"
   ],
   "PV_fastest": "H5-E",
   "phase_fastest": "H5-E",
@@ -18,8 +32,9 @@
     "H4-A",
     "H4-B",
     "H4-C",
+    "H5-A",
     "H5-B",
-    "H5-E",
-    "H5-F"
+    "H5-D",
+    "H5-E"
   ]
 }

@@ -1467,9 +1467,11 @@ z
    </g>
    <g id="line2d_52">
     <path d="M 497.770227 214.266557 
+M 642.843604 276.744426 
 " clip-path="url(#p3036ab5934)" style="fill: none; stroke: #23805b; stroke-width: 1.5; stroke-linecap: square"/>
     <g clip-path="url(#p3036ab5934)">
      <use xlink:href="#m175cd66174" x="497.770227" y="214.266557" style="fill: #23805b; stroke: #23805b"/>
+     <use xlink:href="#m175cd66174" x="642.843604" y="276.744426" style="fill: #23805b; stroke: #23805b"/>
     </g>
    </g>
    <g id="line2d_53">

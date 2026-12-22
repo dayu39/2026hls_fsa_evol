@@ -1,0 +1,61 @@
++ for src in "${srcs[@]}"
+++ basename src/stream/split_d/split_d_dma.cpp
++ g++ -std=c++14 -O0 -Wno-unknown-pragmas -Iinclude -isystem /mnt/d/01_Software/xilinx/Vitis/2024.2/include -pthread -DFSA_LOCAL_MATH_STUBS -DHLS_NO_XIL_FPO_LIB -DFSA_SPLIT_D_PE_DIM=16 -DFSA_SPLIT_D_HEAD_DIM=128 -DFSA_MAX_SEQUENCE_LENGTH=4096 -DFSA_SPLIT_D_DMA_AXI_QKV_DEPTH=131072 -DFSA_SPLIT_D_DMA_AXI_O_DEPTH=262144 -DFSA_SPLIT_D_PE_ARRAY_II=5 -DFSA_PV_K=2 -DFSA_PV_W=32 -c src/stream/split_d/split_d_dma.cpp -o /mnt/d/workspace/hls/aftermid/2026-12-22_H4_H5_PE16共享阵列优化/evidence/local_i5_k2_w32/objs/split_d_dma.cpp.o
++ for src in "${srcs[@]}"
+++ basename src/stream/split_d/split_d_compute.cpp
++ g++ -std=c++14 -O0 -Wno-unknown-pragmas -Iinclude -isystem /mnt/d/01_Software/xilinx/Vitis/2024.2/include -pthread -DFSA_LOCAL_MATH_STUBS -DHLS_NO_XIL_FPO_LIB -DFSA_SPLIT_D_PE_DIM=16 -DFSA_SPLIT_D_HEAD_DIM=128 -DFSA_MAX_SEQUENCE_LENGTH=4096 -DFSA_SPLIT_D_DMA_AXI_QKV_DEPTH=131072 -DFSA_SPLIT_D_DMA_AXI_O_DEPTH=262144 -DFSA_SPLIT_D_PE_ARRAY_II=5 -DFSA_PV_K=2 -DFSA_PV_W=32 -c src/stream/split_d/split_d_compute.cpp -o /mnt/d/workspace/hls/aftermid/2026-12-22_H4_H5_PE16共享阵列优化/evidence/local_i5_k2_w32/objs/split_d_compute.cpp.o
++ for src in "${srcs[@]}"
+++ basename src/stream/split_d/split_d_controller.cpp
++ g++ -std=c++14 -O0 -Wno-unknown-pragmas -Iinclude -isystem /mnt/d/01_Software/xilinx/Vitis/2024.2/include -pthread -DFSA_LOCAL_MATH_STUBS -DHLS_NO_XIL_FPO_LIB -DFSA_SPLIT_D_PE_DIM=16 -DFSA_SPLIT_D_HEAD_DIM=128 -DFSA_MAX_SEQUENCE_LENGTH=4096 -DFSA_SPLIT_D_DMA_AXI_QKV_DEPTH=131072 -DFSA_SPLIT_D_DMA_AXI_O_DEPTH=262144 -DFSA_SPLIT_D_PE_ARRAY_II=5 -DFSA_PV_K=2 -DFSA_PV_W=32 -c src/stream/split_d/split_d_controller.cpp -o /mnt/d/workspace/hls/aftermid/2026-12-22_H4_H5_PE16共享阵列优化/evidence/local_i5_k2_w32/objs/split_d_controller.cpp.o
++ for src in "${srcs[@]}"
+++ basename src/stream/split_d/fsa_stream_split_d.cpp
++ g++ -std=c++14 -O0 -Wno-unknown-pragmas -Iinclude -isystem /mnt/d/01_Software/xilinx/Vitis/2024.2/include -pthread -DFSA_LOCAL_MATH_STUBS -DHLS_NO_XIL_FPO_LIB -DFSA_SPLIT_D_PE_DIM=16 -DFSA_SPLIT_D_HEAD_DIM=128 -DFSA_MAX_SEQUENCE_LENGTH=4096 -DFSA_SPLIT_D_DMA_AXI_QKV_DEPTH=131072 -DFSA_SPLIT_D_DMA_AXI_O_DEPTH=262144 -DFSA_SPLIT_D_PE_ARRAY_II=5 -DFSA_PV_K=2 -DFSA_PV_W=32 -c src/stream/split_d/fsa_stream_split_d.cpp -o /mnt/d/workspace/hls/aftermid/2026-12-22_H4_H5_PE16共享阵列优化/evidence/local_i5_k2_w32/objs/fsa_stream_split_d.cpp.o
++ for src in "${srcs[@]}"
+++ basename src/stream/arithmetic.cpp
++ g++ -std=c++14 -O0 -Wno-unknown-pragmas -Iinclude -isystem /mnt/d/01_Software/xilinx/Vitis/2024.2/include -pthread -DFSA_LOCAL_MATH_STUBS -DHLS_NO_XIL_FPO_LIB -DFSA_SPLIT_D_PE_DIM=16 -DFSA_SPLIT_D_HEAD_DIM=128 -DFSA_MAX_SEQUENCE_LENGTH=4096 -DFSA_SPLIT_D_DMA_AXI_QKV_DEPTH=131072 -DFSA_SPLIT_D_DMA_AXI_O_DEPTH=262144 -DFSA_SPLIT_D_PE_ARRAY_II=5 -DFSA_PV_K=2 -DFSA_PV_W=32 -c src/stream/arithmetic.cpp -o /mnt/d/workspace/hls/aftermid/2026-12-22_H4_H5_PE16共享阵列优化/evidence/local_i5_k2_w32/objs/arithmetic.cpp.o
++ for src in "${srcs[@]}"
+++ basename src/stream/local_math_stubs.cpp
++ g++ -std=c++14 -O0 -Wno-unknown-pragmas -Iinclude -isystem /mnt/d/01_Software/xilinx/Vitis/2024.2/include -pthread -DFSA_LOCAL_MATH_STUBS -DHLS_NO_XIL_FPO_LIB -DFSA_SPLIT_D_PE_DIM=16 -DFSA_SPLIT_D_HEAD_DIM=128 -DFSA_MAX_SEQUENCE_LENGTH=4096 -DFSA_SPLIT_D_DMA_AXI_QKV_DEPTH=131072 -DFSA_SPLIT_D_DMA_AXI_O_DEPTH=262144 -DFSA_SPLIT_D_PE_ARRAY_II=5 -DFSA_PV_K=2 -DFSA_PV_W=32 -c src/stream/local_math_stubs.cpp -o /mnt/d/workspace/hls/aftermid/2026-12-22_H4_H5_PE16共享阵列优化/evidence/local_i5_k2_w32/objs/local_math_stubs.cpp.o
++ for src in "${srcs[@]}"
+++ basename src/stream/dma.cpp
++ g++ -std=c++14 -O0 -Wno-unknown-pragmas -Iinclude -isystem /mnt/d/01_Software/xilinx/Vitis/2024.2/include -pthread -DFSA_LOCAL_MATH_STUBS -DHLS_NO_XIL_FPO_LIB -DFSA_SPLIT_D_PE_DIM=16 -DFSA_SPLIT_D_HEAD_DIM=128 -DFSA_MAX_SEQUENCE_LENGTH=4096 -DFSA_SPLIT_D_DMA_AXI_QKV_DEPTH=131072 -DFSA_SPLIT_D_DMA_AXI_O_DEPTH=262144 -DFSA_SPLIT_D_PE_ARRAY_II=5 -DFSA_PV_K=2 -DFSA_PV_W=32 -c src/stream/dma.cpp -o /mnt/d/workspace/hls/aftermid/2026-12-22_H4_H5_PE16共享阵列优化/evidence/local_i5_k2_w32/objs/dma.cpp.o
++ for src in "${srcs[@]}"
+++ basename src/stream/accumulator.cpp
++ g++ -std=c++14 -O0 -Wno-unknown-pragmas -Iinclude -isystem /mnt/d/01_Software/xilinx/Vitis/2024.2/include -pthread -DFSA_LOCAL_MATH_STUBS -DHLS_NO_XIL_FPO_LIB -DFSA_SPLIT_D_PE_DIM=16 -DFSA_SPLIT_D_HEAD_DIM=128 -DFSA_MAX_SEQUENCE_LENGTH=4096 -DFSA_SPLIT_D_DMA_AXI_QKV_DEPTH=131072 -DFSA_SPLIT_D_DMA_AXI_O_DEPTH=262144 -DFSA_SPLIT_D_PE_ARRAY_II=5 -DFSA_PV_K=2 -DFSA_PV_W=32 -c src/stream/accumulator.cpp -o /mnt/d/workspace/hls/aftermid/2026-12-22_H4_H5_PE16共享阵列优化/evidence/local_i5_k2_w32/objs/accumulator.cpp.o
++ for src in "${srcs[@]}"
+++ basename src/stream/pe_raw_fma.cpp
++ g++ -std=c++14 -O0 -Wno-unknown-pragmas -Iinclude -isystem /mnt/d/01_Software/xilinx/Vitis/2024.2/include -pthread -DFSA_LOCAL_MATH_STUBS -DHLS_NO_XIL_FPO_LIB -DFSA_SPLIT_D_PE_DIM=16 -DFSA_SPLIT_D_HEAD_DIM=128 -DFSA_MAX_SEQUENCE_LENGTH=4096 -DFSA_SPLIT_D_DMA_AXI_QKV_DEPTH=131072 -DFSA_SPLIT_D_DMA_AXI_O_DEPTH=262144 -DFSA_SPLIT_D_PE_ARRAY_II=5 -DFSA_PV_K=2 -DFSA_PV_W=32 -c src/stream/pe_raw_fma.cpp -o /mnt/d/workspace/hls/aftermid/2026-12-22_H4_H5_PE16共享阵列优化/evidence/local_i5_k2_w32/objs/pe_raw_fma.cpp.o
++ for src in "${srcs[@]}"
+++ basename src/stream/fp32_raw_fma.cpp
++ g++ -std=c++14 -O0 -Wno-unknown-pragmas -Iinclude -isystem /mnt/d/01_Software/xilinx/Vitis/2024.2/include -pthread -DFSA_LOCAL_MATH_STUBS -DHLS_NO_XIL_FPO_LIB -DFSA_SPLIT_D_PE_DIM=16 -DFSA_SPLIT_D_HEAD_DIM=128 -DFSA_MAX_SEQUENCE_LENGTH=4096 -DFSA_SPLIT_D_DMA_AXI_QKV_DEPTH=131072 -DFSA_SPLIT_D_DMA_AXI_O_DEPTH=262144 -DFSA_SPLIT_D_PE_ARRAY_II=5 -DFSA_PV_K=2 -DFSA_PV_W=32 -c src/stream/fp32_raw_fma.cpp -o /mnt/d/workspace/hls/aftermid/2026-12-22_H4_H5_PE16共享阵列优化/evidence/local_i5_k2_w32/objs/fp32_raw_fma.cpp.o
++ for case in regression fixed multi
++ extra=()
++ '[' regression = fixed ']'
++ '[' regression = multi ']'
++ g++ -std=c++14 -O0 -Wno-unknown-pragmas -Iinclude -isystem /mnt/d/01_Software/xilinx/Vitis/2024.2/include -pthread -DFSA_LOCAL_MATH_STUBS -DHLS_NO_XIL_FPO_LIB -DFSA_SPLIT_D_PE_DIM=16 -DFSA_SPLIT_D_HEAD_DIM=128 -DFSA_MAX_SEQUENCE_LENGTH=4096 -DFSA_SPLIT_D_DMA_AXI_QKV_DEPTH=131072 -DFSA_SPLIT_D_DMA_AXI_O_DEPTH=262144 -DFSA_SPLIT_D_PE_ARRAY_II=5 -DFSA_PV_K=2 -DFSA_PV_W=32 tests/stream/test_fsa_stream_split_d.cpp /mnt/d/workspace/hls/aftermid/2026-12-22_H4_H5_PE16共享阵列优化/evidence/local_i5_k2_w32/objs/accumulator.cpp.o /mnt/d/workspace/hls/aftermid/2026-12-22_H4_H5_PE16共享阵列优化/evidence/local_i5_k2_w32/objs/arithmetic.cpp.o /mnt/d/workspace/hls/aftermid/2026-12-22_H4_H5_PE16共享阵列优化/evidence/local_i5_k2_w32/objs/dma.cpp.o /mnt/d/workspace/hls/aftermid/2026-12-22_H4_H5_PE16共享阵列优化/evidence/local_i5_k2_w32/objs/fp32_raw_fma.cpp.o /mnt/d/workspace/hls/aftermid/2026-12-22_H4_H5_PE16共享阵列优化/evidence/local_i5_k2_w32/objs/fsa_stream_split_d.cpp.o /mnt/d/workspace/hls/aftermid/2026-12-22_H4_H5_PE16共享阵列优化/evidence/local_i5_k2_w32/objs/local_math_stubs.cpp.o /mnt/d/workspace/hls/aftermid/2026-12-22_H4_H5_PE16共享阵列优化/evidence/local_i5_k2_w32/objs/pe_raw_fma.cpp.o /mnt/d/workspace/hls/aftermid/2026-12-22_H4_H5_PE16共享阵列优化/evidence/local_i5_k2_w32/objs/split_d_compute.cpp.o /mnt/d/workspace/hls/aftermid/2026-12-22_H4_H5_PE16共享阵列优化/evidence/local_i5_k2_w32/objs/split_d_controller.cpp.o /mnt/d/workspace/hls/aftermid/2026-12-22_H4_H5_PE16共享阵列优化/evidence/local_i5_k2_w32/objs/split_d_dma.cpp.o -o /mnt/d/workspace/hls/aftermid/2026-12-22_H4_H5_PE16共享阵列优化/evidence/local_i5_k2_w32/regression.exe
++ rc=0
++ /mnt/d/workspace/hls/aftermid/2026-12-22_H4_H5_PE16共享阵列优化/evidence/local_i5_k2_w32/regression.exe
++ echo 0
++ test 0 = 0
++ for case in regression fixed multi
++ extra=()
++ '[' fixed = fixed ']'
++ extra=(-DFSA_RTL_TIMELINE_ONE_TILE=1 -DFSA_RTL_TIMELINE_LENGTH=16)
++ '[' fixed = multi ']'
++ g++ -std=c++14 -O0 -Wno-unknown-pragmas -Iinclude -isystem /mnt/d/01_Software/xilinx/Vitis/2024.2/include -pthread -DFSA_LOCAL_MATH_STUBS -DHLS_NO_XIL_FPO_LIB -DFSA_SPLIT_D_PE_DIM=16 -DFSA_SPLIT_D_HEAD_DIM=128 -DFSA_MAX_SEQUENCE_LENGTH=4096 -DFSA_SPLIT_D_DMA_AXI_QKV_DEPTH=131072 -DFSA_SPLIT_D_DMA_AXI_O_DEPTH=262144 -DFSA_SPLIT_D_PE_ARRAY_II=5 -DFSA_PV_K=2 -DFSA_PV_W=32 -DFSA_RTL_TIMELINE_ONE_TILE=1 -DFSA_RTL_TIMELINE_LENGTH=16 tests/stream/test_fsa_stream_split_d.cpp /mnt/d/workspace/hls/aftermid/2026-12-22_H4_H5_PE16共享阵列优化/evidence/local_i5_k2_w32/objs/accumulator.cpp.o /mnt/d/workspace/hls/aftermid/2026-12-22_H4_H5_PE16共享阵列优化/evidence/local_i5_k2_w32/objs/arithmetic.cpp.o /mnt/d/workspace/hls/aftermid/2026-12-22_H4_H5_PE16共享阵列优化/evidence/local_i5_k2_w32/objs/dma.cpp.o /mnt/d/workspace/hls/aftermid/2026-12-22_H4_H5_PE16共享阵列优化/evidence/local_i5_k2_w32/objs/fp32_raw_fma.cpp.o /mnt/d/workspace/hls/aftermid/2026-12-22_H4_H5_PE16共享阵列优化/evidence/local_i5_k2_w32/objs/fsa_stream_split_d.cpp.o /mnt/d/workspace/hls/aftermid/2026-12-22_H4_H5_PE16共享阵列优化/evidence/local_i5_k2_w32/objs/local_math_stubs.cpp.o /mnt/d/workspace/hls/aftermid/2026-12-22_H4_H5_PE16共享阵列优化/evidence/local_i5_k2_w32/objs/pe_raw_fma.cpp.o /mnt/d/workspace/hls/aftermid/2026-12-22_H4_H5_PE16共享阵列优化/evidence/local_i5_k2_w32/objs/split_d_compute.cpp.o /mnt/d/workspace/hls/aftermid/2026-12-22_H4_H5_PE16共享阵列优化/evidence/local_i5_k2_w32/objs/split_d_controller.cpp.o /mnt/d/workspace/hls/aftermid/2026-12-22_H4_H5_PE16共享阵列优化/evidence/local_i5_k2_w32/objs/split_d_dma.cpp.o -o /mnt/d/workspace/hls/aftermid/2026-12-22_H4_H5_PE16共享阵列优化/evidence/local_i5_k2_w32/fixed.exe
++ rc=0
++ /mnt/d/workspace/hls/aftermid/2026-12-22_H4_H5_PE16共享阵列优化/evidence/local_i5_k2_w32/fixed.exe
++ echo 0
++ test 0 = 0
++ for case in regression fixed multi
++ extra=()
++ '[' multi = fixed ']'
++ '[' multi = multi ']'
++ extra=(-DFSA_RTL_TIMELINE_ONE_TILE=1 -DFSA_H4H5_MULTI_CASES=1)
++ g++ -std=c++14 -O0 -Wno-unknown-pragmas -Iinclude -isystem /mnt/d/01_Software/xilinx/Vitis/2024.2/include -pthread -DFSA_LOCAL_MATH_STUBS -DHLS_NO_XIL_FPO_LIB -DFSA_SPLIT_D_PE_DIM=16 -DFSA_SPLIT_D_HEAD_DIM=128 -DFSA_MAX_SEQUENCE_LENGTH=4096 -DFSA_SPLIT_D_DMA_AXI_QKV_DEPTH=131072 -DFSA_SPLIT_D_DMA_AXI_O_DEPTH=262144 -DFSA_SPLIT_D_PE_ARRAY_II=5 -DFSA_PV_K=2 -DFSA_PV_W=32 -DFSA_RTL_TIMELINE_ONE_TILE=1 -DFSA_H4H5_MULTI_CASES=1 tests/stream/test_fsa_stream_split_d.cpp /mnt/d/workspace/hls/aftermid/2026-12-22_H4_H5_PE16共享阵列优化/evidence/local_i5_k2_w32/objs/accumulator.cpp.o /mnt/d/workspace/hls/aftermid/2026-12-22_H4_H5_PE16共享阵列优化/evidence/local_i5_k2_w32/objs/arithmetic.cpp.o /mnt/d/workspace/hls/aftermid/2026-12-22_H4_H5_PE16共享阵列优化/evidence/local_i5_k2_w32/objs/dma.cpp.o /mnt/d/workspace/hls/aftermid/2026-12-22_H4_H5_PE16共享阵列优化/evidence/local_i5_k2_w32/objs/fp32_raw_fma.cpp.o /mnt/d/workspace/hls/aftermid/2026-12-22_H4_H5_PE16共享阵列优化/evidence/local_i5_k2_w32/objs/fsa_stream_split_d.cpp.o /mnt/d/workspace/hls/aftermid/2026-12-22_H4_H5_PE16共享阵列优化/evidence/local_i5_k2_w32/objs/local_math_stubs.cpp.o /mnt/d/workspace/hls/aftermid/2026-12-22_H4_H5_PE16共享阵列优化/evidence/local_i5_k2_w32/objs/pe_raw_fma.cpp.o /mnt/d/workspace/hls/aftermid/2026-12-22_H4_H5_PE16共享阵列优化/evidence/local_i5_k2_w32/objs/split_d_compute.cpp.o /mnt/d/workspace/hls/aftermid/2026-12-22_H4_H5_PE16共享阵列优化/evidence/local_i5_k2_w32/objs/split_d_controller.cpp.o /mnt/d/workspace/hls/aftermid/2026-12-22_H4_H5_PE16共享阵列优化/evidence/local_i5_k2_w32/objs/split_d_dma.cpp.o -o /mnt/d/workspace/hls/aftermid/2026-12-22_H4_H5_PE16共享阵列优化/evidence/local_i5_k2_w32/multi.exe
++ rc=0
++ /mnt/d/workspace/hls/aftermid/2026-12-22_H4_H5_PE16共享阵列优化/evidence/local_i5_k2_w32/multi.exe
++ echo 0
++ test 0 = 0
++ echo 0
++ date -Is

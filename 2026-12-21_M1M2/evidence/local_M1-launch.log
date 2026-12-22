@@ -1,0 +1,61 @@
++ for src in "${srcs[@]}"
+++ basename src/stream/split_d/split_d_dma.cpp
++ g++ -std=c++14 -O0 -Wno-unknown-pragmas -Iinclude -isystem /mnt/d/01_Software/xilinx/Vitis/2024.2/include -pthread -DFSA_LOCAL_MATH_STUBS -DHLS_NO_XIL_FPO_LIB -DFSA_SPLIT_D_PE_DIM=16 -DFSA_SPLIT_D_HEAD_DIM=128 -DFSA_MAX_SEQUENCE_LENGTH=4096 -DFSA_SPLIT_D_DMA_AXI_QKV_DEPTH=131072 -DFSA_SPLIT_D_DMA_AXI_O_DEPTH=262144 -c src/stream/split_d/split_d_dma.cpp -o /mnt/d/workspace/hls/aftermid/2026-12-21_M1M2/evidence/local_M1/objs/split_d_dma.cpp.o
++ for src in "${srcs[@]}"
+++ basename src/stream/split_d/split_d_compute.cpp
++ g++ -std=c++14 -O0 -Wno-unknown-pragmas -Iinclude -isystem /mnt/d/01_Software/xilinx/Vitis/2024.2/include -pthread -DFSA_LOCAL_MATH_STUBS -DHLS_NO_XIL_FPO_LIB -DFSA_SPLIT_D_PE_DIM=16 -DFSA_SPLIT_D_HEAD_DIM=128 -DFSA_MAX_SEQUENCE_LENGTH=4096 -DFSA_SPLIT_D_DMA_AXI_QKV_DEPTH=131072 -DFSA_SPLIT_D_DMA_AXI_O_DEPTH=262144 -c src/stream/split_d/split_d_compute.cpp -o /mnt/d/workspace/hls/aftermid/2026-12-21_M1M2/evidence/local_M1/objs/split_d_compute.cpp.o
++ for src in "${srcs[@]}"
+++ basename src/stream/split_d/split_d_controller.cpp
++ g++ -std=c++14 -O0 -Wno-unknown-pragmas -Iinclude -isystem /mnt/d/01_Software/xilinx/Vitis/2024.2/include -pthread -DFSA_LOCAL_MATH_STUBS -DHLS_NO_XIL_FPO_LIB -DFSA_SPLIT_D_PE_DIM=16 -DFSA_SPLIT_D_HEAD_DIM=128 -DFSA_MAX_SEQUENCE_LENGTH=4096 -DFSA_SPLIT_D_DMA_AXI_QKV_DEPTH=131072 -DFSA_SPLIT_D_DMA_AXI_O_DEPTH=262144 -c src/stream/split_d/split_d_controller.cpp -o /mnt/d/workspace/hls/aftermid/2026-12-21_M1M2/evidence/local_M1/objs/split_d_controller.cpp.o
++ for src in "${srcs[@]}"
+++ basename src/stream/split_d/fsa_stream_split_d.cpp
++ g++ -std=c++14 -O0 -Wno-unknown-pragmas -Iinclude -isystem /mnt/d/01_Software/xilinx/Vitis/2024.2/include -pthread -DFSA_LOCAL_MATH_STUBS -DHLS_NO_XIL_FPO_LIB -DFSA_SPLIT_D_PE_DIM=16 -DFSA_SPLIT_D_HEAD_DIM=128 -DFSA_MAX_SEQUENCE_LENGTH=4096 -DFSA_SPLIT_D_DMA_AXI_QKV_DEPTH=131072 -DFSA_SPLIT_D_DMA_AXI_O_DEPTH=262144 -c src/stream/split_d/fsa_stream_split_d.cpp -o /mnt/d/workspace/hls/aftermid/2026-12-21_M1M2/evidence/local_M1/objs/fsa_stream_split_d.cpp.o
++ for src in "${srcs[@]}"
+++ basename src/stream/arithmetic.cpp
++ g++ -std=c++14 -O0 -Wno-unknown-pragmas -Iinclude -isystem /mnt/d/01_Software/xilinx/Vitis/2024.2/include -pthread -DFSA_LOCAL_MATH_STUBS -DHLS_NO_XIL_FPO_LIB -DFSA_SPLIT_D_PE_DIM=16 -DFSA_SPLIT_D_HEAD_DIM=128 -DFSA_MAX_SEQUENCE_LENGTH=4096 -DFSA_SPLIT_D_DMA_AXI_QKV_DEPTH=131072 -DFSA_SPLIT_D_DMA_AXI_O_DEPTH=262144 -c src/stream/arithmetic.cpp -o /mnt/d/workspace/hls/aftermid/2026-12-21_M1M2/evidence/local_M1/objs/arithmetic.cpp.o
++ for src in "${srcs[@]}"
+++ basename src/stream/local_math_stubs.cpp
++ g++ -std=c++14 -O0 -Wno-unknown-pragmas -Iinclude -isystem /mnt/d/01_Software/xilinx/Vitis/2024.2/include -pthread -DFSA_LOCAL_MATH_STUBS -DHLS_NO_XIL_FPO_LIB -DFSA_SPLIT_D_PE_DIM=16 -DFSA_SPLIT_D_HEAD_DIM=128 -DFSA_MAX_SEQUENCE_LENGTH=4096 -DFSA_SPLIT_D_DMA_AXI_QKV_DEPTH=131072 -DFSA_SPLIT_D_DMA_AXI_O_DEPTH=262144 -c src/stream/local_math_stubs.cpp -o /mnt/d/workspace/hls/aftermid/2026-12-21_M1M2/evidence/local_M1/objs/local_math_stubs.cpp.o
++ for src in "${srcs[@]}"
+++ basename src/stream/dma.cpp
++ g++ -std=c++14 -O0 -Wno-unknown-pragmas -Iinclude -isystem /mnt/d/01_Software/xilinx/Vitis/2024.2/include -pthread -DFSA_LOCAL_MATH_STUBS -DHLS_NO_XIL_FPO_LIB -DFSA_SPLIT_D_PE_DIM=16 -DFSA_SPLIT_D_HEAD_DIM=128 -DFSA_MAX_SEQUENCE_LENGTH=4096 -DFSA_SPLIT_D_DMA_AXI_QKV_DEPTH=131072 -DFSA_SPLIT_D_DMA_AXI_O_DEPTH=262144 -c src/stream/dma.cpp -o /mnt/d/workspace/hls/aftermid/2026-12-21_M1M2/evidence/local_M1/objs/dma.cpp.o
++ for src in "${srcs[@]}"
+++ basename src/stream/accumulator.cpp
++ g++ -std=c++14 -O0 -Wno-unknown-pragmas -Iinclude -isystem /mnt/d/01_Software/xilinx/Vitis/2024.2/include -pthread -DFSA_LOCAL_MATH_STUBS -DHLS_NO_XIL_FPO_LIB -DFSA_SPLIT_D_PE_DIM=16 -DFSA_SPLIT_D_HEAD_DIM=128 -DFSA_MAX_SEQUENCE_LENGTH=4096 -DFSA_SPLIT_D_DMA_AXI_QKV_DEPTH=131072 -DFSA_SPLIT_D_DMA_AXI_O_DEPTH=262144 -c src/stream/accumulator.cpp -o /mnt/d/workspace/hls/aftermid/2026-12-21_M1M2/evidence/local_M1/objs/accumulator.cpp.o
++ for src in "${srcs[@]}"
+++ basename src/stream/pe_raw_fma.cpp
++ g++ -std=c++14 -O0 -Wno-unknown-pragmas -Iinclude -isystem /mnt/d/01_Software/xilinx/Vitis/2024.2/include -pthread -DFSA_LOCAL_MATH_STUBS -DHLS_NO_XIL_FPO_LIB -DFSA_SPLIT_D_PE_DIM=16 -DFSA_SPLIT_D_HEAD_DIM=128 -DFSA_MAX_SEQUENCE_LENGTH=4096 -DFSA_SPLIT_D_DMA_AXI_QKV_DEPTH=131072 -DFSA_SPLIT_D_DMA_AXI_O_DEPTH=262144 -c src/stream/pe_raw_fma.cpp -o /mnt/d/workspace/hls/aftermid/2026-12-21_M1M2/evidence/local_M1/objs/pe_raw_fma.cpp.o
++ for src in "${srcs[@]}"
+++ basename src/stream/fp32_raw_fma.cpp
++ g++ -std=c++14 -O0 -Wno-unknown-pragmas -Iinclude -isystem /mnt/d/01_Software/xilinx/Vitis/2024.2/include -pthread -DFSA_LOCAL_MATH_STUBS -DHLS_NO_XIL_FPO_LIB -DFSA_SPLIT_D_PE_DIM=16 -DFSA_SPLIT_D_HEAD_DIM=128 -DFSA_MAX_SEQUENCE_LENGTH=4096 -DFSA_SPLIT_D_DMA_AXI_QKV_DEPTH=131072 -DFSA_SPLIT_D_DMA_AXI_O_DEPTH=262144 -c src/stream/fp32_raw_fma.cpp -o /mnt/d/workspace/hls/aftermid/2026-12-21_M1M2/evidence/local_M1/objs/fp32_raw_fma.cpp.o
++ for case in regression random directed
++ extra=()
++ '[' regression = random ']'
++ '[' regression = directed ']'
++ g++ -std=c++14 -O0 -Wno-unknown-pragmas -Iinclude -isystem /mnt/d/01_Software/xilinx/Vitis/2024.2/include -pthread -DFSA_LOCAL_MATH_STUBS -DHLS_NO_XIL_FPO_LIB -DFSA_SPLIT_D_PE_DIM=16 -DFSA_SPLIT_D_HEAD_DIM=128 -DFSA_MAX_SEQUENCE_LENGTH=4096 -DFSA_SPLIT_D_DMA_AXI_QKV_DEPTH=131072 -DFSA_SPLIT_D_DMA_AXI_O_DEPTH=262144 tests/stream/test_fsa_stream_split_d.cpp /mnt/d/workspace/hls/aftermid/2026-12-21_M1M2/evidence/local_M1/objs/accumulator.cpp.o /mnt/d/workspace/hls/aftermid/2026-12-21_M1M2/evidence/local_M1/objs/arithmetic.cpp.o /mnt/d/workspace/hls/aftermid/2026-12-21_M1M2/evidence/local_M1/objs/dma.cpp.o /mnt/d/workspace/hls/aftermid/2026-12-21_M1M2/evidence/local_M1/objs/fp32_raw_fma.cpp.o /mnt/d/workspace/hls/aftermid/2026-12-21_M1M2/evidence/local_M1/objs/fsa_stream_split_d.cpp.o /mnt/d/workspace/hls/aftermid/2026-12-21_M1M2/evidence/local_M1/objs/local_math_stubs.cpp.o /mnt/d/workspace/hls/aftermid/2026-12-21_M1M2/evidence/local_M1/objs/pe_raw_fma.cpp.o /mnt/d/workspace/hls/aftermid/2026-12-21_M1M2/evidence/local_M1/objs/split_d_compute.cpp.o /mnt/d/workspace/hls/aftermid/2026-12-21_M1M2/evidence/local_M1/objs/split_d_controller.cpp.o /mnt/d/workspace/hls/aftermid/2026-12-21_M1M2/evidence/local_M1/objs/split_d_dma.cpp.o -o /mnt/d/workspace/hls/aftermid/2026-12-21_M1M2/evidence/local_M1/regression.exe
++ rc=0
++ /mnt/d/workspace/hls/aftermid/2026-12-21_M1M2/evidence/local_M1/regression.exe
++ echo 0
++ test 0 = 0
++ for case in regression random directed
++ extra=()
++ '[' random = random ']'
++ extra=(-DFSA_RTL_TIMELINE_ONE_TILE=1 -DFSA_RTL_TIMELINE_LENGTH=16 -DFSA_RTL_TIMELINE_PATTERN=0)
++ '[' random = directed ']'
++ g++ -std=c++14 -O0 -Wno-unknown-pragmas -Iinclude -isystem /mnt/d/01_Software/xilinx/Vitis/2024.2/include -pthread -DFSA_LOCAL_MATH_STUBS -DHLS_NO_XIL_FPO_LIB -DFSA_SPLIT_D_PE_DIM=16 -DFSA_SPLIT_D_HEAD_DIM=128 -DFSA_MAX_SEQUENCE_LENGTH=4096 -DFSA_SPLIT_D_DMA_AXI_QKV_DEPTH=131072 -DFSA_SPLIT_D_DMA_AXI_O_DEPTH=262144 -DFSA_RTL_TIMELINE_ONE_TILE=1 -DFSA_RTL_TIMELINE_LENGTH=16 -DFSA_RTL_TIMELINE_PATTERN=0 tests/stream/test_fsa_stream_split_d.cpp /mnt/d/workspace/hls/aftermid/2026-12-21_M1M2/evidence/local_M1/objs/accumulator.cpp.o /mnt/d/workspace/hls/aftermid/2026-12-21_M1M2/evidence/local_M1/objs/arithmetic.cpp.o /mnt/d/workspace/hls/aftermid/2026-12-21_M1M2/evidence/local_M1/objs/dma.cpp.o /mnt/d/workspace/hls/aftermid/2026-12-21_M1M2/evidence/local_M1/objs/fp32_raw_fma.cpp.o /mnt/d/workspace/hls/aftermid/2026-12-21_M1M2/evidence/local_M1/objs/fsa_stream_split_d.cpp.o /mnt/d/workspace/hls/aftermid/2026-12-21_M1M2/evidence/local_M1/objs/local_math_stubs.cpp.o /mnt/d/workspace/hls/aftermid/2026-12-21_M1M2/evidence/local_M1/objs/pe_raw_fma.cpp.o /mnt/d/workspace/hls/aftermid/2026-12-21_M1M2/evidence/local_M1/objs/split_d_compute.cpp.o /mnt/d/workspace/hls/aftermid/2026-12-21_M1M2/evidence/local_M1/objs/split_d_controller.cpp.o /mnt/d/workspace/hls/aftermid/2026-12-21_M1M2/evidence/local_M1/objs/split_d_dma.cpp.o -o /mnt/d/workspace/hls/aftermid/2026-12-21_M1M2/evidence/local_M1/random.exe
++ rc=0
++ /mnt/d/workspace/hls/aftermid/2026-12-21_M1M2/evidence/local_M1/random.exe
++ echo 0
++ test 0 = 0
++ for case in regression random directed
++ extra=()
++ '[' directed = random ']'
++ '[' directed = directed ']'
++ extra=(-DFSA_RTL_TIMELINE_ONE_TILE=1 -DFSA_RTL_TIMELINE_LENGTH=17 -DFSA_RTL_TIMELINE_PATTERN=1)
++ g++ -std=c++14 -O0 -Wno-unknown-pragmas -Iinclude -isystem /mnt/d/01_Software/xilinx/Vitis/2024.2/include -pthread -DFSA_LOCAL_MATH_STUBS -DHLS_NO_XIL_FPO_LIB -DFSA_SPLIT_D_PE_DIM=16 -DFSA_SPLIT_D_HEAD_DIM=128 -DFSA_MAX_SEQUENCE_LENGTH=4096 -DFSA_SPLIT_D_DMA_AXI_QKV_DEPTH=131072 -DFSA_SPLIT_D_DMA_AXI_O_DEPTH=262144 -DFSA_RTL_TIMELINE_ONE_TILE=1 -DFSA_RTL_TIMELINE_LENGTH=17 -DFSA_RTL_TIMELINE_PATTERN=1 tests/stream/test_fsa_stream_split_d.cpp /mnt/d/workspace/hls/aftermid/2026-12-21_M1M2/evidence/local_M1/objs/accumulator.cpp.o /mnt/d/workspace/hls/aftermid/2026-12-21_M1M2/evidence/local_M1/objs/arithmetic.cpp.o /mnt/d/workspace/hls/aftermid/2026-12-21_M1M2/evidence/local_M1/objs/dma.cpp.o /mnt/d/workspace/hls/aftermid/2026-12-21_M1M2/evidence/local_M1/objs/fp32_raw_fma.cpp.o /mnt/d/workspace/hls/aftermid/2026-12-21_M1M2/evidence/local_M1/objs/fsa_stream_split_d.cpp.o /mnt/d/workspace/hls/aftermid/2026-12-21_M1M2/evidence/local_M1/objs/local_math_stubs.cpp.o /mnt/d/workspace/hls/aftermid/2026-12-21_M1M2/evidence/local_M1/objs/pe_raw_fma.cpp.o /mnt/d/workspace/hls/aftermid/2026-12-21_M1M2/evidence/local_M1/objs/split_d_compute.cpp.o /mnt/d/workspace/hls/aftermid/2026-12-21_M1M2/evidence/local_M1/objs/split_d_controller.cpp.o /mnt/d/workspace/hls/aftermid/2026-12-21_M1M2/evidence/local_M1/objs/split_d_dma.cpp.o -o /mnt/d/workspace/hls/aftermid/2026-12-21_M1M2/evidence/local_M1/directed.exe
++ rc=0
++ /mnt/d/workspace/hls/aftermid/2026-12-21_M1M2/evidence/local_M1/directed.exe
++ echo 0
++ test 0 = 0
++ echo 0
++ date -Is

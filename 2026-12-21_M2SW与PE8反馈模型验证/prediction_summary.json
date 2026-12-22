@@ -1,0 +1,94 @@
+[
+  {
+    "category": "historical",
+    "model": "B0",
+    "n_designs": 2,
+    "metrics": {
+      "F_abs_error": {
+        "mean": 0,
+        "max": 0
+      },
+      "II_abs_error": {
+        "mean": 0,
+        "max": 0
+      },
+      "PV_abs_error": {
+        "mean": 0,
+        "max": 0
+      },
+      "PV_relative_error_pct": {
+        "mean": 0.0,
+        "max": 0.0
+      }
+    }
+  },
+  {
+    "category": "historical",
+    "model": "B1",
+    "n_designs": 2,
+    "metrics": {
+      "F_abs_error": {
+        "mean": 0,
+        "max": 0
+      },
+      "II_abs_error": {
+        "mean": 0,
+        "max": 0
+      },
+      "PV_abs_error": {
+        "mean": 0,
+        "max": 0
+      },
+      "PV_relative_error_pct": {
+        "mean": 0.0,
+        "max": 0.0
+      }
+    }
+  },
+  {
+    "category": "held-out",
+    "model": "B0",
+    "n_designs": 2,
+    "metrics": {
+      "F_abs_error": {
+        "mean": 6,
+        "max": 6
+      },
+      "II_abs_error": {
+        "mean": 4.5,
+        "max": 6
+      },
+      "PV_abs_error": {
+        "mean": 1153.5,
+        "max": 1536
+      },
+      "PV_relative_error_pct": {
+        "mean": 59.96495767654912,
+        "max": 59.976571651698556
+      }
+    }
+  },
+  {
+    "category": "held-out",
+    "model": "B1",
+    "n_designs": 2,
+    "metrics": {
+      "F_abs_error": {
+        "mean": 6,
+        "max": 6
+      },
+      "II_abs_error": {
+        "mean": 5.5,
+        "max": 6
+      },
+      "PV_abs_error": {
+        "mean": 1408.5,
+        "max": 1536
+      },
+      "PV_relative_error_pct": {
+        "mean": 79.79388458168131,
+        "max": 99.61119751166407
+      }
+    }
+  }
+]

@@ -1,0 +1,13 @@
+﻿id,PE_DIM,HEAD_DIM,I_target,K,W,G,padded_groups,N_steps,valid_PE_calls,feature_updates,active_row_fraction,useful_row_fraction_per_control_step,F_assumed,II_lower_if_assumptions_hold,II_hypothesis,C_hypothesis_HLS,PV_cycles_hypothesis_HLS,status
+H3,16,128,5,2,8,16,0,384,368,128,0.347826,0.333333,10,5,5,11,1926,historical
+H4-A,16,128,2,2,8,16,0,384,368,128,0.347826,0.333333,6,3,4,8,1540,conditional_prediction
+H4-B,16,128,2,3,8,16,2,432,368,128,0.347826,0.296296,6,2,2,10,872,conditional_prediction
+H4-C,16,128,2,4,8,16,0,384,368,128,0.347826,0.333333,6,2,2,8,774,conditional_prediction
+H4-D,16,128,1,4,8,16,0,384,368,128,0.347826,0.333333,,,,,,exploratory
+H5-A,16,128,5,2,16,8,0,256,248,128,0.516129,0.5,10,5,5,11,1286,conditional_prediction
+H5-B,16,128,5,2,32,4,0,192,188,128,0.680851,0.666667,10,5,5,11,966,conditional_prediction
+H5-C,16,128,5,2,64,2,0,160,158,128,0.810127,0.8,10,5,5,11,806,conditional_prediction
+H5-D,16,128,2,4,16,8,0,256,248,128,0.516129,0.5,6,2,2,8,518,conditional_prediction
+H5-E,16,128,2,4,32,4,0,192,188,128,0.680851,0.666667,6,2,2,8,390,conditional_prediction
+H5-F,16,128,2,2,32,4,0,192,188,128,0.680851,0.666667,6,3,4,8,772,conditional_prediction
+H5-G,16,128,2,2,64,2,0,160,158,128,0.810127,0.8,6,3,4,8,644,conditional_prediction

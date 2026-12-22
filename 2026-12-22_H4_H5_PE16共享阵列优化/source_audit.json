@@ -1,0 +1,163 @@
+{
+  "i5_k2_w8": {
+    "id": "H3",
+    "I": 5,
+    "K": 2,
+    "W": 8,
+    "source_changes": [
+      "include/fsa/stream/split_d/split_d_internal.hpp"
+    ],
+    "controller_sha": "a39316e775f02a270e8538bdd2309f0f56b186e034a91b0d90cd6cd8fea343d9",
+    "header_sha": "6eac0fba00e61dd65ad322028500aa2460e3a01a32570971c74b09ee137908fa",
+    "test_sha": "de9dfab86328326717c38372f1df4ae294db40119929157068efd6569eb7ab1e",
+    "base": "verified H3 direct; verified PE8 K3/K4 controller where applicable"
+  },
+  "i2_k2_w8": {
+    "id": "H4-A",
+    "I": 2,
+    "K": 2,
+    "W": 8,
+    "source_changes": [
+      "include/fsa/stream/split_d/split_d_internal.hpp"
+    ],
+    "controller_sha": "a39316e775f02a270e8538bdd2309f0f56b186e034a91b0d90cd6cd8fea343d9",
+    "header_sha": "6eac0fba00e61dd65ad322028500aa2460e3a01a32570971c74b09ee137908fa",
+    "test_sha": "de9dfab86328326717c38372f1df4ae294db40119929157068efd6569eb7ab1e",
+    "base": "verified H3 direct; verified PE8 K3/K4 controller where applicable"
+  },
+  "i2_k3_w8": {
+    "id": "H4-B",
+    "I": 2,
+    "K": 3,
+    "W": 8,
+    "source_changes": [
+      "include/fsa/stream/split_d/split_d_internal.hpp",
+      "src/stream/split_d/split_d_controller.cpp"
+    ],
+    "controller_sha": "0c7d2efd39c650233637ff8cfe8cb57b935798cabf33a4ca5a9edc8c1135d666",
+    "header_sha": "6eac0fba00e61dd65ad322028500aa2460e3a01a32570971c74b09ee137908fa",
+    "test_sha": "de9dfab86328326717c38372f1df4ae294db40119929157068efd6569eb7ab1e",
+    "base": "verified H3 direct; verified PE8 K3/K4 controller where applicable"
+  },
+  "i2_k4_w8": {
+    "id": "H4-C",
+    "I": 2,
+    "K": 4,
+    "W": 8,
+    "source_changes": [
+      "include/fsa/stream/split_d/split_d_internal.hpp",
+      "src/stream/split_d/split_d_controller.cpp"
+    ],
+    "controller_sha": "e54b3bfb460adf2935d58ca8029e75a4f43315ea539033c34e67db5a6a98597b",
+    "header_sha": "6eac0fba00e61dd65ad322028500aa2460e3a01a32570971c74b09ee137908fa",
+    "test_sha": "de9dfab86328326717c38372f1df4ae294db40119929157068efd6569eb7ab1e",
+    "base": "verified H3 direct; verified PE8 K3/K4 controller where applicable"
+  },
+  "i1_k4_w8": {
+    "id": "H4-D",
+    "I": 1,
+    "K": 4,
+    "W": 8,
+    "source_changes": [
+      "include/fsa/stream/split_d/split_d_internal.hpp",
+      "src/stream/split_d/split_d_controller.cpp"
+    ],
+    "controller_sha": "e54b3bfb460adf2935d58ca8029e75a4f43315ea539033c34e67db5a6a98597b",
+    "header_sha": "6eac0fba00e61dd65ad322028500aa2460e3a01a32570971c74b09ee137908fa",
+    "test_sha": "de9dfab86328326717c38372f1df4ae294db40119929157068efd6569eb7ab1e",
+    "base": "verified H3 direct; verified PE8 K3/K4 controller where applicable"
+  },
+  "i5_k2_w16": {
+    "id": "H5-A",
+    "I": 5,
+    "K": 2,
+    "W": 16,
+    "source_changes": [
+      "include/fsa/stream/split_d/split_d_internal.hpp"
+    ],
+    "controller_sha": "a39316e775f02a270e8538bdd2309f0f56b186e034a91b0d90cd6cd8fea343d9",
+    "header_sha": "6eac0fba00e61dd65ad322028500aa2460e3a01a32570971c74b09ee137908fa",
+    "test_sha": "de9dfab86328326717c38372f1df4ae294db40119929157068efd6569eb7ab1e",
+    "base": "verified H3 direct; verified PE8 K3/K4 controller where applicable"
+  },
+  "i5_k2_w32": {
+    "id": "H5-B",
+    "I": 5,
+    "K": 2,
+    "W": 32,
+    "source_changes": [
+      "include/fsa/stream/split_d/split_d_internal.hpp"
+    ],
+    "controller_sha": "a39316e775f02a270e8538bdd2309f0f56b186e034a91b0d90cd6cd8fea343d9",
+    "header_sha": "6eac0fba00e61dd65ad322028500aa2460e3a01a32570971c74b09ee137908fa",
+    "test_sha": "de9dfab86328326717c38372f1df4ae294db40119929157068efd6569eb7ab1e",
+    "base": "verified H3 direct; verified PE8 K3/K4 controller where applicable"
+  },
+  "i5_k2_w64": {
+    "id": "H5-C",
+    "I": 5,
+    "K": 2,
+    "W": 64,
+    "source_changes": [
+      "include/fsa/stream/split_d/split_d_internal.hpp"
+    ],
+    "controller_sha": "a39316e775f02a270e8538bdd2309f0f56b186e034a91b0d90cd6cd8fea343d9",
+    "header_sha": "6eac0fba00e61dd65ad322028500aa2460e3a01a32570971c74b09ee137908fa",
+    "test_sha": "de9dfab86328326717c38372f1df4ae294db40119929157068efd6569eb7ab1e",
+    "base": "verified H3 direct; verified PE8 K3/K4 controller where applicable"
+  },
+  "i2_k4_w16": {
+    "id": "H5-D",
+    "I": 2,
+    "K": 4,
+    "W": 16,
+    "source_changes": [
+      "include/fsa/stream/split_d/split_d_internal.hpp",
+      "src/stream/split_d/split_d_controller.cpp"
+    ],
+    "controller_sha": "e54b3bfb460adf2935d58ca8029e75a4f43315ea539033c34e67db5a6a98597b",
+    "header_sha": "6eac0fba00e61dd65ad322028500aa2460e3a01a32570971c74b09ee137908fa",
+    "test_sha": "de9dfab86328326717c38372f1df4ae294db40119929157068efd6569eb7ab1e",
+    "base": "verified H3 direct; verified PE8 K3/K4 controller where applicable"
+  },
+  "i2_k4_w32": {
+    "id": "H5-E",
+    "I": 2,
+    "K": 4,
+    "W": 32,
+    "source_changes": [
+      "include/fsa/stream/split_d/split_d_internal.hpp",
+      "src/stream/split_d/split_d_controller.cpp"
+    ],
+    "controller_sha": "e54b3bfb460adf2935d58ca8029e75a4f43315ea539033c34e67db5a6a98597b",
+    "header_sha": "6eac0fba00e61dd65ad322028500aa2460e3a01a32570971c74b09ee137908fa",
+    "test_sha": "de9dfab86328326717c38372f1df4ae294db40119929157068efd6569eb7ab1e",
+    "base": "verified H3 direct; verified PE8 K3/K4 controller where applicable"
+  },
+  "i2_k2_w32": {
+    "id": "H5-F",
+    "I": 2,
+    "K": 2,
+    "W": 32,
+    "source_changes": [
+      "include/fsa/stream/split_d/split_d_internal.hpp"
+    ],
+    "controller_sha": "a39316e775f02a270e8538bdd2309f0f56b186e034a91b0d90cd6cd8fea343d9",
+    "header_sha": "6eac0fba00e61dd65ad322028500aa2460e3a01a32570971c74b09ee137908fa",
+    "test_sha": "de9dfab86328326717c38372f1df4ae294db40119929157068efd6569eb7ab1e",
+    "base": "verified H3 direct; verified PE8 K3/K4 controller where applicable"
+  },
+  "i2_k2_w64": {
+    "id": "H5-G",
+    "I": 2,
+    "K": 2,
+    "W": 64,
+    "source_changes": [
+      "include/fsa/stream/split_d/split_d_internal.hpp"
+    ],
+    "controller_sha": "a39316e775f02a270e8538bdd2309f0f56b186e034a91b0d90cd6cd8fea343d9",
+    "header_sha": "6eac0fba00e61dd65ad322028500aa2460e3a01a32570971c74b09ee137908fa",
+    "test_sha": "de9dfab86328326717c38372f1df4ae294db40119929157068efd6569eb7ab1e",
+    "base": "verified H3 direct; verified PE8 K3/K4 controller where applicable"
+  }
+}

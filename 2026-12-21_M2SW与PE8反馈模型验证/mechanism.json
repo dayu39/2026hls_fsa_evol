@@ -1,0 +1,2126 @@
+[
+  {
+    "version": "H1",
+    "PE_DIM": 16,
+    "worker": 0,
+    "ports": 120,
+    "operation_types": {
+      "local store": 120
+    },
+    "port_distribution": {
+      "('unknown', '1', '1', '13')": 120
+    },
+    "register_bound": 120,
+    "default_case_counts": {},
+    "switch_examples": [],
+    "named_violations": []
+  },
+  {
+    "version": "H1",
+    "PE_DIM": 16,
+    "worker": 1,
+    "ports": 120,
+    "operation_types": {
+      "local store": 120
+    },
+    "port_distribution": {
+      "('unknown', '1', '1', '13')": 120
+    },
+    "register_bound": 120,
+    "default_case_counts": {},
+    "switch_examples": [],
+    "named_violations": []
+  },
+  {
+    "version": "H1_PE8",
+    "PE_DIM": 8,
+    "worker": 0,
+    "ports": 28,
+    "operation_types": {
+      "local store": 28
+    },
+    "port_distribution": {
+      "('unknown', '1', '1', '13')": 28
+    },
+    "register_bound": 28,
+    "default_case_counts": {},
+    "switch_examples": [],
+    "named_violations": []
+  },
+  {
+    "version": "H1_PE8",
+    "PE_DIM": 8,
+    "worker": 1,
+    "ports": 28,
+    "operation_types": {
+      "local store": 28
+    },
+    "port_distribution": {
+      "('unknown', '1', '1', '13')": 28
+    },
+    "register_bound": 28,
+    "default_case_counts": {},
+    "switch_examples": [],
+    "named_violations": []
+  },
+  {
+    "version": "H3_PE8",
+    "PE_DIM": 8,
+    "worker": 0,
+    "ports": 56,
+    "operation_types": {
+      "local store": 56
+    },
+    "port_distribution": {
+      "('unknown', '1', '1', '13')": 56
+    },
+    "register_bound": 56,
+    "default_case_counts": {},
+    "switch_examples": [],
+    "named_violations": []
+  },
+  {
+    "version": "H3_PE8",
+    "PE_DIM": 8,
+    "worker": 1,
+    "ports": 56,
+    "operation_types": {
+      "local store": 56
+    },
+    "port_distribution": {
+      "('unknown', '1', '1', '13')": 56
+    },
+    "register_bound": 56,
+    "default_case_counts": {},
+    "switch_examples": [],
+    "named_violations": []
+  },
+  {
+    "version": "M1",
+    "PE_DIM": 16,
+    "worker": 0,
+    "ports": 64,
+    "operation_types": {
+      "wire write": 960
+    },
+    "port_distribution": {
+      "('0', '15', '3', '15')": 8,
+      "('1', '15', '3', '15')": 8,
+      "('2', '15', '3', '15')": 8,
+      "('3', '15', '3', '15')": 8,
+      "('4', '15', '3', '15')": 8,
+      "('5', '15', '3', '15')": 8,
+      "('6', '15', '3', '15')": 8,
+      "('7', '15', '15', '27')": 8
+    },
+    "register_bound": 64,
+    "default_case_counts": {
+      "7": 15
+    },
+    "switch_examples": [
+      {
+        "line": 9555,
+        "source_line": "432",
+        "default_case": "7",
+        "explicit_cases": [
+          "0",
+          "1",
+          "2",
+          "3",
+          "4",
+          "5",
+          "6"
+        ],
+        "text": "VITIS_LOOP_429_39:0 %switch_ln432 = switch i3 %trunc_ln374_5, void %arrayidx72916.7934.case.7, i3 0, void %arrayidx72916.7934.case.0, i3 1, void %arrayidx72916.7934.case.1, i3 2, void %arrayidx72916.7934.case.2, i3 3, void %arrayidx72916.7934.case.3, i3 4, void %arrayidx72916.7934.case.4, i3 5, void %arrayidx72916.7934.case.5, i3 6, void %arrayidx72916.7934.case.6"
+      },
+      {
+        "line": 9590,
+        "source_line": "432",
+        "default_case": "7",
+        "explicit_cases": [
+          "0",
+          "1",
+          "2",
+          "3",
+          "4",
+          "5",
+          "6"
+        ],
+        "text": "VITIS_LOOP_429_39.1:0 %switch_ln432 = switch i4 %trunc_ln374, void %arrayidx72916.1.7.case.7, i4 1, void %arrayidx72916.1.7.case.0, i4 2, void %arrayidx72916.1.7.case.1, i4 3, void %arrayidx72916.1.7.case.2, i4 4, void %arrayidx72916.1.7.case.3, i4 5, void %arrayidx72916.1.7.case.4, i4 6, void %arrayidx72916.1.7.case.5, i4 7, void %arrayidx72916.1.7.case.6"
+      },
+      {
+        "line": 9625,
+        "source_line": "432",
+        "default_case": "7",
+        "explicit_cases": [
+          "0",
+          "1",
+          "2",
+          "3",
+          "4",
+          "5",
+          "6"
+        ],
+        "text": "VITIS_LOOP_429_39.2:0 %switch_ln432 = switch i4 %trunc_ln374, void %arrayidx72916.2.7.case.7, i4 2, void %arrayidx72916.2.7.case.0, i4 3, void %arrayidx72916.2.7.case.1, i4 4, void %arrayidx72916.2.7.case.2, i4 5, void %arrayidx72916.2.7.case.3, i4 6, void %arrayidx72916.2.7.case.4, i4 7, void %arrayidx72916.2.7.case.5, i4 8, void %arrayidx72916.2.7.case.6"
+      }
+    ],
+    "named_violations": [
+      {
+        "port": "pv_partial_sum_239",
+        "mux": "7",
+        "context": "7",
+        "states": "13 14 15 16 17 18 19 20 21 22 23 24 25 26 27",
+        "rejected": "12 19 23"
+      }
+    ],
+    "example_port": {
+      "version": "M1",
+      "PE_DIM": "16",
+      "worker": "0",
+      "bank_if_identifiable": "0",
+      "port": "pv_partial_sum_239",
+      "logical_context_if_identifiable": "7",
+      "rtl_mux_input": "7",
+      "rtl_mux_width": "8",
+      "read_state": "4",
+      "first_write_state": "13",
+      "last_write_state": "27",
+      "write_operation_count": "15",
+      "unique_write_state_count": "15",
+      "write_states": "13 14 15 16 17 18 19 20 21 22 23 24 25 26 27",
+      "feedback_state_span": "24",
+      "raw_violation": "YES",
+      "rejected_II": "12 19 23",
+      "distance": "1",
+      "offset": "1",
+      "warning_lines": "3971 3973 3975",
+      "source_file": "src/stream/split_d/split_d_controller.cpp",
+      "source_line": "432",
+      "register_binding": "fsa_stream_split_d_runQueryBlock_0_Outline_VITIS_LOOP_117_5.v:pv_partial_sum_239_fu_3118",
+      "rtl_output_assignments": "16",
+      "schedule_file": "history/PE16/raw/M1/schedule/runQueryBlock_0_Pipeline_VITIS_LOOP_373_33.sched.adb.xml",
+      "rtl_file": "history/PE16/raw/M1/syn/verilog/fsa_stream_split_d_runQueryBlock_0_Pipeline_VITIS_LOOP_373_33.v"
+    },
+    "example_first_last_writes": [
+      {
+        "version": "M1",
+        "PE_DIM": "16",
+        "worker": "0",
+        "port": "pv_partial_sum_239",
+        "source_mux_context": "unknown",
+        "state": "13",
+        "op_id": "1372",
+        "bank": "unknown",
+        "case": "7",
+        "source_line": "432",
+        "xml_line": "22829",
+        "operation": "arrayidx72916.7934.case.7:0 %write_ln432 = write void @_ssdm_op_Write.ap_auto.floatP0A, i32 %pv_partial_sum_239, i32 %pe_result_out_accType",
+        "conditions": "icmp_ln374=0; icmp_ln406=1; and_ln412=1; trunc_ln374_5=-1"
+      },
+      {
+        "version": "M1",
+        "PE_DIM": "16",
+        "worker": "0",
+        "port": "pv_partial_sum_239",
+        "source_mux_context": "unknown",
+        "state": "27",
+        "op_id": "2459",
+        "bank": "unknown",
+        "case": "7",
+        "source_line": "432",
+        "xml_line": "44254",
+        "operation": "arrayidx72916.14.7.case.7:0 %write_ln432 = write void @_ssdm_op_Write.ap_auto.floatP0A, i32 %pv_partial_sum_239, i32 %pe_result_out_accType_866",
+        "conditions": "icmp_ln406=1; trunc_ln374_8=!14; trunc_ln374_8=!15; trunc_ln374_8=!16; trunc_ln374_8=!17; trunc_ln374_8=!18; trunc_ln374_8=!19; and_ln412_29=1; trunc_ln374_8=!20"
+      }
+    ],
+    "RTL_write_examples": [
+      [
+        14419,
+        "    if (((1'b0 == ap_block_pp0_stage2_01001) & (ap_enable_reg_pp0_iter1 == 1'b1) & (ap_predicate_pred4127_state27 == 1'b1) & (1'b1 == ap_CS_fsm_pp0_stage2))) begin",
+        "        pv_partial_sum_239_o = pe_result_out_accType_866_reg_16574;"
+      ],
+      [
+        14421,
+        "    end else if (((1'b0 == ap_block_pp0_stage1_01001) & (ap_enable_reg_pp0_iter1 == 1'b1) & (ap_predicate_pred4111_state26 == 1'b1) & (1'b1 == ap_CS_fsm_pp0_stage1))) begin",
+        "        pv_partial_sum_239_o = pe_result_out_accType_858_reg_16478;"
+      ],
+      [
+        14423,
+        "    end else if (((1'b0 == ap_block_pp0_stage0_01001) & (ap_enable_reg_pp0_iter1 == 1'b1) & (ap_predicate_pred4091_state25 == 1'b1) & (1'b1 == ap_CS_fsm_pp0_stage0))) begin",
+        "        pv_partial_sum_239_o = pe_result_out_accType_850_reg_16382;"
+      ],
+      [
+        14425,
+        "    end else if (((ap_enable_reg_pp0_iter0_reg == 1'b1) & (1'b0 == ap_block_pp0_stage23_01001) & (ap_predicate_pred4071_state24 == 1'b1) & (1'b1 == ap_CS_fsm_pp0_stage23))) begin",
+        "        pv_partial_sum_239_o = pe_result_out_accType_842_reg_16286;"
+      ],
+      [
+        14427,
+        "    end else if (((ap_enable_reg_pp0_iter0_reg == 1'b1) & (1'b0 == ap_block_pp0_stage22_01001) & (ap_predicate_pred4051_state23 == 1'b1) & (1'b1 == ap_CS_fsm_pp0_stage22))) begin",
+        "        pv_partial_sum_239_o = pe_result_out_accType_834_reg_16190;"
+      ],
+      [
+        14429,
+        "    end else if (((ap_enable_reg_pp0_iter0_reg == 1'b1) & (1'b0 == ap_block_pp0_stage21_01001) & (ap_predicate_pred4026_state22 == 1'b1) & (1'b1 == ap_CS_fsm_pp0_stage21))) begin",
+        "        pv_partial_sum_239_o = pe_result_out_accType_826_reg_16094;"
+      ],
+      [
+        14431,
+        "    end else if (((ap_enable_reg_pp0_iter0_reg == 1'b1) & (1'b0 == ap_block_pp0_stage20_01001) & (ap_predicate_pred3996_state21 == 1'b1) & (1'b1 == ap_CS_fsm_pp0_stage20))) begin",
+        "        pv_partial_sum_239_o = pe_result_out_accType_818_reg_15998;"
+      ],
+      [
+        14433,
+        "    end else if (((ap_enable_reg_pp0_iter0_reg == 1'b1) & (1'b0 == ap_block_pp0_stage19_01001) & (ap_predicate_pred3970_state20 == 1'b1) & (1'b1 == ap_CS_fsm_pp0_stage19))) begin",
+        "        pv_partial_sum_239_o = pe_result_out_accType_810_reg_15902;"
+      ],
+      [
+        14435,
+        "    end else if (((ap_enable_reg_pp0_iter0_reg == 1'b1) & (1'b0 == ap_block_pp0_stage18_01001) & (ap_predicate_pred3944_state19 == 1'b1) & (1'b1 == ap_CS_fsm_pp0_stage18))) begin",
+        "        pv_partial_sum_239_o = pe_result_out_accType_802_reg_15806;"
+      ],
+      [
+        14437,
+        "    end else if (((ap_enable_reg_pp0_iter0_reg == 1'b1) & (1'b0 == ap_block_pp0_stage17_01001) & (ap_predicate_pred3918_state18 == 1'b1) & (1'b1 == ap_CS_fsm_pp0_stage17))) begin",
+        "        pv_partial_sum_239_o = pe_result_out_accType_794_reg_15710;"
+      ],
+      [
+        14439,
+        "    end else if (((ap_enable_reg_pp0_iter0_reg == 1'b1) & (1'b0 == ap_block_pp0_stage16_01001) & (ap_predicate_pred3892_state17 == 1'b1) & (1'b1 == ap_CS_fsm_pp0_stage16))) begin",
+        "        pv_partial_sum_239_o = pe_result_out_accType_786_reg_15614;"
+      ],
+      [
+        14441,
+        "    end else if (((ap_enable_reg_pp0_iter0_reg == 1'b1) & (1'b0 == ap_block_pp0_stage15_01001) & (ap_predicate_pred3869_state16 == 1'b1) & (1'b1 == ap_CS_fsm_pp0_stage15))) begin",
+        "        pv_partial_sum_239_o = pe_result_out_accType_778_reg_15518;"
+      ],
+      [
+        14443,
+        "    end else if (((ap_enable_reg_pp0_iter0_reg == 1'b1) & (1'b0 == ap_block_pp0_stage14_01001) & (ap_predicate_pred3847_state15 == 1'b1) & (1'b1 == ap_CS_fsm_pp0_stage14))) begin",
+        "        pv_partial_sum_239_o = pe_result_out_accType_770_reg_15422;"
+      ],
+      [
+        14445,
+        "    end else if (((ap_enable_reg_pp0_iter0_reg == 1'b1) & (1'b0 == ap_block_pp0_stage13_01001) & (ap_predicate_pred3835_state14 == 1'b1) & (1'b1 == ap_CS_fsm_pp0_stage13))) begin",
+        "        pv_partial_sum_239_o = pe_result_out_accType_762_reg_15326;"
+      ],
+      [
+        14447,
+        "    end else if (((ap_enable_reg_pp0_iter0_reg == 1'b1) & (1'b0 == ap_block_pp0_stage12_01001) & (ap_predicate_pred3818_state13 == 1'b1) & (1'b1 == ap_CS_fsm_pp0_stage12))) begin",
+        "        pv_partial_sum_239_o = grp_runPeArray_fu_5482_p_dout0_0;"
+      ],
+      [
+        14449,
+        "    end else begin",
+        "        pv_partial_sum_239_o = pv_partial_sum_239_i;"
+      ]
+    ]
+  },
+  {
+    "version": "M1",
+    "PE_DIM": 16,
+    "worker": 1,
+    "ports": 64,
+    "operation_types": {
+      "wire write": 960
+    },
+    "port_distribution": {
+      "('0', '15', '3', '15')": 8,
+      "('1', '15', '3', '15')": 8,
+      "('2', '15', '3', '15')": 8,
+      "('3', '15', '3', '15')": 8,
+      "('4', '15', '3', '15')": 8,
+      "('5', '15', '3', '15')": 8,
+      "('6', '15', '3', '15')": 8,
+      "('7', '15', '15', '27')": 8
+    },
+    "register_bound": 64,
+    "default_case_counts": {
+      "7": 15
+    },
+    "switch_examples": [
+      {
+        "line": 9555,
+        "source_line": "432",
+        "default_case": "7",
+        "explicit_cases": [
+          "0",
+          "1",
+          "2",
+          "3",
+          "4",
+          "5",
+          "6"
+        ],
+        "text": "VITIS_LOOP_429_39:0 %switch_ln432 = switch i3 %trunc_ln374_1, void %arrayidx72916.7941.case.7, i3 0, void %arrayidx72916.7941.case.0, i3 1, void %arrayidx72916.7941.case.1, i3 2, void %arrayidx72916.7941.case.2, i3 3, void %arrayidx72916.7941.case.3, i3 4, void %arrayidx72916.7941.case.4, i3 5, void %arrayidx72916.7941.case.5, i3 6, void %arrayidx72916.7941.case.6"
+      },
+      {
+        "line": 9590,
+        "source_line": "432",
+        "default_case": "7",
+        "explicit_cases": [
+          "0",
+          "1",
+          "2",
+          "3",
+          "4",
+          "5",
+          "6"
+        ],
+        "text": "VITIS_LOOP_429_39.1:0 %switch_ln432 = switch i4 %trunc_ln374, void %arrayidx72916.1.7.case.7, i4 1, void %arrayidx72916.1.7.case.0, i4 2, void %arrayidx72916.1.7.case.1, i4 3, void %arrayidx72916.1.7.case.2, i4 4, void %arrayidx72916.1.7.case.3, i4 5, void %arrayidx72916.1.7.case.4, i4 6, void %arrayidx72916.1.7.case.5, i4 7, void %arrayidx72916.1.7.case.6"
+      },
+      {
+        "line": 9625,
+        "source_line": "432",
+        "default_case": "7",
+        "explicit_cases": [
+          "0",
+          "1",
+          "2",
+          "3",
+          "4",
+          "5",
+          "6"
+        ],
+        "text": "VITIS_LOOP_429_39.2:0 %switch_ln432 = switch i4 %trunc_ln374, void %arrayidx72916.2.7.case.7, i4 2, void %arrayidx72916.2.7.case.0, i4 3, void %arrayidx72916.2.7.case.1, i4 4, void %arrayidx72916.2.7.case.2, i4 5, void %arrayidx72916.2.7.case.3, i4 6, void %arrayidx72916.2.7.case.4, i4 7, void %arrayidx72916.2.7.case.5, i4 8, void %arrayidx72916.2.7.case.6"
+      }
+    ],
+    "named_violations": [
+      {
+        "port": "pv_partial_sum_56",
+        "mux": "7",
+        "context": "7",
+        "states": "13 14 15 16 17 18 19 20 21 22 23 24 25 26 27",
+        "rejected": "12 19 23"
+      }
+    ],
+    "example_port": {
+      "version": "M1",
+      "PE_DIM": "16",
+      "worker": "1",
+      "bank_if_identifiable": "0",
+      "port": "pv_partial_sum_56",
+      "logical_context_if_identifiable": "7",
+      "rtl_mux_input": "7",
+      "rtl_mux_width": "8",
+      "read_state": "4",
+      "first_write_state": "13",
+      "last_write_state": "27",
+      "write_operation_count": "15",
+      "unique_write_state_count": "15",
+      "write_states": "13 14 15 16 17 18 19 20 21 22 23 24 25 26 27",
+      "feedback_state_span": "24",
+      "raw_violation": "YES",
+      "rejected_II": "12 19 23",
+      "distance": "1",
+      "offset": "1",
+      "warning_lines": "4559 4561 4563",
+      "source_file": "src/stream/split_d/split_d_controller.cpp",
+      "source_line": "432",
+      "register_binding": "fsa_stream_split_d_runQueryBlock_1_Outline_VITIS_LOOP_117_5.v:pv_partial_sum_56_fu_3118",
+      "rtl_output_assignments": "16",
+      "schedule_file": "history/PE16/raw/M1/schedule/runQueryBlock_1_Pipeline_VITIS_LOOP_373_33.sched.adb.xml",
+      "rtl_file": "history/PE16/raw/M1/syn/verilog/fsa_stream_split_d_runQueryBlock_1_Pipeline_VITIS_LOOP_373_33.v"
+    },
+    "example_first_last_writes": [
+      {
+        "version": "M1",
+        "PE_DIM": "16",
+        "worker": "1",
+        "port": "pv_partial_sum_56",
+        "source_mux_context": "unknown",
+        "state": "13",
+        "op_id": "1372",
+        "bank": "unknown",
+        "case": "7",
+        "source_line": "432",
+        "xml_line": "22829",
+        "operation": "arrayidx72916.7941.case.7:0 %write_ln432 = write void @_ssdm_op_Write.ap_auto.floatP0A, i32 %pv_partial_sum_56, i32 %pe_result_out_accType",
+        "conditions": "icmp_ln374=0; icmp_ln406=1; and_ln412=1; trunc_ln374_1=-1"
+      },
+      {
+        "version": "M1",
+        "PE_DIM": "16",
+        "worker": "1",
+        "port": "pv_partial_sum_56",
+        "source_mux_context": "unknown",
+        "state": "27",
+        "op_id": "2459",
+        "bank": "unknown",
+        "case": "7",
+        "source_line": "432",
+        "xml_line": "44254",
+        "operation": "arrayidx72916.14.7.case.7:0 %write_ln432 = write void @_ssdm_op_Write.ap_auto.floatP0A, i32 %pv_partial_sum_56, i32 %pe_result_out_accType_239",
+        "conditions": "icmp_ln406=1; trunc_ln374_4=!14; trunc_ln374_4=!15; trunc_ln374_4=!16; trunc_ln374_4=!17; trunc_ln374_4=!18; trunc_ln374_4=!19; and_ln412_14=1; trunc_ln374_4=!20"
+      }
+    ],
+    "RTL_write_examples": [
+      [
+        14169,
+        "    if (((1'b0 == ap_block_pp0_stage2_01001) & (ap_enable_reg_pp0_iter1 == 1'b1) & (ap_predicate_pred4127_state27 == 1'b1) & (1'b1 == ap_CS_fsm_pp0_stage2))) begin",
+        "        pv_partial_sum_56_o = pe_result_out_accType_239_reg_16574;"
+      ],
+      [
+        14171,
+        "    end else if (((1'b0 == ap_block_pp0_stage1_01001) & (ap_enable_reg_pp0_iter1 == 1'b1) & (ap_predicate_pred4111_state26 == 1'b1) & (1'b1 == ap_CS_fsm_pp0_stage1))) begin",
+        "        pv_partial_sum_56_o = pe_result_out_accType_231_reg_16478;"
+      ],
+      [
+        14173,
+        "    end else if (((1'b0 == ap_block_pp0_stage0_01001) & (ap_enable_reg_pp0_iter1 == 1'b1) & (ap_predicate_pred4091_state25 == 1'b1) & (1'b1 == ap_CS_fsm_pp0_stage0))) begin",
+        "        pv_partial_sum_56_o = pe_result_out_accType_223_reg_16382;"
+      ],
+      [
+        14175,
+        "    end else if (((ap_enable_reg_pp0_iter0_reg == 1'b1) & (1'b0 == ap_block_pp0_stage23_01001) & (ap_predicate_pred4071_state24 == 1'b1) & (1'b1 == ap_CS_fsm_pp0_stage23))) begin",
+        "        pv_partial_sum_56_o = pe_result_out_accType_215_reg_16286;"
+      ],
+      [
+        14177,
+        "    end else if (((ap_enable_reg_pp0_iter0_reg == 1'b1) & (1'b0 == ap_block_pp0_stage22_01001) & (ap_predicate_pred4051_state23 == 1'b1) & (1'b1 == ap_CS_fsm_pp0_stage22))) begin",
+        "        pv_partial_sum_56_o = pe_result_out_accType_207_reg_16190;"
+      ],
+      [
+        14179,
+        "    end else if (((ap_enable_reg_pp0_iter0_reg == 1'b1) & (1'b0 == ap_block_pp0_stage21_01001) & (ap_predicate_pred4026_state22 == 1'b1) & (1'b1 == ap_CS_fsm_pp0_stage21))) begin",
+        "        pv_partial_sum_56_o = pe_result_out_accType_199_reg_16094;"
+      ],
+      [
+        14181,
+        "    end else if (((ap_enable_reg_pp0_iter0_reg == 1'b1) & (1'b0 == ap_block_pp0_stage20_01001) & (ap_predicate_pred3996_state21 == 1'b1) & (1'b1 == ap_CS_fsm_pp0_stage20))) begin",
+        "        pv_partial_sum_56_o = pe_result_out_accType_191_reg_15998;"
+      ],
+      [
+        14183,
+        "    end else if (((ap_enable_reg_pp0_iter0_reg == 1'b1) & (1'b0 == ap_block_pp0_stage19_01001) & (ap_predicate_pred3970_state20 == 1'b1) & (1'b1 == ap_CS_fsm_pp0_stage19))) begin",
+        "        pv_partial_sum_56_o = pe_result_out_accType_183_reg_15902;"
+      ],
+      [
+        14185,
+        "    end else if (((ap_enable_reg_pp0_iter0_reg == 1'b1) & (1'b0 == ap_block_pp0_stage18_01001) & (ap_predicate_pred3944_state19 == 1'b1) & (1'b1 == ap_CS_fsm_pp0_stage18))) begin",
+        "        pv_partial_sum_56_o = pe_result_out_accType_175_reg_15806;"
+      ],
+      [
+        14187,
+        "    end else if (((ap_enable_reg_pp0_iter0_reg == 1'b1) & (1'b0 == ap_block_pp0_stage17_01001) & (ap_predicate_pred3918_state18 == 1'b1) & (1'b1 == ap_CS_fsm_pp0_stage17))) begin",
+        "        pv_partial_sum_56_o = pe_result_out_accType_167_reg_15710;"
+      ],
+      [
+        14189,
+        "    end else if (((ap_enable_reg_pp0_iter0_reg == 1'b1) & (1'b0 == ap_block_pp0_stage16_01001) & (ap_predicate_pred3892_state17 == 1'b1) & (1'b1 == ap_CS_fsm_pp0_stage16))) begin",
+        "        pv_partial_sum_56_o = pe_result_out_accType_159_reg_15614;"
+      ],
+      [
+        14191,
+        "    end else if (((ap_enable_reg_pp0_iter0_reg == 1'b1) & (1'b0 == ap_block_pp0_stage15_01001) & (ap_predicate_pred3869_state16 == 1'b1) & (1'b1 == ap_CS_fsm_pp0_stage15))) begin",
+        "        pv_partial_sum_56_o = pe_result_out_accType_151_reg_15518;"
+      ],
+      [
+        14193,
+        "    end else if (((ap_enable_reg_pp0_iter0_reg == 1'b1) & (1'b0 == ap_block_pp0_stage14_01001) & (ap_predicate_pred3847_state15 == 1'b1) & (1'b1 == ap_CS_fsm_pp0_stage14))) begin",
+        "        pv_partial_sum_56_o = pe_result_out_accType_143_reg_15422;"
+      ],
+      [
+        14195,
+        "    end else if (((ap_enable_reg_pp0_iter0_reg == 1'b1) & (1'b0 == ap_block_pp0_stage13_01001) & (ap_predicate_pred3835_state14 == 1'b1) & (1'b1 == ap_CS_fsm_pp0_stage13))) begin",
+        "        pv_partial_sum_56_o = pe_result_out_accType_135_reg_15326;"
+      ],
+      [
+        14197,
+        "    end else if (((ap_enable_reg_pp0_iter0_reg == 1'b1) & (1'b0 == ap_block_pp0_stage12_01001) & (ap_predicate_pred3818_state13 == 1'b1) & (1'b1 == ap_CS_fsm_pp0_stage12))) begin",
+        "        pv_partial_sum_56_o = grp_runPeArray_fu_5482_p_dout0_0;"
+      ],
+      [
+        14199,
+        "    end else begin",
+        "        pv_partial_sum_56_o = pv_partial_sum_56_i;"
+      ]
+    ]
+  },
+  {
+    "version": "M1_PE8",
+    "PE_DIM": 8,
+    "worker": 0,
+    "ports": 32,
+    "operation_types": {
+      "local store": 224
+    },
+    "port_distribution": {
+      "('0', '7', '1', '13')": 4,
+      "('1', '7', '1', '13')": 4,
+      "('2', '7', '1', '13')": 4,
+      "('3', '7', '1', '13')": 4,
+      "('4', '7', '1', '13')": 4,
+      "('5', '7', '1', '13')": 4,
+      "('6', '7', '1', '13')": 4,
+      "('7', '7', '1', '13')": 4
+    },
+    "register_bound": 32,
+    "default_case_counts": {
+      "7": 7
+    },
+    "switch_examples": [
+      {
+        "line": 5507,
+        "source_line": "432",
+        "default_case": "7",
+        "explicit_cases": [
+          "0",
+          "1",
+          "2",
+          "3",
+          "4",
+          "5",
+          "6"
+        ],
+        "text": "VITIS_LOOP_429_39:0 %switch_ln432 = switch i3 %trunc_ln374, void %arrayidx72916.3438.case.7, i3 0, void %arrayidx72916.3438.case.0, i3 1, void %arrayidx72916.3438.case.1, i3 2, void %arrayidx72916.3438.case.2, i3 3, void %arrayidx72916.3438.case.3, i3 4, void %arrayidx72916.3438.case.4, i3 5, void %arrayidx72916.3438.case.5, i3 6, void %arrayidx72916.3438.case.6"
+      },
+      {
+        "line": 5542,
+        "source_line": "432",
+        "default_case": "7",
+        "explicit_cases": [
+          "0",
+          "1",
+          "2",
+          "3",
+          "4",
+          "5",
+          "6"
+        ],
+        "text": "VITIS_LOOP_429_39.1:0 %switch_ln432 = switch i4 %trunc_ln374_6, void %arrayidx72916.1.3.case.7, i4 1, void %arrayidx72916.1.3.case.0, i4 2, void %arrayidx72916.1.3.case.1, i4 3, void %arrayidx72916.1.3.case.2, i4 4, void %arrayidx72916.1.3.case.3, i4 5, void %arrayidx72916.1.3.case.4, i4 6, void %arrayidx72916.1.3.case.5, i4 7, void %arrayidx72916.1.3.case.6"
+      },
+      {
+        "line": 5577,
+        "source_line": "432",
+        "default_case": "7",
+        "explicit_cases": [
+          "0",
+          "1",
+          "2",
+          "3",
+          "4",
+          "5",
+          "6"
+        ],
+        "text": "VITIS_LOOP_429_39.2:0 %switch_ln432 = switch i4 %trunc_ln374_6, void %arrayidx72916.2.3.case.7, i4 2, void %arrayidx72916.2.3.case.0, i4 3, void %arrayidx72916.2.3.case.1, i4 4, void %arrayidx72916.2.3.case.2, i4 5, void %arrayidx72916.2.3.case.3, i4 6, void %arrayidx72916.2.3.case.4, i4 7, void %arrayidx72916.2.3.case.5, i4 8, void %arrayidx72916.2.3.case.6"
+      }
+    ],
+    "named_violations": [],
+    "example_port": {
+      "version": "M1_PE8",
+      "PE_DIM": "8",
+      "worker": "0",
+      "bank_if_identifiable": "0",
+      "port": "pv_partial_sum_87",
+      "logical_context_if_identifiable": "7",
+      "rtl_mux_input": "7",
+      "rtl_mux_width": "8",
+      "read_state": "4",
+      "first_write_state": "13",
+      "last_write_state": "13",
+      "write_operation_count": "7",
+      "unique_write_state_count": "1",
+      "write_states": "13 13 13 13 13 13 13",
+      "feedback_state_span": "10",
+      "raw_violation": "no named warning",
+      "rejected_II": "",
+      "distance": "",
+      "offset": "",
+      "warning_lines": "",
+      "source_file": "src/stream/split_d/split_d_controller.cpp",
+      "source_line": "432",
+      "register_binding": "fsa_stream_split_d_runQueryBlock_0_Pipeline_VITIS_LOOP_373_33.v:pv_partial_sum_87_fu_544",
+      "rtl_output_assignments": "0",
+      "schedule_file": "raw/M1_PE8/schedule/runQueryBlock_0_Pipeline_VITIS_LOOP_373_33.sched.adb.xml",
+      "rtl_file": "raw/M1_PE8/syn/verilog/fsa_stream_split_d_runQueryBlock_0_Pipeline_VITIS_LOOP_373_33.v"
+    },
+    "example_first_last_writes": [
+      {
+        "version": "M1_PE8",
+        "PE_DIM": "8",
+        "worker": "0",
+        "port": "pv_partial_sum_87",
+        "source_mux_context": "unknown",
+        "state": "13",
+        "op_id": "710",
+        "bank": "unknown",
+        "case": "7",
+        "source_line": "432",
+        "xml_line": "11751",
+        "operation": "arrayidx72916.3438.case.7:0 %store_ln432 = store i32 %pe_result_out_accType, i32 %pv_partial_sum_87",
+        "conditions": "icmp_ln406=1; and_ln412=1; trunc_ln374=-1"
+      },
+      {
+        "version": "M1_PE8",
+        "PE_DIM": "8",
+        "worker": "0",
+        "port": "pv_partial_sum_87",
+        "source_mux_context": "unknown",
+        "state": "13",
+        "op_id": "710",
+        "bank": "unknown",
+        "case": "7",
+        "source_line": "432",
+        "xml_line": "11751",
+        "operation": "arrayidx72916.3438.case.7:0 %store_ln432 = store i32 %pe_result_out_accType, i32 %pv_partial_sum_87",
+        "conditions": "icmp_ln406=1; and_ln412=1; trunc_ln374=-1"
+      }
+    ],
+    "RTL_write_examples": [
+      [
+        1638,
+        "#0 pv_partial_sum_86_fu_540 = 32'd0;",
+        "#0 pv_partial_sum_87_fu_544 = 32'd0;"
+      ],
+      [
+        3894,
+        "    if (((1'b0 == ap_block_pp0_stage0_11001) & (1'b1 == ap_CS_fsm_pp0_stage0) & (ap_loop_init == 1'b1))) begin",
+        "        pv_partial_sum_87_fu_544 <= 32'd0;"
+      ],
+      [
+        3896,
+        "    end else if (((1'b0 == ap_block_pp0_stage2_11001) & (ap_enable_reg_pp0_iter1 == 1'b1) & (1'b1 == ap_CS_fsm_pp0_stage2) & (ap_predicate_pred1744_state13 == 1'b1))) begin",
+        "        pv_partial_sum_87_fu_544 <= grp_runPeArray_fu_1624_p_dout0_24;"
+      ],
+      [
+        3898,
+        "    end else if (((1'b0 == ap_block_pp0_stage2_11001) & (ap_enable_reg_pp0_iter1 == 1'b1) & (1'b1 == ap_CS_fsm_pp0_stage2) & (ap_predicate_pred1733_state13 == 1'b1))) begin",
+        "        pv_partial_sum_87_fu_544 <= grp_runPeArray_fu_1624_p_dout0_20;"
+      ],
+      [
+        3900,
+        "    end else if (((1'b0 == ap_block_pp0_stage2_11001) & (ap_enable_reg_pp0_iter1 == 1'b1) & (1'b1 == ap_CS_fsm_pp0_stage2) & (ap_predicate_pred1722_state13 == 1'b1))) begin",
+        "        pv_partial_sum_87_fu_544 <= grp_runPeArray_fu_1624_p_dout0_16;"
+      ],
+      [
+        3902,
+        "    end else if (((1'b0 == ap_block_pp0_stage2_11001) & (ap_enable_reg_pp0_iter1 == 1'b1) & (1'b1 == ap_CS_fsm_pp0_stage2) & (ap_predicate_pred1711_state13 == 1'b1))) begin",
+        "        pv_partial_sum_87_fu_544 <= grp_runPeArray_fu_1624_p_dout0_12;"
+      ],
+      [
+        3904,
+        "    end else if (((1'b0 == ap_block_pp0_stage2_11001) & (ap_enable_reg_pp0_iter1 == 1'b1) & (1'b1 == ap_CS_fsm_pp0_stage2) & (ap_predicate_pred1700_state13 == 1'b1))) begin",
+        "        pv_partial_sum_87_fu_544 <= grp_runPeArray_fu_1624_p_dout0_8;"
+      ],
+      [
+        3906,
+        "    end else if (((1'b0 == ap_block_pp0_stage2_11001) & (ap_enable_reg_pp0_iter1 == 1'b1) & (1'b1 == ap_CS_fsm_pp0_stage2) & (ap_predicate_pred1689_state13 == 1'b1))) begin",
+        "        pv_partial_sum_87_fu_544 <= grp_runPeArray_fu_1624_p_dout0_4;"
+      ],
+      [
+        3908,
+        "    end else if (((1'b0 == ap_block_pp0_stage2_11001) & (ap_enable_reg_pp0_iter1 == 1'b1) & (1'b1 == ap_CS_fsm_pp0_stage2) & (ap_predicate_pred1673_state13 == 1'b1))) begin",
+        "        pv_partial_sum_87_fu_544 <= grp_runPeArray_fu_1624_p_dout0_0;"
+      ]
+    ]
+  },
+  {
+    "version": "M1_PE8",
+    "PE_DIM": 8,
+    "worker": 1,
+    "ports": 32,
+    "operation_types": {
+      "local store": 224
+    },
+    "port_distribution": {
+      "('0', '7', '1', '13')": 4,
+      "('2', '7', '1', '13')": 4,
+      "('3', '7', '1', '13')": 4,
+      "('4', '7', '1', '13')": 4,
+      "('5', '7', '1', '13')": 4,
+      "('6', '7', '1', '13')": 4,
+      "('7', '7', '1', '13')": 4,
+      "('1', '7', '1', '13')": 4
+    },
+    "register_bound": 32,
+    "default_case_counts": {
+      "7": 7
+    },
+    "switch_examples": [
+      {
+        "line": 5507,
+        "source_line": "432",
+        "default_case": "7",
+        "explicit_cases": [
+          "0",
+          "1",
+          "2",
+          "3",
+          "4",
+          "5",
+          "6"
+        ],
+        "text": "VITIS_LOOP_429_39:0 %switch_ln432 = switch i3 %trunc_ln374, void %arrayidx72916.3441.case.7, i3 0, void %arrayidx72916.3441.case.0, i3 1, void %arrayidx72916.3441.case.1, i3 2, void %arrayidx72916.3441.case.2, i3 3, void %arrayidx72916.3441.case.3, i3 4, void %arrayidx72916.3441.case.4, i3 5, void %arrayidx72916.3441.case.5, i3 6, void %arrayidx72916.3441.case.6"
+      },
+      {
+        "line": 5542,
+        "source_line": "432",
+        "default_case": "7",
+        "explicit_cases": [
+          "0",
+          "1",
+          "2",
+          "3",
+          "4",
+          "5",
+          "6"
+        ],
+        "text": "VITIS_LOOP_429_39.1:0 %switch_ln432 = switch i4 %trunc_ln374_3, void %arrayidx72916.1.3.case.7, i4 1, void %arrayidx72916.1.3.case.0, i4 2, void %arrayidx72916.1.3.case.1, i4 3, void %arrayidx72916.1.3.case.2, i4 4, void %arrayidx72916.1.3.case.3, i4 5, void %arrayidx72916.1.3.case.4, i4 6, void %arrayidx72916.1.3.case.5, i4 7, void %arrayidx72916.1.3.case.6"
+      },
+      {
+        "line": 5577,
+        "source_line": "432",
+        "default_case": "7",
+        "explicit_cases": [
+          "0",
+          "1",
+          "2",
+          "3",
+          "4",
+          "5",
+          "6"
+        ],
+        "text": "VITIS_LOOP_429_39.2:0 %switch_ln432 = switch i4 %trunc_ln374_3, void %arrayidx72916.2.3.case.7, i4 2, void %arrayidx72916.2.3.case.0, i4 3, void %arrayidx72916.2.3.case.1, i4 4, void %arrayidx72916.2.3.case.2, i4 5, void %arrayidx72916.2.3.case.3, i4 6, void %arrayidx72916.2.3.case.4, i4 7, void %arrayidx72916.2.3.case.5, i4 8, void %arrayidx72916.2.3.case.6"
+      }
+    ],
+    "named_violations": [],
+    "example_port": {
+      "version": "M1_PE8",
+      "PE_DIM": "8",
+      "worker": "1",
+      "bank_if_identifiable": "0",
+      "port": "pv_partial_sum_28",
+      "logical_context_if_identifiable": "7",
+      "rtl_mux_input": "7",
+      "rtl_mux_width": "8",
+      "read_state": "4",
+      "first_write_state": "13",
+      "last_write_state": "13",
+      "write_operation_count": "7",
+      "unique_write_state_count": "1",
+      "write_states": "13 13 13 13 13 13 13",
+      "feedback_state_span": "10",
+      "raw_violation": "no named warning",
+      "rejected_II": "",
+      "distance": "",
+      "offset": "",
+      "warning_lines": "",
+      "source_file": "src/stream/split_d/split_d_controller.cpp",
+      "source_line": "432",
+      "register_binding": "fsa_stream_split_d_runQueryBlock_1_Pipeline_VITIS_LOOP_373_33.v:pv_partial_sum_28_fu_544",
+      "rtl_output_assignments": "0",
+      "schedule_file": "raw/M1_PE8/schedule/runQueryBlock_1_Pipeline_VITIS_LOOP_373_33.sched.adb.xml",
+      "rtl_file": "raw/M1_PE8/syn/verilog/fsa_stream_split_d_runQueryBlock_1_Pipeline_VITIS_LOOP_373_33.v"
+    },
+    "example_first_last_writes": [
+      {
+        "version": "M1_PE8",
+        "PE_DIM": "8",
+        "worker": "1",
+        "port": "pv_partial_sum_28",
+        "source_mux_context": "unknown",
+        "state": "13",
+        "op_id": "710",
+        "bank": "unknown",
+        "case": "7",
+        "source_line": "432",
+        "xml_line": "11751",
+        "operation": "arrayidx72916.3441.case.7:0 %store_ln432 = store i32 %pe_result_out_accType, i32 %pv_partial_sum_28",
+        "conditions": "icmp_ln406=1; and_ln412=1; trunc_ln374=-1"
+      },
+      {
+        "version": "M1_PE8",
+        "PE_DIM": "8",
+        "worker": "1",
+        "port": "pv_partial_sum_28",
+        "source_mux_context": "unknown",
+        "state": "13",
+        "op_id": "710",
+        "bank": "unknown",
+        "case": "7",
+        "source_line": "432",
+        "xml_line": "11751",
+        "operation": "arrayidx72916.3441.case.7:0 %store_ln432 = store i32 %pe_result_out_accType, i32 %pv_partial_sum_28",
+        "conditions": "icmp_ln406=1; and_ln412=1; trunc_ln374=-1"
+      }
+    ],
+    "RTL_write_examples": [
+      [
+        1638,
+        "#0 pv_partial_sum_27_fu_540 = 32'd0;",
+        "#0 pv_partial_sum_28_fu_544 = 32'd0;"
+      ],
+      [
+        3734,
+        "    if (((1'b0 == ap_block_pp0_stage0_11001) & (1'b1 == ap_CS_fsm_pp0_stage0) & (ap_loop_init == 1'b1))) begin",
+        "        pv_partial_sum_28_fu_544 <= 32'd0;"
+      ],
+      [
+        3736,
+        "    end else if (((1'b0 == ap_block_pp0_stage2_11001) & (ap_enable_reg_pp0_iter1 == 1'b1) & (1'b1 == ap_CS_fsm_pp0_stage2) & (ap_predicate_pred1744_state13 == 1'b1))) begin",
+        "        pv_partial_sum_28_fu_544 <= grp_runPeArray_fu_1624_p_dout0_24;"
+      ],
+      [
+        3738,
+        "    end else if (((1'b0 == ap_block_pp0_stage2_11001) & (ap_enable_reg_pp0_iter1 == 1'b1) & (1'b1 == ap_CS_fsm_pp0_stage2) & (ap_predicate_pred1733_state13 == 1'b1))) begin",
+        "        pv_partial_sum_28_fu_544 <= grp_runPeArray_fu_1624_p_dout0_20;"
+      ],
+      [
+        3740,
+        "    end else if (((1'b0 == ap_block_pp0_stage2_11001) & (ap_enable_reg_pp0_iter1 == 1'b1) & (1'b1 == ap_CS_fsm_pp0_stage2) & (ap_predicate_pred1722_state13 == 1'b1))) begin",
+        "        pv_partial_sum_28_fu_544 <= grp_runPeArray_fu_1624_p_dout0_16;"
+      ],
+      [
+        3742,
+        "    end else if (((1'b0 == ap_block_pp0_stage2_11001) & (ap_enable_reg_pp0_iter1 == 1'b1) & (1'b1 == ap_CS_fsm_pp0_stage2) & (ap_predicate_pred1711_state13 == 1'b1))) begin",
+        "        pv_partial_sum_28_fu_544 <= grp_runPeArray_fu_1624_p_dout0_12;"
+      ],
+      [
+        3744,
+        "    end else if (((1'b0 == ap_block_pp0_stage2_11001) & (ap_enable_reg_pp0_iter1 == 1'b1) & (1'b1 == ap_CS_fsm_pp0_stage2) & (ap_predicate_pred1700_state13 == 1'b1))) begin",
+        "        pv_partial_sum_28_fu_544 <= grp_runPeArray_fu_1624_p_dout0_8;"
+      ],
+      [
+        3746,
+        "    end else if (((1'b0 == ap_block_pp0_stage2_11001) & (ap_enable_reg_pp0_iter1 == 1'b1) & (1'b1 == ap_CS_fsm_pp0_stage2) & (ap_predicate_pred1689_state13 == 1'b1))) begin",
+        "        pv_partial_sum_28_fu_544 <= grp_runPeArray_fu_1624_p_dout0_4;"
+      ],
+      [
+        3748,
+        "    end else if (((1'b0 == ap_block_pp0_stage2_11001) & (ap_enable_reg_pp0_iter1 == 1'b1) & (1'b1 == ap_CS_fsm_pp0_stage2) & (ap_predicate_pred1673_state13 == 1'b1))) begin",
+        "        pv_partial_sum_28_fu_544 <= grp_runPeArray_fu_1624_p_dout0_0;"
+      ]
+    ]
+  },
+  {
+    "version": "M2",
+    "PE_DIM": 16,
+    "worker": 0,
+    "ports": 128,
+    "operation_types": {
+      "wire write": 1920
+    },
+    "port_distribution": {
+      "('0', '15', '3', '15')": 16,
+      "('1', '15', '3', '15')": 16,
+      "('2', '15', '3', '15')": 16,
+      "('3', '15', '3', '15')": 16,
+      "('4', '15', '3', '15')": 16,
+      "('5', '15', '3', '15')": 16,
+      "('6', '15', '3', '15')": 16,
+      "('7', '15', '15', '27')": 16
+    },
+    "register_bound": 128,
+    "default_case_counts": {
+      "7": 30
+    },
+    "switch_examples": [
+      {
+        "line": 13542,
+        "source_line": "431",
+        "default_case": "7",
+        "explicit_cases": [
+          "0",
+          "1",
+          "2",
+          "3",
+          "4",
+          "5",
+          "6"
+        ],
+        "text": "arrayidx73918.case.0:0 %switch_ln431 = switch i3 %trunc_ln370_6, void %arrayidx73918.7934.case.7, i3 0, void %arrayidx73918.7934.case.017510, i3 1, void %arrayidx73918.7934.case.117511, i3 2, void %arrayidx73918.7934.case.2, i3 3, void %arrayidx73918.7934.case.3, i3 4, void %arrayidx73918.7934.case.4, i3 5, void %arrayidx73918.7934.case.5, i3 6, void %arrayidx73918.7934.case.6"
+      },
+      {
+        "line": 13561,
+        "source_line": "431",
+        "default_case": "7",
+        "explicit_cases": [
+          "0",
+          "1",
+          "2",
+          "3",
+          "4",
+          "5",
+          "6"
+        ],
+        "text": "arrayidx73918.case.1:0 %switch_ln431 = switch i3 %trunc_ln370_6, void %arrayidx73918.7934.case.717521, i3 0, void %arrayidx73918.7934.case.017514, i3 1, void %arrayidx73918.7934.case.117515, i3 2, void %arrayidx73918.7934.case.217516, i3 3, void %arrayidx73918.7934.case.317517, i3 4, void %arrayidx73918.7934.case.417518, i3 5, void %arrayidx73918.7934.case.517519, i3 6, void %arrayidx73918.7934.case.617520"
+      },
+      {
+        "line": 13633,
+        "source_line": "431",
+        "default_case": "7",
+        "explicit_cases": [
+          "0",
+          "1",
+          "2",
+          "3",
+          "4",
+          "5",
+          "6"
+        ],
+        "text": "arrayidx73918.1.case.0:0 %switch_ln431 = switch i4 %trunc_ln370, void %arrayidx73918.1.7.case.7, i4 1, void %arrayidx73918.1.7.case.017622, i4 2, void %arrayidx73918.1.7.case.117623, i4 3, void %arrayidx73918.1.7.case.2, i4 4, void %arrayidx73918.1.7.case.3, i4 5, void %arrayidx73918.1.7.case.4, i4 6, void %arrayidx73918.1.7.case.5, i4 7, void %arrayidx73918.1.7.case.6"
+      }
+    ],
+    "named_violations": [
+      {
+        "port": "pv_partial_sum_303",
+        "mux": "7",
+        "context": "7",
+        "states": "13 14 15 16 17 18 19 20 21 22 23 24 25 26 27",
+        "rejected": "10 11"
+      }
+    ],
+    "example_port": {
+      "version": "M2",
+      "PE_DIM": "16",
+      "worker": "0",
+      "bank_if_identifiable": "0",
+      "port": "pv_partial_sum_303",
+      "logical_context_if_identifiable": "7",
+      "rtl_mux_input": "7",
+      "rtl_mux_width": "8",
+      "read_state": "4",
+      "first_write_state": "13",
+      "last_write_state": "27",
+      "write_operation_count": "15",
+      "unique_write_state_count": "15",
+      "write_states": "13 14 15 16 17 18 19 20 21 22 23 24 25 26 27",
+      "feedback_state_span": "24",
+      "raw_violation": "YES",
+      "rejected_II": "10 11",
+      "distance": "2",
+      "offset": "1",
+      "warning_lines": "4753 4755",
+      "source_file": "src/stream/split_d/split_d_controller.cpp",
+      "source_line": "431",
+      "register_binding": "fsa_stream_split_d_runQueryBlock_0_Outline_VITIS_LOOP_117_5.v:pv_partial_sum_303_fu_3888",
+      "rtl_output_assignments": "16",
+      "schedule_file": "history/PE16/raw/M2/schedule/runQueryBlock_0_Pipeline_h3_pv_steps.sched.adb.xml",
+      "rtl_file": "history/PE16/raw/M2/syn/verilog/fsa_stream_split_d_runQueryBlock_0_Pipeline_h3_pv_steps.v"
+    },
+    "example_first_last_writes": [
+      {
+        "version": "M2",
+        "PE_DIM": "16",
+        "worker": "0",
+        "port": "pv_partial_sum_303",
+        "source_mux_context": "unknown",
+        "state": "13",
+        "op_id": "2059",
+        "bank": "0",
+        "case": "7",
+        "source_line": "431",
+        "xml_line": "34783",
+        "operation": "arrayidx73918.7934.case.7:0 %write_ln431 = write void @_ssdm_op_Write.ap_auto.floatP0A, i32 %pv_partial_sum_303, i32 %pe_result_out_accType",
+        "conditions": "icmp_ln370=0; and_ln405=1; and_ln411=1; bank=0; trunc_ln370_6=-1"
+      },
+      {
+        "version": "M2",
+        "PE_DIM": "16",
+        "worker": "0",
+        "port": "pv_partial_sum_303",
+        "source_mux_context": "unknown",
+        "state": "27",
+        "op_id": "4314",
+        "bank": "0",
+        "case": "7",
+        "source_line": "431",
+        "xml_line": "79405",
+        "operation": "arrayidx73918.14.7.case.7:0 %write_ln431 = write void @_ssdm_op_Write.ap_auto.floatP0A, i32 %pv_partial_sum_303, i32 %pe_result_out_accType_866",
+        "conditions": "and_ln405=1; bank=0; trunc_ln370_9=!14; trunc_ln370_9=!15; trunc_ln370_9=!16; trunc_ln370_9=!17; trunc_ln370_9=!18; trunc_ln370_9=!19; and_ln411_29=1; trunc_ln370_9=!20"
+      }
+    ],
+    "RTL_write_examples": [
+      [
+        22510,
+        "    if (((1'b0 == ap_block_pp0_stage2_01001) & (ap_predicate_pred4950_state27 == 1'b1) & (ap_enable_reg_pp0_iter2 == 1'b1) & (1'b1 == ap_CS_fsm_pp0_stage2))) begin",
+        "        pv_partial_sum_303_o = pe_result_out_accType_866_reg_27104_pp0_iter2_reg;"
+      ],
+      [
+        22512,
+        "    end else if (((1'b0 == ap_block_pp0_stage1_01001) & (ap_predicate_pred4934_state26 == 1'b1) & (ap_enable_reg_pp0_iter2 == 1'b1) & (1'b1 == ap_CS_fsm_pp0_stage1))) begin",
+        "        pv_partial_sum_303_o = pe_result_out_accType_858_reg_26944_pp0_iter2_reg;"
+      ],
+      [
+        22514,
+        "    end else if (((1'b0 == ap_block_pp0_stage0_01001) & (ap_predicate_pred4918_state25 == 1'b1) & (ap_enable_reg_pp0_iter2 == 1'b1) & (1'b1 == ap_CS_fsm_pp0_stage0))) begin",
+        "        pv_partial_sum_303_o = pe_result_out_accType_850_reg_26784;"
+      ],
+      [
+        22516,
+        "    end else if (((1'b0 == ap_block_pp0_stage11_01001) & (ap_predicate_pred4898_state24 == 1'b1) & (ap_enable_reg_pp0_iter1 == 1'b1) & (1'b1 == ap_CS_fsm_pp0_stage11))) begin",
+        "        pv_partial_sum_303_o = pe_result_out_accType_842_reg_26624;"
+      ],
+      [
+        22518,
+        "    end else if (((1'b0 == ap_block_pp0_stage10_01001) & (ap_predicate_pred4875_state23 == 1'b1) & (ap_enable_reg_pp0_iter1 == 1'b1) & (1'b1 == ap_CS_fsm_pp0_stage10))) begin",
+        "        pv_partial_sum_303_o = pe_result_out_accType_834_reg_26464;"
+      ],
+      [
+        22520,
+        "    end else if (((1'b0 == ap_block_pp0_stage9_01001) & (ap_predicate_pred4847_state22 == 1'b1) & (ap_enable_reg_pp0_iter1 == 1'b1) & (1'b1 == ap_CS_fsm_pp0_stage9))) begin",
+        "        pv_partial_sum_303_o = pe_result_out_accType_826_reg_26304;"
+      ],
+      [
+        22522,
+        "    end else if (((1'b0 == ap_block_pp0_stage8_01001) & (ap_predicate_pred4807_state21 == 1'b1) & (ap_enable_reg_pp0_iter1 == 1'b1) & (1'b1 == ap_CS_fsm_pp0_stage8))) begin",
+        "        pv_partial_sum_303_o = pe_result_out_accType_818_reg_26144;"
+      ],
+      [
+        22524,
+        "    end else if (((1'b0 == ap_block_pp0_stage7_01001) & (ap_predicate_pred4779_state20 == 1'b1) & (ap_enable_reg_pp0_iter1 == 1'b1) & (1'b1 == ap_CS_fsm_pp0_stage7))) begin",
+        "        pv_partial_sum_303_o = pe_result_out_accType_810_reg_25984;"
+      ],
+      [
+        22526,
+        "    end else if (((1'b0 == ap_block_pp0_stage6_01001) & (ap_predicate_pred4751_state19 == 1'b1) & (ap_enable_reg_pp0_iter1 == 1'b1) & (1'b1 == ap_CS_fsm_pp0_stage6))) begin",
+        "        pv_partial_sum_303_o = pe_result_out_accType_802_reg_25824;"
+      ],
+      [
+        22528,
+        "    end else if (((1'b0 == ap_block_pp0_stage5_01001) & (ap_predicate_pred4723_state18 == 1'b1) & (ap_enable_reg_pp0_iter1 == 1'b1) & (1'b1 == ap_CS_fsm_pp0_stage5))) begin",
+        "        pv_partial_sum_303_o = pe_result_out_accType_794_reg_25664;"
+      ],
+      [
+        22530,
+        "    end else if (((1'b0 == ap_block_pp0_stage4_01001) & (ap_predicate_pred4699_state17 == 1'b1) & (ap_enable_reg_pp0_iter1 == 1'b1) & (1'b1 == ap_CS_fsm_pp0_stage4))) begin",
+        "        pv_partial_sum_303_o = pe_result_out_accType_786_reg_25504;"
+      ],
+      [
+        22532,
+        "    end else if (((1'b0 == ap_block_pp0_stage3_01001) & (ap_predicate_pred4675_state16 == 1'b1) & (ap_enable_reg_pp0_iter1 == 1'b1) & (1'b1 == ap_CS_fsm_pp0_stage3))) begin",
+        "        pv_partial_sum_303_o = pe_result_out_accType_778_reg_25344;"
+      ],
+      [
+        22534,
+        "    end else if (((1'b0 == ap_block_pp0_stage2_01001) & (ap_predicate_pred4641_state15 == 1'b1) & (ap_enable_reg_pp0_iter1 == 1'b1) & (1'b1 == ap_CS_fsm_pp0_stage2))) begin",
+        "        pv_partial_sum_303_o = pe_result_out_accType_770_reg_25184;"
+      ],
+      [
+        22536,
+        "    end else if (((1'b0 == ap_block_pp0_stage1_01001) & (ap_predicate_pred4629_state14 == 1'b1) & (ap_enable_reg_pp0_iter1 == 1'b1) & (1'b1 == ap_CS_fsm_pp0_stage1))) begin",
+        "        pv_partial_sum_303_o = pe_result_out_accType_762_reg_25024;"
+      ],
+      [
+        22538,
+        "    end else if (((1'b0 == ap_block_pp0_stage0_01001) & (ap_predicate_pred4612_state13 == 1'b1) & (ap_enable_reg_pp0_iter1 == 1'b1) & (1'b1 == ap_CS_fsm_pp0_stage0))) begin",
+        "        pv_partial_sum_303_o = grp_runPeArray_fu_6448_p_dout0_0;"
+      ],
+      [
+        22540,
+        "    end else begin",
+        "        pv_partial_sum_303_o = pv_partial_sum_303_i;"
+      ]
+    ]
+  },
+  {
+    "version": "M2",
+    "PE_DIM": 16,
+    "worker": 1,
+    "ports": 128,
+    "operation_types": {
+      "wire write": 1920
+    },
+    "port_distribution": {
+      "('0', '15', '3', '15')": 16,
+      "('1', '15', '3', '15')": 16,
+      "('4', '15', '3', '15')": 16,
+      "('5', '15', '3', '15')": 16,
+      "('6', '15', '3', '15')": 16,
+      "('7', '15', '15', '27')": 16,
+      "('2', '15', '3', '15')": 16,
+      "('3', '15', '3', '15')": 16
+    },
+    "register_bound": 128,
+    "default_case_counts": {
+      "7": 30
+    },
+    "switch_examples": [
+      {
+        "line": 13542,
+        "source_line": "431",
+        "default_case": "7",
+        "explicit_cases": [
+          "0",
+          "1",
+          "2",
+          "3",
+          "4",
+          "5",
+          "6"
+        ],
+        "text": "arrayidx73918.case.0:0 %switch_ln431 = switch i3 %trunc_ln370_1, void %arrayidx73918.7941.case.7, i3 0, void %arrayidx73918.7941.case.017517, i3 1, void %arrayidx73918.7941.case.117518, i3 2, void %arrayidx73918.7941.case.2, i3 3, void %arrayidx73918.7941.case.3, i3 4, void %arrayidx73918.7941.case.4, i3 5, void %arrayidx73918.7941.case.5, i3 6, void %arrayidx73918.7941.case.6"
+      },
+      {
+        "line": 13561,
+        "source_line": "431",
+        "default_case": "7",
+        "explicit_cases": [
+          "0",
+          "1",
+          "2",
+          "3",
+          "4",
+          "5",
+          "6"
+        ],
+        "text": "arrayidx73918.case.1:0 %switch_ln431 = switch i3 %trunc_ln370_1, void %arrayidx73918.7941.case.717528, i3 0, void %arrayidx73918.7941.case.017521, i3 1, void %arrayidx73918.7941.case.117522, i3 2, void %arrayidx73918.7941.case.217523, i3 3, void %arrayidx73918.7941.case.317524, i3 4, void %arrayidx73918.7941.case.417525, i3 5, void %arrayidx73918.7941.case.517526, i3 6, void %arrayidx73918.7941.case.617527"
+      },
+      {
+        "line": 13633,
+        "source_line": "431",
+        "default_case": "7",
+        "explicit_cases": [
+          "0",
+          "1",
+          "2",
+          "3",
+          "4",
+          "5",
+          "6"
+        ],
+        "text": "arrayidx73918.1.case.0:0 %switch_ln431 = switch i4 %trunc_ln370, void %arrayidx73918.1.7.case.7, i4 1, void %arrayidx73918.1.7.case.017629, i4 2, void %arrayidx73918.1.7.case.117630, i4 3, void %arrayidx73918.1.7.case.2, i4 4, void %arrayidx73918.1.7.case.3, i4 5, void %arrayidx73918.1.7.case.4, i4 6, void %arrayidx73918.1.7.case.5, i4 7, void %arrayidx73918.1.7.case.6"
+      }
+    ],
+    "named_violations": [
+      {
+        "port": "pv_partial_sum_56",
+        "mux": "7",
+        "context": "7",
+        "states": "13 14 15 16 17 18 19 20 21 22 23 24 25 26 27",
+        "rejected": "10 11"
+      }
+    ],
+    "example_port": {
+      "version": "M2",
+      "PE_DIM": "16",
+      "worker": "1",
+      "bank_if_identifiable": "0",
+      "port": "pv_partial_sum_56",
+      "logical_context_if_identifiable": "7",
+      "rtl_mux_input": "7",
+      "rtl_mux_width": "8",
+      "read_state": "4",
+      "first_write_state": "13",
+      "last_write_state": "27",
+      "write_operation_count": "15",
+      "unique_write_state_count": "15",
+      "write_states": "13 14 15 16 17 18 19 20 21 22 23 24 25 26 27",
+      "feedback_state_span": "24",
+      "raw_violation": "YES",
+      "rejected_II": "10 11",
+      "distance": "2",
+      "offset": "1",
+      "warning_lines": "5349 5351",
+      "source_file": "src/stream/split_d/split_d_controller.cpp",
+      "source_line": "431",
+      "register_binding": "fsa_stream_split_d_runQueryBlock_1_Outline_VITIS_LOOP_117_5.v:pv_partial_sum_56_fu_3888",
+      "rtl_output_assignments": "16",
+      "schedule_file": "history/PE16/raw/M2/schedule/runQueryBlock_1_Pipeline_h3_pv_steps.sched.adb.xml",
+      "rtl_file": "history/PE16/raw/M2/syn/verilog/fsa_stream_split_d_runQueryBlock_1_Pipeline_h3_pv_steps.v"
+    },
+    "example_first_last_writes": [
+      {
+        "version": "M2",
+        "PE_DIM": "16",
+        "worker": "1",
+        "port": "pv_partial_sum_56",
+        "source_mux_context": "unknown",
+        "state": "13",
+        "op_id": "2059",
+        "bank": "0",
+        "case": "7",
+        "source_line": "431",
+        "xml_line": "34783",
+        "operation": "arrayidx73918.7941.case.7:0 %write_ln431 = write void @_ssdm_op_Write.ap_auto.floatP0A, i32 %pv_partial_sum_56, i32 %pe_result_out_accType",
+        "conditions": "icmp_ln370=0; and_ln405=1; and_ln411=1; bank=0; trunc_ln370_1=-1"
+      },
+      {
+        "version": "M2",
+        "PE_DIM": "16",
+        "worker": "1",
+        "port": "pv_partial_sum_56",
+        "source_mux_context": "unknown",
+        "state": "27",
+        "op_id": "4314",
+        "bank": "0",
+        "case": "7",
+        "source_line": "431",
+        "xml_line": "79405",
+        "operation": "arrayidx73918.14.7.case.7:0 %write_ln431 = write void @_ssdm_op_Write.ap_auto.floatP0A, i32 %pv_partial_sum_56, i32 %pe_result_out_accType_239",
+        "conditions": "and_ln405=1; bank=0; trunc_ln370_4=!14; trunc_ln370_4=!15; trunc_ln370_4=!16; trunc_ln370_4=!17; trunc_ln370_4=!18; trunc_ln370_4=!19; and_ln411_14=1; trunc_ln370_4=!20"
+      }
+    ],
+    "RTL_write_examples": [
+      [
+        23628,
+        "    if (((1'b0 == ap_block_pp0_stage2_01001) & (ap_predicate_pred4950_state27 == 1'b1) & (ap_enable_reg_pp0_iter2 == 1'b1) & (1'b1 == ap_CS_fsm_pp0_stage2))) begin",
+        "        pv_partial_sum_56_o = pe_result_out_accType_239_reg_27104_pp0_iter2_reg;"
+      ],
+      [
+        23630,
+        "    end else if (((1'b0 == ap_block_pp0_stage1_01001) & (ap_predicate_pred4934_state26 == 1'b1) & (ap_enable_reg_pp0_iter2 == 1'b1) & (1'b1 == ap_CS_fsm_pp0_stage1))) begin",
+        "        pv_partial_sum_56_o = pe_result_out_accType_231_reg_26944_pp0_iter2_reg;"
+      ],
+      [
+        23632,
+        "    end else if (((1'b0 == ap_block_pp0_stage0_01001) & (ap_predicate_pred4918_state25 == 1'b1) & (ap_enable_reg_pp0_iter2 == 1'b1) & (1'b1 == ap_CS_fsm_pp0_stage0))) begin",
+        "        pv_partial_sum_56_o = pe_result_out_accType_223_reg_26784;"
+      ],
+      [
+        23634,
+        "    end else if (((1'b0 == ap_block_pp0_stage11_01001) & (ap_predicate_pred4898_state24 == 1'b1) & (ap_enable_reg_pp0_iter1 == 1'b1) & (1'b1 == ap_CS_fsm_pp0_stage11))) begin",
+        "        pv_partial_sum_56_o = pe_result_out_accType_215_reg_26624;"
+      ],
+      [
+        23636,
+        "    end else if (((1'b0 == ap_block_pp0_stage10_01001) & (ap_predicate_pred4875_state23 == 1'b1) & (ap_enable_reg_pp0_iter1 == 1'b1) & (1'b1 == ap_CS_fsm_pp0_stage10))) begin",
+        "        pv_partial_sum_56_o = pe_result_out_accType_207_reg_26464;"
+      ],
+      [
+        23638,
+        "    end else if (((1'b0 == ap_block_pp0_stage9_01001) & (ap_predicate_pred4847_state22 == 1'b1) & (ap_enable_reg_pp0_iter1 == 1'b1) & (1'b1 == ap_CS_fsm_pp0_stage9))) begin",
+        "        pv_partial_sum_56_o = pe_result_out_accType_199_reg_26304;"
+      ],
+      [
+        23640,
+        "    end else if (((1'b0 == ap_block_pp0_stage8_01001) & (ap_predicate_pred4807_state21 == 1'b1) & (ap_enable_reg_pp0_iter1 == 1'b1) & (1'b1 == ap_CS_fsm_pp0_stage8))) begin",
+        "        pv_partial_sum_56_o = pe_result_out_accType_191_reg_26144;"
+      ],
+      [
+        23642,
+        "    end else if (((1'b0 == ap_block_pp0_stage7_01001) & (ap_predicate_pred4779_state20 == 1'b1) & (ap_enable_reg_pp0_iter1 == 1'b1) & (1'b1 == ap_CS_fsm_pp0_stage7))) begin",
+        "        pv_partial_sum_56_o = pe_result_out_accType_183_reg_25984;"
+      ],
+      [
+        23644,
+        "    end else if (((1'b0 == ap_block_pp0_stage6_01001) & (ap_predicate_pred4751_state19 == 1'b1) & (ap_enable_reg_pp0_iter1 == 1'b1) & (1'b1 == ap_CS_fsm_pp0_stage6))) begin",
+        "        pv_partial_sum_56_o = pe_result_out_accType_175_reg_25824;"
+      ],
+      [
+        23646,
+        "    end else if (((1'b0 == ap_block_pp0_stage5_01001) & (ap_predicate_pred4723_state18 == 1'b1) & (ap_enable_reg_pp0_iter1 == 1'b1) & (1'b1 == ap_CS_fsm_pp0_stage5))) begin",
+        "        pv_partial_sum_56_o = pe_result_out_accType_167_reg_25664;"
+      ],
+      [
+        23648,
+        "    end else if (((1'b0 == ap_block_pp0_stage4_01001) & (ap_predicate_pred4699_state17 == 1'b1) & (ap_enable_reg_pp0_iter1 == 1'b1) & (1'b1 == ap_CS_fsm_pp0_stage4))) begin",
+        "        pv_partial_sum_56_o = pe_result_out_accType_159_reg_25504;"
+      ],
+      [
+        23650,
+        "    end else if (((1'b0 == ap_block_pp0_stage3_01001) & (ap_predicate_pred4675_state16 == 1'b1) & (ap_enable_reg_pp0_iter1 == 1'b1) & (1'b1 == ap_CS_fsm_pp0_stage3))) begin",
+        "        pv_partial_sum_56_o = pe_result_out_accType_151_reg_25344;"
+      ],
+      [
+        23652,
+        "    end else if (((1'b0 == ap_block_pp0_stage2_01001) & (ap_predicate_pred4641_state15 == 1'b1) & (ap_enable_reg_pp0_iter1 == 1'b1) & (1'b1 == ap_CS_fsm_pp0_stage2))) begin",
+        "        pv_partial_sum_56_o = pe_result_out_accType_143_reg_25184;"
+      ],
+      [
+        23654,
+        "    end else if (((1'b0 == ap_block_pp0_stage1_01001) & (ap_predicate_pred4629_state14 == 1'b1) & (ap_enable_reg_pp0_iter1 == 1'b1) & (1'b1 == ap_CS_fsm_pp0_stage1))) begin",
+        "        pv_partial_sum_56_o = pe_result_out_accType_135_reg_25024;"
+      ],
+      [
+        23656,
+        "    end else if (((1'b0 == ap_block_pp0_stage0_01001) & (ap_predicate_pred4612_state13 == 1'b1) & (ap_enable_reg_pp0_iter1 == 1'b1) & (1'b1 == ap_CS_fsm_pp0_stage0))) begin",
+        "        pv_partial_sum_56_o = grp_runPeArray_fu_6448_p_dout0_0;"
+      ],
+      [
+        23658,
+        "    end else begin",
+        "        pv_partial_sum_56_o = pv_partial_sum_56_i;"
+      ]
+    ]
+  },
+  {
+    "version": "M2_PE8",
+    "PE_DIM": 8,
+    "worker": 0,
+    "ports": 64,
+    "operation_types": {
+      "local store": 448
+    },
+    "port_distribution": {
+      "('0', '7', '1', '13')": 8,
+      "('2', '7', '1', '13')": 8,
+      "('3', '7', '1', '13')": 8,
+      "('4', '7', '1', '13')": 8,
+      "('5', '7', '1', '13')": 8,
+      "('6', '7', '1', '13')": 8,
+      "('7', '7', '1', '13')": 8,
+      "('1', '7', '1', '13')": 8
+    },
+    "register_bound": 64,
+    "default_case_counts": {
+      "7": 14
+    },
+    "switch_examples": [
+      {
+        "line": 7574,
+        "source_line": "431",
+        "default_case": "7",
+        "explicit_cases": [
+          "0",
+          "1",
+          "2",
+          "3",
+          "4",
+          "5",
+          "6"
+        ],
+        "text": "arrayidx73918.case.0:0 %switch_ln431 = switch i3 %trunc_ln370, void %arrayidx73918.3438.case.7, i3 0, void %arrayidx73918.3438.case.05292, i3 1, void %arrayidx73918.3438.case.15293, i3 2, void %arrayidx73918.3438.case.2, i3 3, void %arrayidx73918.3438.case.3, i3 4, void %arrayidx73918.3438.case.4, i3 5, void %arrayidx73918.3438.case.5, i3 6, void %arrayidx73918.3438.case.6"
+      },
+      {
+        "line": 7593,
+        "source_line": "431",
+        "default_case": "7",
+        "explicit_cases": [
+          "0",
+          "1",
+          "2",
+          "3",
+          "4",
+          "5",
+          "6"
+        ],
+        "text": "arrayidx73918.case.1:0 %switch_ln431 = switch i3 %trunc_ln370, void %arrayidx73918.3438.case.75303, i3 0, void %arrayidx73918.3438.case.05296, i3 1, void %arrayidx73918.3438.case.15297, i3 2, void %arrayidx73918.3438.case.25298, i3 3, void %arrayidx73918.3438.case.35299, i3 4, void %arrayidx73918.3438.case.45300, i3 5, void %arrayidx73918.3438.case.55301, i3 6, void %arrayidx73918.3438.case.65302"
+      },
+      {
+        "line": 7665,
+        "source_line": "431",
+        "default_case": "7",
+        "explicit_cases": [
+          "0",
+          "1",
+          "2",
+          "3",
+          "4",
+          "5",
+          "6"
+        ],
+        "text": "arrayidx73918.1.case.0:0 %switch_ln431 = switch i4 %trunc_ln370_7, void %arrayidx73918.1.3.case.7, i4 1, void %arrayidx73918.1.3.case.05348, i4 2, void %arrayidx73918.1.3.case.15349, i4 3, void %arrayidx73918.1.3.case.2, i4 4, void %arrayidx73918.1.3.case.3, i4 5, void %arrayidx73918.1.3.case.4, i4 6, void %arrayidx73918.1.3.case.5, i4 7, void %arrayidx73918.1.3.case.6"
+      }
+    ],
+    "named_violations": [],
+    "example_port": {
+      "version": "M2_PE8",
+      "PE_DIM": "8",
+      "worker": "0",
+      "bank_if_identifiable": "0",
+      "port": "pv_partial_sum_119",
+      "logical_context_if_identifiable": "7",
+      "rtl_mux_input": "7",
+      "rtl_mux_width": "8",
+      "read_state": "4",
+      "first_write_state": "13",
+      "last_write_state": "13",
+      "write_operation_count": "7",
+      "unique_write_state_count": "1",
+      "write_states": "13 13 13 13 13 13 13",
+      "feedback_state_span": "10",
+      "raw_violation": "no named warning",
+      "rejected_II": "",
+      "distance": "",
+      "offset": "",
+      "warning_lines": "",
+      "source_file": "src/stream/split_d/split_d_controller.cpp",
+      "source_line": "431",
+      "register_binding": "fsa_stream_split_d_runQueryBlock_0_Pipeline_h3_pv_steps.v:pv_partial_sum_119_fu_418",
+      "rtl_output_assignments": "0",
+      "schedule_file": "raw/M2_PE8/schedule/runQueryBlock_0_Pipeline_h3_pv_steps.sched.adb.xml",
+      "rtl_file": "raw/M2_PE8/syn/verilog/fsa_stream_split_d_runQueryBlock_0_Pipeline_h3_pv_steps.v"
+    },
+    "example_first_last_writes": [
+      {
+        "version": "M2_PE8",
+        "PE_DIM": "8",
+        "worker": "0",
+        "port": "pv_partial_sum_119",
+        "source_mux_context": "unknown",
+        "state": "13",
+        "op_id": "1061",
+        "bank": "0",
+        "case": "7",
+        "source_line": "431",
+        "xml_line": "17949",
+        "operation": "arrayidx73918.3438.case.7:0 %store_ln431 = store i32 %pe_result_out_accType, i32 %pv_partial_sum_119",
+        "conditions": "and_ln405=1; and_ln411=1; bank=0; trunc_ln370=-1"
+      },
+      {
+        "version": "M2_PE8",
+        "PE_DIM": "8",
+        "worker": "0",
+        "port": "pv_partial_sum_119",
+        "source_mux_context": "unknown",
+        "state": "13",
+        "op_id": "1061",
+        "bank": "0",
+        "case": "7",
+        "source_line": "431",
+        "xml_line": "17949",
+        "operation": "arrayidx73918.3438.case.7:0 %store_ln431 = store i32 %pe_result_out_accType, i32 %pv_partial_sum_119",
+        "conditions": "and_ln405=1; and_ln411=1; bank=0; trunc_ln370=-1"
+      }
+    ],
+    "RTL_write_examples": [
+      [
+        2101,
+        "#0 pv_partial_sum_118_fu_414 = 32'd0;",
+        "#0 pv_partial_sum_119_fu_418 = 32'd0;"
+      ],
+      [
+        5207,
+        "    if (((1'b0 == ap_block_pp0_stage0_11001) & (1'b1 == ap_CS_fsm_pp0_stage0) & (ap_loop_init == 1'b1))) begin",
+        "        pv_partial_sum_119_fu_418 <= 32'd0;"
+      ],
+      [
+        5209,
+        "    end else if (((1'b0 == ap_block_pp0_stage2_11001) & (ap_enable_reg_pp0_iter2 == 1'b1) & (1'b1 == ap_CS_fsm_pp0_stage2) & (ap_predicate_pred1912_state13 == 1'b1))) begin",
+        "        pv_partial_sum_119_fu_418 <= grp_runPeArray_fu_1624_p_dout0_24;"
+      ],
+      [
+        5211,
+        "    end else if (((1'b0 == ap_block_pp0_stage2_11001) & (ap_enable_reg_pp0_iter2 == 1'b1) & (1'b1 == ap_CS_fsm_pp0_stage2) & (ap_predicate_pred1900_state13 == 1'b1))) begin",
+        "        pv_partial_sum_119_fu_418 <= grp_runPeArray_fu_1624_p_dout0_20;"
+      ],
+      [
+        5213,
+        "    end else if (((1'b0 == ap_block_pp0_stage2_11001) & (ap_enable_reg_pp0_iter2 == 1'b1) & (1'b1 == ap_CS_fsm_pp0_stage2) & (ap_predicate_pred1888_state13 == 1'b1))) begin",
+        "        pv_partial_sum_119_fu_418 <= grp_runPeArray_fu_1624_p_dout0_16;"
+      ],
+      [
+        5215,
+        "    end else if (((1'b0 == ap_block_pp0_stage2_11001) & (ap_enable_reg_pp0_iter2 == 1'b1) & (1'b1 == ap_CS_fsm_pp0_stage2) & (ap_predicate_pred1876_state13 == 1'b1))) begin",
+        "        pv_partial_sum_119_fu_418 <= grp_runPeArray_fu_1624_p_dout0_12;"
+      ],
+      [
+        5217,
+        "    end else if (((1'b0 == ap_block_pp0_stage2_11001) & (ap_enable_reg_pp0_iter2 == 1'b1) & (1'b1 == ap_CS_fsm_pp0_stage2) & (ap_predicate_pred1864_state13 == 1'b1))) begin",
+        "        pv_partial_sum_119_fu_418 <= grp_runPeArray_fu_1624_p_dout0_8;"
+      ],
+      [
+        5219,
+        "    end else if (((1'b0 == ap_block_pp0_stage2_11001) & (ap_enable_reg_pp0_iter2 == 1'b1) & (1'b1 == ap_CS_fsm_pp0_stage2) & (ap_predicate_pred1852_state13 == 1'b1))) begin",
+        "        pv_partial_sum_119_fu_418 <= grp_runPeArray_fu_1624_p_dout0_4;"
+      ],
+      [
+        5221,
+        "    end else if (((1'b0 == ap_block_pp0_stage2_11001) & (ap_enable_reg_pp0_iter2 == 1'b1) & (1'b1 == ap_CS_fsm_pp0_stage2) & (ap_predicate_pred1835_state13 == 1'b1))) begin",
+        "        pv_partial_sum_119_fu_418 <= grp_runPeArray_fu_1624_p_dout0_0;"
+      ]
+    ]
+  },
+  {
+    "version": "M2_PE8",
+    "PE_DIM": 8,
+    "worker": 1,
+    "ports": 64,
+    "operation_types": {
+      "local store": 448
+    },
+    "port_distribution": {
+      "('0', '7', '1', '13')": 8,
+      "('2', '7', '1', '13')": 8,
+      "('3', '7', '1', '13')": 8,
+      "('4', '7', '1', '13')": 8,
+      "('5', '7', '1', '13')": 8,
+      "('6', '7', '1', '13')": 8,
+      "('7', '7', '1', '13')": 8,
+      "('1', '7', '1', '13')": 8
+    },
+    "register_bound": 64,
+    "default_case_counts": {
+      "7": 14
+    },
+    "switch_examples": [
+      {
+        "line": 7574,
+        "source_line": "431",
+        "default_case": "7",
+        "explicit_cases": [
+          "0",
+          "1",
+          "2",
+          "3",
+          "4",
+          "5",
+          "6"
+        ],
+        "text": "arrayidx73918.case.0:0 %switch_ln431 = switch i3 %trunc_ln370, void %arrayidx73918.3441.case.7, i3 0, void %arrayidx73918.3441.case.05295, i3 1, void %arrayidx73918.3441.case.15296, i3 2, void %arrayidx73918.3441.case.2, i3 3, void %arrayidx73918.3441.case.3, i3 4, void %arrayidx73918.3441.case.4, i3 5, void %arrayidx73918.3441.case.5, i3 6, void %arrayidx73918.3441.case.6"
+      },
+      {
+        "line": 7593,
+        "source_line": "431",
+        "default_case": "7",
+        "explicit_cases": [
+          "0",
+          "1",
+          "2",
+          "3",
+          "4",
+          "5",
+          "6"
+        ],
+        "text": "arrayidx73918.case.1:0 %switch_ln431 = switch i3 %trunc_ln370, void %arrayidx73918.3441.case.75306, i3 0, void %arrayidx73918.3441.case.05299, i3 1, void %arrayidx73918.3441.case.15300, i3 2, void %arrayidx73918.3441.case.25301, i3 3, void %arrayidx73918.3441.case.35302, i3 4, void %arrayidx73918.3441.case.45303, i3 5, void %arrayidx73918.3441.case.55304, i3 6, void %arrayidx73918.3441.case.65305"
+      },
+      {
+        "line": 7665,
+        "source_line": "431",
+        "default_case": "7",
+        "explicit_cases": [
+          "0",
+          "1",
+          "2",
+          "3",
+          "4",
+          "5",
+          "6"
+        ],
+        "text": "arrayidx73918.1.case.0:0 %switch_ln431 = switch i4 %trunc_ln370_3, void %arrayidx73918.1.3.case.7, i4 1, void %arrayidx73918.1.3.case.05351, i4 2, void %arrayidx73918.1.3.case.15352, i4 3, void %arrayidx73918.1.3.case.2, i4 4, void %arrayidx73918.1.3.case.3, i4 5, void %arrayidx73918.1.3.case.4, i4 6, void %arrayidx73918.1.3.case.5, i4 7, void %arrayidx73918.1.3.case.6"
+      }
+    ],
+    "named_violations": [],
+    "example_port": {
+      "version": "M2_PE8",
+      "PE_DIM": "8",
+      "worker": "1",
+      "bank_if_identifiable": "0",
+      "port": "pv_partial_sum_28",
+      "logical_context_if_identifiable": "7",
+      "rtl_mux_input": "7",
+      "rtl_mux_width": "8",
+      "read_state": "4",
+      "first_write_state": "13",
+      "last_write_state": "13",
+      "write_operation_count": "7",
+      "unique_write_state_count": "1",
+      "write_states": "13 13 13 13 13 13 13",
+      "feedback_state_span": "10",
+      "raw_violation": "no named warning",
+      "rejected_II": "",
+      "distance": "",
+      "offset": "",
+      "warning_lines": "",
+      "source_file": "src/stream/split_d/split_d_controller.cpp",
+      "source_line": "431",
+      "register_binding": "fsa_stream_split_d_runQueryBlock_1_Pipeline_h3_pv_steps.v:pv_partial_sum_28_fu_418",
+      "rtl_output_assignments": "0",
+      "schedule_file": "raw/M2_PE8/schedule/runQueryBlock_1_Pipeline_h3_pv_steps.sched.adb.xml",
+      "rtl_file": "raw/M2_PE8/syn/verilog/fsa_stream_split_d_runQueryBlock_1_Pipeline_h3_pv_steps.v"
+    },
+    "example_first_last_writes": [
+      {
+        "version": "M2_PE8",
+        "PE_DIM": "8",
+        "worker": "1",
+        "port": "pv_partial_sum_28",
+        "source_mux_context": "unknown",
+        "state": "13",
+        "op_id": "1061",
+        "bank": "0",
+        "case": "7",
+        "source_line": "431",
+        "xml_line": "17949",
+        "operation": "arrayidx73918.3441.case.7:0 %store_ln431 = store i32 %pe_result_out_accType, i32 %pv_partial_sum_28",
+        "conditions": "and_ln405=1; and_ln411=1; bank=0; trunc_ln370=-1"
+      },
+      {
+        "version": "M2_PE8",
+        "PE_DIM": "8",
+        "worker": "1",
+        "port": "pv_partial_sum_28",
+        "source_mux_context": "unknown",
+        "state": "13",
+        "op_id": "1061",
+        "bank": "0",
+        "case": "7",
+        "source_line": "431",
+        "xml_line": "17949",
+        "operation": "arrayidx73918.3441.case.7:0 %store_ln431 = store i32 %pe_result_out_accType, i32 %pv_partial_sum_28",
+        "conditions": "and_ln405=1; and_ln411=1; bank=0; trunc_ln370=-1"
+      }
+    ],
+    "RTL_write_examples": [
+      [
+        2101,
+        "#0 pv_partial_sum_27_fu_414 = 32'd0;",
+        "#0 pv_partial_sum_28_fu_418 = 32'd0;"
+      ],
+      [
+        5207,
+        "    if (((1'b0 == ap_block_pp0_stage0_11001) & (1'b1 == ap_CS_fsm_pp0_stage0) & (ap_loop_init == 1'b1))) begin",
+        "        pv_partial_sum_28_fu_418 <= 32'd0;"
+      ],
+      [
+        5209,
+        "    end else if (((1'b0 == ap_block_pp0_stage2_11001) & (ap_enable_reg_pp0_iter2 == 1'b1) & (1'b1 == ap_CS_fsm_pp0_stage2) & (ap_predicate_pred1912_state13 == 1'b1))) begin",
+        "        pv_partial_sum_28_fu_418 <= grp_runPeArray_fu_1624_p_dout0_24;"
+      ],
+      [
+        5211,
+        "    end else if (((1'b0 == ap_block_pp0_stage2_11001) & (ap_enable_reg_pp0_iter2 == 1'b1) & (1'b1 == ap_CS_fsm_pp0_stage2) & (ap_predicate_pred1900_state13 == 1'b1))) begin",
+        "        pv_partial_sum_28_fu_418 <= grp_runPeArray_fu_1624_p_dout0_20;"
+      ],
+      [
+        5213,
+        "    end else if (((1'b0 == ap_block_pp0_stage2_11001) & (ap_enable_reg_pp0_iter2 == 1'b1) & (1'b1 == ap_CS_fsm_pp0_stage2) & (ap_predicate_pred1888_state13 == 1'b1))) begin",
+        "        pv_partial_sum_28_fu_418 <= grp_runPeArray_fu_1624_p_dout0_16;"
+      ],
+      [
+        5215,
+        "    end else if (((1'b0 == ap_block_pp0_stage2_11001) & (ap_enable_reg_pp0_iter2 == 1'b1) & (1'b1 == ap_CS_fsm_pp0_stage2) & (ap_predicate_pred1876_state13 == 1'b1))) begin",
+        "        pv_partial_sum_28_fu_418 <= grp_runPeArray_fu_1624_p_dout0_12;"
+      ],
+      [
+        5217,
+        "    end else if (((1'b0 == ap_block_pp0_stage2_11001) & (ap_enable_reg_pp0_iter2 == 1'b1) & (1'b1 == ap_CS_fsm_pp0_stage2) & (ap_predicate_pred1864_state13 == 1'b1))) begin",
+        "        pv_partial_sum_28_fu_418 <= grp_runPeArray_fu_1624_p_dout0_8;"
+      ],
+      [
+        5219,
+        "    end else if (((1'b0 == ap_block_pp0_stage2_11001) & (ap_enable_reg_pp0_iter2 == 1'b1) & (1'b1 == ap_CS_fsm_pp0_stage2) & (ap_predicate_pred1852_state13 == 1'b1))) begin",
+        "        pv_partial_sum_28_fu_418 <= grp_runPeArray_fu_1624_p_dout0_4;"
+      ],
+      [
+        5221,
+        "    end else if (((1'b0 == ap_block_pp0_stage2_11001) & (ap_enable_reg_pp0_iter2 == 1'b1) & (1'b1 == ap_CS_fsm_pp0_stage2) & (ap_predicate_pred1835_state13 == 1'b1))) begin",
+        "        pv_partial_sum_28_fu_418 <= grp_runPeArray_fu_1624_p_dout0_0;"
+      ]
+    ]
+  },
+  {
+    "version": "M2_SW",
+    "PE_DIM": 16,
+    "worker": 0,
+    "ports": 128,
+    "operation_types": {
+      "local store": 128
+    },
+    "port_distribution": {
+      "('0', '1', '1', '13')": 16,
+      "('1', '1', '1', '13')": 16,
+      "('2', '1', '1', '13')": 16,
+      "('3', '1', '1', '13')": 16,
+      "('4', '1', '1', '13')": 16,
+      "('5', '1', '1', '13')": 16,
+      "('6', '1', '1', '13')": 16,
+      "('7', '1', '1', '13')": 16
+    },
+    "register_bound": 128,
+    "default_case_counts": {},
+    "switch_examples": [],
+    "named_violations": [],
+    "example_port": {
+      "version": "M2_SW",
+      "PE_DIM": "16",
+      "worker": "0",
+      "bank_if_identifiable": "0",
+      "port": "pv_partial_sum_375",
+      "logical_context_if_identifiable": "7",
+      "rtl_mux_input": "7",
+      "rtl_mux_width": "8",
+      "read_state": "4",
+      "first_write_state": "13",
+      "last_write_state": "13",
+      "write_operation_count": "1",
+      "unique_write_state_count": "1",
+      "write_states": "13",
+      "feedback_state_span": "10",
+      "raw_violation": "no named warning",
+      "rejected_II": "",
+      "distance": "",
+      "offset": "",
+      "warning_lines": "",
+      "source_file": "src/stream/split_d/split_d_controller.cpp",
+      "source_line": "432",
+      "register_binding": "fsa_stream_split_d_runQueryBlock_0_Pipeline_h3_pv_steps.v:pv_partial_sum_375_fu_1356",
+      "rtl_output_assignments": "0",
+      "schedule_file": "raw/M2_SW/schedule/runQueryBlock_0_Pipeline_h3_pv_steps.sched.adb.xml",
+      "rtl_file": "raw/M2_SW/syn/verilog/fsa_stream_split_d_runQueryBlock_0_Pipeline_h3_pv_steps.v"
+    },
+    "example_first_last_writes": [
+      {
+        "version": "M2_SW",
+        "PE_DIM": "16",
+        "worker": "0",
+        "port": "pv_partial_sum_375",
+        "source_mux_context": "7",
+        "state": "13",
+        "op_id": "2544",
+        "bank": "0",
+        "case": "0",
+        "source_line": "432",
+        "xml_line": "42183",
+        "operation": "arrayidx73818.7.7.case.0:0 %store_ln432 = store i32 %pv_partial_sum_637, i32 %pv_partial_sum_375",
+        "conditions": "and_ln405=1; bank=0; and_ln429_12=1"
+      },
+      {
+        "version": "M2_SW",
+        "PE_DIM": "16",
+        "worker": "0",
+        "port": "pv_partial_sum_375",
+        "source_mux_context": "7",
+        "state": "13",
+        "op_id": "2544",
+        "bank": "0",
+        "case": "0",
+        "source_line": "432",
+        "xml_line": "42183",
+        "operation": "arrayidx73818.7.7.case.0:0 %store_ln432 = store i32 %pv_partial_sum_637, i32 %pv_partial_sum_375",
+        "conditions": "and_ln405=1; bank=0; and_ln429_12=1"
+      }
+    ],
+    "RTL_write_examples": [
+      [
+        7787,
+        "#0 pv_partial_sum_374_fu_1352 = 32'd0;",
+        "#0 pv_partial_sum_375_fu_1356 = 32'd0;"
+      ],
+      [
+        21973,
+        "    if (((1'b0 == ap_block_pp0_stage0_11001) & (ap_loop_init == 1'b1) & (1'b1 == ap_CS_fsm_pp0_stage0))) begin",
+        "        pv_partial_sum_375_fu_1356 <= pv_partial_sum_573_reload;"
+      ],
+      [
+        21975,
+        "    end else if (((1'd1 == and_ln429_12_reg_31288_pp0_iter2_reg) & (1'd1 == and_ln405_reg_30744_pp0_iter2_reg) & (1'b0 == ap_block_pp0_stage2_11001) & (ap_enable_reg_pp0_iter2 == 1'b1) & (bank_reg_30568_pp0_iter2_reg == 1'd0) & (1'b1 == ap_CS_fsm_pp0_stage2))) begin",
+        "        pv_partial_sum_375_fu_1356 <= pv_partial_sum_637_fu_26775_p35;"
+      ]
+    ]
+  },
+  {
+    "version": "M2_SW",
+    "PE_DIM": 16,
+    "worker": 1,
+    "ports": 128,
+    "operation_types": {
+      "local store": 128
+    },
+    "port_distribution": {
+      "('0', '1', '1', '13')": 16,
+      "('1', '1', '1', '13')": 16,
+      "('4', '1', '1', '13')": 16,
+      "('5', '1', '1', '13')": 16,
+      "('6', '1', '1', '13')": 16,
+      "('7', '1', '1', '13')": 16,
+      "('2', '1', '1', '13')": 16,
+      "('3', '1', '1', '13')": 16
+    },
+    "register_bound": 128,
+    "default_case_counts": {},
+    "switch_examples": [],
+    "named_violations": [],
+    "example_port": {
+      "version": "M2_SW",
+      "PE_DIM": "16",
+      "worker": "1",
+      "bank_if_identifiable": "1",
+      "port": "pv_partial_sum_120",
+      "logical_context_if_identifiable": "7",
+      "rtl_mux_input": "7",
+      "rtl_mux_width": "8",
+      "read_state": "4",
+      "first_write_state": "13",
+      "last_write_state": "13",
+      "write_operation_count": "1",
+      "unique_write_state_count": "1",
+      "write_states": "13",
+      "feedback_state_span": "10",
+      "raw_violation": "no named warning",
+      "rejected_II": "",
+      "distance": "",
+      "offset": "",
+      "warning_lines": "",
+      "source_file": "src/stream/split_d/split_d_controller.cpp",
+      "source_line": "432",
+      "register_binding": "fsa_stream_split_d_runQueryBlock_1_Pipeline_h3_pv_steps.v:pv_partial_sum_120_fu_1612",
+      "rtl_output_assignments": "0",
+      "schedule_file": "raw/M2_SW/schedule/runQueryBlock_1_Pipeline_h3_pv_steps.sched.adb.xml",
+      "rtl_file": "raw/M2_SW/syn/verilog/fsa_stream_split_d_runQueryBlock_1_Pipeline_h3_pv_steps.v"
+    },
+    "example_first_last_writes": [
+      {
+        "version": "M2_SW",
+        "PE_DIM": "16",
+        "worker": "1",
+        "port": "pv_partial_sum_120",
+        "source_mux_context": "7",
+        "state": "13",
+        "op_id": "2553",
+        "bank": "1",
+        "case": "1",
+        "source_line": "432",
+        "xml_line": "42345",
+        "operation": "arrayidx73818.7.7.case.1:0 %store_ln432 = store i32 %pv_partial_sum_319, i32 %pv_partial_sum_120",
+        "conditions": "and_ln405=1; bank=1; and_ln429_6=1"
+      },
+      {
+        "version": "M2_SW",
+        "PE_DIM": "16",
+        "worker": "1",
+        "port": "pv_partial_sum_120",
+        "source_mux_context": "7",
+        "state": "13",
+        "op_id": "2553",
+        "bank": "1",
+        "case": "1",
+        "source_line": "432",
+        "xml_line": "42345",
+        "operation": "arrayidx73818.7.7.case.1:0 %store_ln432 = store i32 %pv_partial_sum_319, i32 %pv_partial_sum_120",
+        "conditions": "and_ln405=1; bank=1; and_ln429_6=1"
+      }
+    ],
+    "RTL_write_examples": [
+      [
+        7851,
+        "#0 pv_partial_sum_119_fu_1608 = 32'd0;",
+        "#0 pv_partial_sum_120_fu_1612 = 32'd0;"
+      ],
+      [
+        21709,
+        "    if (((1'b0 == ap_block_pp0_stage0_11001) & (ap_loop_init == 1'b1) & (1'b1 == ap_CS_fsm_pp0_stage0))) begin",
+        "        pv_partial_sum_120_fu_1612 <= pv_partial_sum_190_reload;"
+      ],
+      [
+        21711,
+        "    end else if (((1'd1 == and_ln429_6_reg_31288_pp0_iter2_reg) & (1'd1 == and_ln405_reg_30744_pp0_iter2_reg) & (1'b0 == ap_block_pp0_stage2_11001) & (ap_enable_reg_pp0_iter2 == 1'b1) & (bank_reg_30568_pp0_iter2_reg == 1'd1) & (1'b1 == ap_CS_fsm_pp0_stage2))) begin",
+        "        pv_partial_sum_120_fu_1612 <= pv_partial_sum_319_fu_26775_p35;"
+      ]
+    ]
+  },
+  {
+    "version": "M2_SW_PE8",
+    "PE_DIM": 8,
+    "worker": 0,
+    "ports": 64,
+    "operation_types": {
+      "local store": 64
+    },
+    "port_distribution": {
+      "('0', '1', '1', '13')": 8,
+      "('1', '1', '1', '13')": 8,
+      "('2', '1', '1', '13')": 8,
+      "('3', '1', '1', '13')": 8,
+      "('4', '1', '1', '13')": 8,
+      "('5', '1', '1', '13')": 8,
+      "('6', '1', '1', '13')": 8,
+      "('7', '1', '1', '13')": 8
+    },
+    "register_bound": 64,
+    "default_case_counts": {},
+    "switch_examples": [],
+    "named_violations": [],
+    "example_port": {
+      "version": "M2_SW_PE8",
+      "PE_DIM": "8",
+      "worker": "0",
+      "bank_if_identifiable": "0",
+      "port": "pv_partial_sum_123",
+      "logical_context_if_identifiable": "7",
+      "rtl_mux_input": "7",
+      "rtl_mux_width": "8",
+      "read_state": "4",
+      "first_write_state": "13",
+      "last_write_state": "13",
+      "write_operation_count": "1",
+      "unique_write_state_count": "1",
+      "write_states": "13",
+      "feedback_state_span": "10",
+      "raw_violation": "no named warning",
+      "rejected_II": "",
+      "distance": "",
+      "offset": "",
+      "warning_lines": "",
+      "source_file": "src/stream/split_d/split_d_controller.cpp",
+      "source_line": "432",
+      "register_binding": "fsa_stream_split_d_runQueryBlock_0_Pipeline_h3_pv_steps.v:pv_partial_sum_123_fu_426",
+      "rtl_output_assignments": "0",
+      "schedule_file": "raw/M2_SW_PE8/schedule/runQueryBlock_0_Pipeline_h3_pv_steps.sched.adb.xml",
+      "rtl_file": "raw/M2_SW_PE8/syn/verilog/fsa_stream_split_d_runQueryBlock_0_Pipeline_h3_pv_steps.v"
+    },
+    "example_first_last_writes": [
+      {
+        "version": "M2_SW_PE8",
+        "PE_DIM": "8",
+        "worker": "0",
+        "port": "pv_partial_sum_123",
+        "source_mux_context": "7",
+        "state": "13",
+        "op_id": "1036",
+        "bank": "0",
+        "case": "0",
+        "source_line": "432",
+        "xml_line": "17215",
+        "operation": "arrayidx73818.7.3.case.0:0 %store_ln432 = store i32 %pv_partial_sum_189, i32 %pv_partial_sum_123",
+        "conditions": "and_ln405=1; bank=0; and_ln429_12=1"
+      },
+      {
+        "version": "M2_SW_PE8",
+        "PE_DIM": "8",
+        "worker": "0",
+        "port": "pv_partial_sum_123",
+        "source_mux_context": "7",
+        "state": "13",
+        "op_id": "1036",
+        "bank": "0",
+        "case": "0",
+        "source_line": "432",
+        "xml_line": "17215",
+        "operation": "arrayidx73818.7.3.case.0:0 %store_ln432 = store i32 %pv_partial_sum_189, i32 %pv_partial_sum_123",
+        "conditions": "and_ln405=1; bank=0; and_ln429_12=1"
+      }
+    ],
+    "RTL_write_examples": [
+      [
+        2347,
+        "#0 pv_partial_sum_122_fu_422 = 32'd0;",
+        "#0 pv_partial_sum_123_fu_426 = 32'd0;"
+      ],
+      [
+        6397,
+        "    if (((1'b0 == ap_block_pp0_stage0_11001) & (1'b1 == ap_CS_fsm_pp0_stage0) & (ap_loop_init == 1'b1))) begin",
+        "        pv_partial_sum_123_fu_426 <= 32'd0;"
+      ],
+      [
+        6399,
+        "    end else if (((bank_reg_9870_pp0_iter2_reg == 1'd0) & (1'd1 == and_ln405_reg_9930_pp0_iter2_reg) & (1'd1 == and_ln429_12_reg_10186_pp0_iter2_reg) & (1'b0 == ap_block_pp0_stage2_11001) & (ap_enable_reg_pp0_iter2 == 1'b1) & (1'b1 == ap_CS_fsm_pp0_stage2))) begin",
+        "        pv_partial_sum_123_fu_426 <= pv_partial_sum_189_fu_8245_p19;"
+      ]
+    ]
+  },
+  {
+    "version": "M2_SW_PE8",
+    "PE_DIM": 8,
+    "worker": 1,
+    "ports": 64,
+    "operation_types": {
+      "local store": 64
+    },
+    "port_distribution": {
+      "('0', '1', '1', '13')": 8,
+      "('2', '1', '1', '13')": 8,
+      "('3', '1', '1', '13')": 8,
+      "('4', '1', '1', '13')": 8,
+      "('5', '1', '1', '13')": 8,
+      "('6', '1', '1', '13')": 8,
+      "('7', '1', '1', '13')": 8,
+      "('1', '1', '1', '13')": 8
+    },
+    "register_bound": 64,
+    "default_case_counts": {},
+    "switch_examples": [],
+    "named_violations": [],
+    "example_port": {
+      "version": "M2_SW_PE8",
+      "PE_DIM": "8",
+      "worker": "1",
+      "bank_if_identifiable": "0",
+      "port": "pv_partial_sum_28",
+      "logical_context_if_identifiable": "7",
+      "rtl_mux_input": "7",
+      "rtl_mux_width": "8",
+      "read_state": "4",
+      "first_write_state": "13",
+      "last_write_state": "13",
+      "write_operation_count": "1",
+      "unique_write_state_count": "1",
+      "write_states": "13",
+      "feedback_state_span": "10",
+      "raw_violation": "no named warning",
+      "rejected_II": "",
+      "distance": "",
+      "offset": "",
+      "warning_lines": "",
+      "source_file": "src/stream/split_d/split_d_controller.cpp",
+      "source_line": "432",
+      "register_binding": "fsa_stream_split_d_runQueryBlock_1_Pipeline_h3_pv_steps.v:pv_partial_sum_28_fu_426",
+      "rtl_output_assignments": "0",
+      "schedule_file": "raw/M2_SW_PE8/schedule/runQueryBlock_1_Pipeline_h3_pv_steps.sched.adb.xml",
+      "rtl_file": "raw/M2_SW_PE8/syn/verilog/fsa_stream_split_d_runQueryBlock_1_Pipeline_h3_pv_steps.v"
+    },
+    "example_first_last_writes": [
+      {
+        "version": "M2_SW_PE8",
+        "PE_DIM": "8",
+        "worker": "1",
+        "port": "pv_partial_sum_28",
+        "source_mux_context": "7",
+        "state": "13",
+        "op_id": "1036",
+        "bank": "0",
+        "case": "0",
+        "source_line": "432",
+        "xml_line": "17215",
+        "operation": "arrayidx73818.7.3.case.0:0 %store_ln432 = store i32 %pv_partial_sum_95, i32 %pv_partial_sum_28",
+        "conditions": "and_ln405=1; bank=0; and_ln429_6=1"
+      },
+      {
+        "version": "M2_SW_PE8",
+        "PE_DIM": "8",
+        "worker": "1",
+        "port": "pv_partial_sum_28",
+        "source_mux_context": "7",
+        "state": "13",
+        "op_id": "1036",
+        "bank": "0",
+        "case": "0",
+        "source_line": "432",
+        "xml_line": "17215",
+        "operation": "arrayidx73818.7.3.case.0:0 %store_ln432 = store i32 %pv_partial_sum_95, i32 %pv_partial_sum_28",
+        "conditions": "and_ln405=1; bank=0; and_ln429_6=1"
+      }
+    ],
+    "RTL_write_examples": [
+      [
+        2347,
+        "#0 pv_partial_sum_27_fu_422 = 32'd0;",
+        "#0 pv_partial_sum_28_fu_426 = 32'd0;"
+      ],
+      [
+        6365,
+        "    if (((1'b0 == ap_block_pp0_stage0_11001) & (1'b1 == ap_CS_fsm_pp0_stage0) & (ap_loop_init == 1'b1))) begin",
+        "        pv_partial_sum_28_fu_426 <= 32'd0;"
+      ],
+      [
+        6367,
+        "    end else if (((bank_reg_9870_pp0_iter2_reg == 1'd0) & (1'd1 == and_ln405_reg_9930_pp0_iter2_reg) & (1'd1 == and_ln429_6_reg_10186_pp0_iter2_reg) & (1'b0 == ap_block_pp0_stage2_11001) & (ap_enable_reg_pp0_iter2 == 1'b1) & (1'b1 == ap_CS_fsm_pp0_stage2))) begin",
+        "        pv_partial_sum_28_fu_426 <= pv_partial_sum_95_fu_8245_p19;"
+      ]
+    ]
+  },
+  {
+    "version": "direct",
+    "PE_DIM": 16,
+    "worker": 0,
+    "ports": 240,
+    "operation_types": {
+      "local store": 240
+    },
+    "port_distribution": {
+      "('unknown', '1', '1', '13')": 240
+    },
+    "register_bound": 240,
+    "default_case_counts": {},
+    "switch_examples": [],
+    "named_violations": []
+  },
+  {
+    "version": "direct",
+    "PE_DIM": 16,
+    "worker": 1,
+    "ports": 240,
+    "operation_types": {
+      "local store": 240
+    },
+    "port_distribution": {
+      "('unknown', '1', '1', '13')": 240
+    },
+    "register_bound": 240,
+    "default_case_counts": {},
+    "switch_examples": [],
+    "named_violations": []
+  }
+]

@@ -1,0 +1,13 @@
+﻿id,I_target,K,W,N_pred,A_source,pred_II,pred_PV,pred_F,pred_C,prediction_status,status,actual_N,actual_II,actual_F,actual_C,actual_PV,delta_N_component,delta_II_component,delta_C_component,delta_F,delta_II,delta_PV,absolute_error,relative_error_pct
+H3,5,2,8,384,368,5,1926,10,11,historical,measured,384,5,10,11,1926,0,0,0,0,0,0,0,0.0
+H4-A,2,2,8,384,368,4,1540,6,8,conditional_prediction,measured,384,4,6,8,1540,0,0,0,0,0,0,0,0.0
+H4-B,2,3,8,432,368,2,872,6,10,conditional_prediction,measured,432,2,6,10,872,0,0,0,0,0,0,0,0.0
+H4-C,2,4,8,384,368,2,774,6,8,conditional_prediction,measured,384,2,6,8,774,0,0,0,0,0,0,0,0.0
+H4-D,1,4,8,384,368,,,,,exploratory,measured,384,1,4,9,392,,,,,,,,
+H5-A,5,2,16,256,248,5,1286,10,11,conditional_prediction,missing or failed,,,,,,,,,,,,,
+H5-B,5,2,32,192,188,5,966,10,11,conditional_prediction,measured,192,5,10,11,966,0,0,0,0,0,0,0,0.0
+H5-C,5,2,64,160,158,5,806,10,11,conditional_prediction,missing or failed,,,,,,,,,,,,,
+H5-D,2,4,16,256,248,2,518,6,8,conditional_prediction,missing or failed,,,,,,,,,,,,,
+H5-E,2,4,32,192,188,2,390,6,8,conditional_prediction,missing or failed,,,,,,,,,,,,,
+H5-F,2,2,32,192,188,4,772,6,8,conditional_prediction,measured,192,4,6,8,772,0,0,0,0,0,0,0,0.0
+H5-G,2,2,64,160,158,4,644,6,8,conditional_prediction,missing or failed,,,,,,,,,,,,,

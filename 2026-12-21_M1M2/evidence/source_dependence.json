@@ -1,0 +1,286 @@
+[
+  {
+    "mapping": "row",
+    "K": 1,
+    "counts": {
+      "partial/RAW": {
+        "1": 1920
+      },
+      "partial/WAW": {
+        "1": 1680,
+        "17": 225
+      },
+      "partial/WAR": {
+        "0": 1680,
+        "16": 225
+      },
+      "completed/RAW": {
+        "1": 128
+      },
+      "completed/WAW": {
+        "24": 120
+      },
+      "completed/WAR": {
+        "23": 120
+      }
+    },
+    "example": {
+      "partial/RAW/1": [
+        0,
+        1,
+        "('partial', 0, 1)"
+      ],
+      "partial/WAW/1": [
+        0,
+        1,
+        "('partial', 0, 1)"
+      ],
+      "partial/WAR/0": [
+        1,
+        1,
+        "('partial', 0, 1)"
+      ],
+      "completed/RAW/1": [
+        15,
+        16,
+        "('completed', 0, 0)"
+      ],
+      "partial/WAW/17": [
+        7,
+        24,
+        "('partial', 0, 1)"
+      ],
+      "partial/WAR/16": [
+        8,
+        24,
+        "('partial', 0, 1)"
+      ],
+      "completed/WAW/24": [
+        15,
+        39,
+        "('completed', 0, 0)"
+      ],
+      "completed/WAR/23": [
+        16,
+        39,
+        "('completed', 0, 0)"
+      ]
+    },
+    "steps": 384,
+    "calls": 368,
+    "updates": 128
+  },
+  {
+    "mapping": "row",
+    "K": 2,
+    "counts": {
+      "partial/RAW": {
+        "2": 1920
+      },
+      "partial/WAW": {
+        "2": 1680,
+        "34": 210
+      },
+      "partial/WAR": {
+        "0": 1680,
+        "32": 210
+      },
+      "completed/RAW": {
+        "2": 128
+      },
+      "completed/WAW": {
+        "48": 112
+      },
+      "completed/WAR": {
+        "46": 112
+      }
+    },
+    "example": {
+      "partial/RAW/2": [
+        0,
+        2,
+        "('partial', 0, 1)"
+      ],
+      "partial/WAW/2": [
+        0,
+        2,
+        "('partial', 0, 1)"
+      ],
+      "partial/WAR/0": [
+        2,
+        2,
+        "('partial', 0, 1)"
+      ],
+      "completed/RAW/2": [
+        30,
+        32,
+        "('completed', 0, 0)"
+      ],
+      "partial/WAW/34": [
+        14,
+        48,
+        "('partial', 0, 1)"
+      ],
+      "partial/WAR/32": [
+        16,
+        48,
+        "('partial', 0, 1)"
+      ],
+      "completed/WAW/48": [
+        30,
+        78,
+        "('completed', 0, 0)"
+      ],
+      "completed/WAR/46": [
+        32,
+        78,
+        "('completed', 0, 0)"
+      ]
+    },
+    "steps": 384,
+    "calls": 368,
+    "updates": 128
+  },
+  {
+    "mapping": "context",
+    "K": 1,
+    "counts": {
+      "partial/RAW": {
+        "1": 1920
+      },
+      "partial/WAW": {
+        "1": 1792,
+        "10": 120
+      },
+      "partial/WAR": {
+        "0": 1792,
+        "9": 120
+      },
+      "completed/RAW": {
+        "1": 128
+      },
+      "completed/WAW": {
+        "24": 120
+      },
+      "completed/WAR": {
+        "23": 120
+      }
+    },
+    "example": {
+      "partial/RAW/1": [
+        0,
+        1,
+        "('partial', 0, 0)"
+      ],
+      "partial/WAW/1": [
+        0,
+        1,
+        "('partial', 0, 0)"
+      ],
+      "partial/WAR/0": [
+        1,
+        1,
+        "('partial', 0, 0)"
+      ],
+      "completed/RAW/1": [
+        15,
+        16,
+        "('completed', 0, 0)"
+      ],
+      "partial/WAW/10": [
+        14,
+        24,
+        "('partial', 0, 0)"
+      ],
+      "partial/WAR/9": [
+        15,
+        24,
+        "('partial', 0, 0)"
+      ],
+      "completed/WAW/24": [
+        15,
+        39,
+        "('completed', 0, 0)"
+      ],
+      "completed/WAR/23": [
+        16,
+        39,
+        "('completed', 0, 0)"
+      ]
+    },
+    "steps": 384,
+    "calls": 368,
+    "updates": 128
+  },
+  {
+    "mapping": "context",
+    "K": 2,
+    "counts": {
+      "partial/RAW": {
+        "2": 1920
+      },
+      "partial/WAW": {
+        "2": 1792,
+        "20": 112
+      },
+      "partial/WAR": {
+        "0": 1792,
+        "18": 112
+      },
+      "completed/RAW": {
+        "2": 128
+      },
+      "completed/WAW": {
+        "48": 112
+      },
+      "completed/WAR": {
+        "46": 112
+      }
+    },
+    "example": {
+      "partial/RAW/2": [
+        0,
+        2,
+        "('partial', 0, 0)"
+      ],
+      "partial/WAW/2": [
+        0,
+        2,
+        "('partial', 0, 0)"
+      ],
+      "partial/WAR/0": [
+        2,
+        2,
+        "('partial', 0, 0)"
+      ],
+      "completed/RAW/2": [
+        30,
+        32,
+        "('completed', 0, 0)"
+      ],
+      "partial/WAW/20": [
+        28,
+        48,
+        "('partial', 0, 0)"
+      ],
+      "partial/WAR/18": [
+        30,
+        48,
+        "('partial', 0, 0)"
+      ],
+      "completed/WAW/48": [
+        30,
+        78,
+        "('completed', 0, 0)"
+      ],
+      "completed/WAR/46": [
+        32,
+        78,
+        "('completed', 0, 0)"
+      ]
+    },
+    "steps": 384,
+    "calls": 368,
+    "updates": 128
+  }
+]

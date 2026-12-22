@@ -1,0 +1,14 @@
+--- H3/include/fsa/stream/split_d/split_d_internal.hpp
++++ candidate/include/fsa/stream/split_d/split_d_internal.hpp
+@@ -13,7 +13,10 @@
+ namespace split_d{
+ namespace detail{
+ 
+-    constexpr int PV_INTERLEAVE = 8;
++#ifndef FSA_PV_W
++#define FSA_PV_W 8
++#endif
++    constexpr int PV_INTERLEAVE = FSA_PV_W;
+ 
+     /**
+      * @brief 遗留bank接口的行数与节点个数，当前runPeArray不使用该接口。

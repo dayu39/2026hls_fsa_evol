@@ -1,0 +1,8 @@
+INFO: [SIM 211-1] CSim done with 0 errors.
+[math-summary] 22/22
+[PASS] fsa_stream_split_d: PE=8x8 HEAD_DIM=128 DIM_BLOCKS=16
+INFO: [SIM 211-1] CSim done with 0 errors.
+[rtl-timeline-result] PASS
+INFO: [SIM 211-1] CSim done with 0 errors.
+[rtl-timeline-result] PASS
+[rescale-probe] omitted-alpha gap=0.284961

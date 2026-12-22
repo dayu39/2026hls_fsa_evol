@@ -1,0 +1,44 @@
+--- H1/src/stream/split_d/split_d_controller.cpp
++++ M1/src/stream/split_d/split_d_controller.cpp
+@@ -363,10 +363,10 @@
+                 detail::PV_INTERLEAVE;
+             acc_t pv_sum[detail::PV_INTERLEAVE][QUERY_BLOCK_COLS]{};
+             #pragma HLS ARRAY_PARTITION variable=pv_sum complete dim=0
+-            // 部分和按当前PE行存放，下一wave移到后一行；只有末行结果
+-            // 按context保存，供原有output_acc更新阶段使用。
+-            acc_t pv_row_sum[PE_DIM][QUERY_BLOCK_COLS]{};
+-            #pragma HLS ARRAY_PARTITION variable=pv_row_sum complete dim=0
++            // A feature revisits its own partial sum on the next wave of this bank.
++            // Row zero starts from zero. Only the last row publishes to pv_sum.
++            acc_t pv_partial_sum[detail::PV_INTERLEAVE][QUERY_BLOCK_COLS]{};
++            #pragma HLS ARRAY_PARTITION variable=pv_partial_sum complete dim=0
+             int pv_group = 0;
+             int pv_group_operation = 0;
+ 
+@@ -375,7 +375,7 @@
+                     ++operation){
+                 #pragma HLS PIPELINE II=1
+                 #pragma HLS DEPENDENCE variable=output_acc inter false
+-                #pragma HLS DEPENDENCE variable=pv_row_sum inter RAW distance=1 true
++                #pragma HLS DEPENDENCE variable=pv_partial_sum inter RAW distance=1 true
+                 const int feature_base =
+                     pv_group*detail::PV_INTERLEAVE;
+                 const int remaining_features = HEAD_DIM-feature_base;
+@@ -415,7 +415,7 @@
+                                 #pragma HLS UNROLL
+                                 operand_b[row][col] = v_tile[row][feature];
+                                 operand_c[row][col] = row==0
+-                                    ? accZero() : pv_row_sum[row][col];
++                                    ? accZero() : pv_partial_sum[context][col];
+                             }
+                         }
+                     }
+@@ -429,7 +429,7 @@
+                             for(int col=0; col<QUERY_BLOCK_COLS; ++col){
+                                 #pragma HLS UNROLL
+                                 if(row+1<PE_DIM){
+-                                    pv_row_sum[row+1][col] =
++                                    pv_partial_sum[context][col] =
+                                         pe_result[row][col].out_accType;
+                                 }else{
+                                     pv_sum[context][col] =

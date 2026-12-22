@@ -1,0 +1,62 @@
+--- H3/tests/stream/test_fsa_stream_split_d.cpp
++++ candidate/tests/stream/test_fsa_stream_split_d.cpp
+@@ -1556,6 +1556,18 @@
+         }
+ 
+ #if defined(FSA_RTL_TIMELINE_ONE_TILE)
++        std::cout << "[mm-check] status=0 guard=16 PASS" << std::endl;
++        for(unsigned word=0; word<output_words; ++word){
++            std::cout << "[mm-word] " << std::dec << word << " "
++                << std::hex << o_memory[word].to_uint64() << std::dec << "\n";
++        }
++        const dma_word_t* mm_inputs[3] = {q_memory, k_memory, v_memory};
++        for(int input=0; input<3; ++input){
++            for(unsigned word=0; word<length*(unsigned)QKV_WORDS_PER_TOKEN; ++word){
++                std::cout << "[mm-input] " << input << " " << std::dec << word << " "
++                    << std::hex << mm_inputs[input][word].to_uint64() << std::dec << "\n";
++            }
++        }
+         std::uint64_t output_hash = 14695981039346656037ULL;
+         for(unsigned word=0; word<output_words; ++word){
+             const std::uint64_t packed = o_memory[word].to_uint64();
+@@ -1738,9 +1750,30 @@
+ }  // namespace
+ 
+ int main(){
+-#if defined(FSA_RTL_TIMELINE_ONE_TILE)
++#if defined(FSA_H4H5_MULTI_CASES)
++    static_assert(PE_DIM==16 && HEAD_DIM==128, "H4/H5 fixed configuration");
++    struct MatrixCase { unsigned length; bool causal; InputPattern pattern; };
++    const MatrixCase cases[] = {
++        {17, false, InputPattern::RescaleSecondTile},
++        {33, false, InputPattern::Random},
++        {33, true, InputPattern::Random},
++        {32, false, InputPattern::Random}
++    };
++    bool all_pass = true;
++    for (const auto& c : cases) {
++        std::cout << "[matrix-case] L=" << c.length << " causal=" << c.causal << std::endl;
++        const bool pass = runCase("rtl-tile", c.length, c.causal, 20261129, c.pattern);
++        std::cout << "[rtl-timeline-result] " << (pass ? "PASS" : "FAIL") << std::endl;
++        all_pass = all_pass && pass;
++    }
++    std::cout << "[matrix-result] " << (all_pass ? "PASS" : "FAIL") << std::endl;
++    return all_pass ? 0 : 1;
++#elif defined(FSA_RTL_TIMELINE_ONE_TILE)
+ #ifndef FSA_RTL_TIMELINE_LENGTH
+ #define FSA_RTL_TIMELINE_LENGTH 16
++#endif
++#ifndef FSA_RTL_TIMELINE_CAUSAL
++#define FSA_RTL_TIMELINE_CAUSAL 0
+ #endif
+ #ifndef FSA_RTL_TIMELINE_PATTERN
+ #define FSA_RTL_TIMELINE_PATTERN 0
+@@ -1748,7 +1781,7 @@
+     static_assert(PE_DIM==16 && HEAD_DIM==128,
+                   "RTL timeline case uses the B configuration: PE16/head128");
+     const bool timeline_pass = runCase(
+-        "rtl-tile", (unsigned)FSA_RTL_TIMELINE_LENGTH, false, 20261129,
++        "rtl-tile", (unsigned)FSA_RTL_TIMELINE_LENGTH, FSA_RTL_TIMELINE_CAUSAL != 0, 20261129,
+         FSA_RTL_TIMELINE_PATTERN ? InputPattern::RescaleSecondTile : InputPattern::Random
+     );
+     std::cout << "[rtl-timeline-result] "

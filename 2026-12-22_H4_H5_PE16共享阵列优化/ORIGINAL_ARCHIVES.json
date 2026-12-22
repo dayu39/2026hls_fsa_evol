@@ -1,0 +1,22 @@
+{
+  "h3_evidence.tgz": {
+    "original_sha256": "c642092a7bb97bb350ff0a6f64dd6c56a7e540cc798a22291573606ee89f97a3",
+    "bytes": 13540374
+  },
+  "h4abc_evidence.tgz": {
+    "original_sha256": "d5ca42a377b0985e9e4d160605a61175bb6ee21a76dbdf5ea83d3ad9bfde1a80",
+    "bytes": 40998407
+  },
+  "h4d_evidence.tgz": {
+    "original_sha256": "6d931bebccd25dab6020cb5826d796daca260decc66d2df92c4f67916cb6909c",
+    "bytes": 13746127
+  },
+  "h5bf_evidence.tgz": {
+    "original_sha256": "b60e03d26622f6ce3ed524c36c76808f7c6cd838673288984a60e40296b2ae9e",
+    "bytes": 27778686
+  },
+  "input.tgz": {
+    "original_sha256": "d3b1b480127c7ec4ebcf9268e098b5136e74bc648cd032718011ee29e6044a0a",
+    "bytes": 2592530
+  }
+}

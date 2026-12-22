@@ -1,0 +1,34 @@
+--- M2/src/stream/split_d/split_d_controller.cpp
++++ M2_SW_PE8/src/stream/split_d/split_d_controller.cpp
+@@ -421,16 +421,27 @@
+                     detail::runPeArray(
+                         pe, operand_b, operand_c, false, pe_result
+                     );
++                    // Select the physical source for each fixed context, then
++                    // commit its in-flight partial sum at one source write site.
++                    for(int context=0; context<detail::PV_INTERLEAVE; ++context){
++                        #pragma HLS UNROLL
++                        const int row = wave-context;
++                        if(context<active_contexts && row>=0 && row<PE_DIM-1){
++                            for(int col=0; col<QUERY_BLOCK_COLS; ++col){
++                                #pragma HLS UNROLL
++                                pv_partial_sum[bank][context][col] =
++                                    pe_result[row][col].out_accType;
++                            }
++                        }
++                    }
++                    // Keep the original final-row condition and destination.
+                     for(int row=0; row<PE_DIM; ++row){
+                         #pragma HLS UNROLL
+                         const int context = wave-row;
+                         if(context>=0 && context<active_contexts){
+                             for(int col=0; col<QUERY_BLOCK_COLS; ++col){
+                                 #pragma HLS UNROLL
+-                                if(row+1<PE_DIM){
+-                                    pv_partial_sum[bank][context][col] =
+-                                        pe_result[row][col].out_accType;
+-                                }else{
++                                if(row+1==PE_DIM){
+                                     pv_sum[bank][context][col] =
+                                         pe_result[row][col].out_accType;
+                                 }

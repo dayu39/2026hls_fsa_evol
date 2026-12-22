@@ -1,0 +1,36 @@
+﻿Independent ZIP extraction and offline replay completed.
+Nine scripts returned exit code zero.
+bitwise.csv SHA256 identical: 7D8BF37AC35380092ABCC96AFED2A04B811A21B976D1676D561942B48B32755C
+results.csv SHA256 identical: 01DCB58D0F885EBB49EAA95D7C93C5F6B5468A9EFE25203AFF7F1404C96CF949
+ports.csv SHA256 identical: B9C737054E75B5FB9FC4655B9346ED57AAC13A2D72CC02588964CB25F9B6248F
+schedule_ops.csv SHA256 identical: 134AE525C0FE274EF32551CBA385C589ACC62D96AC5AC8387AF743535D056932
+write_ops.csv SHA256 identical: 9426BC961F4E8CE209DD83EEF72FE0C8EC827FE8949B435E05491B89978BF4DD
+mux_connections.csv SHA256 identical: 5F8E53CF8B63F45053CFFEAF1BD0B0A3BD6F2569A044DE1320E6C6BAE1E81034
+dependency_warnings.csv SHA256 identical: 0303731A8D966641401D8B61ECD22EB8E4DDB412E9D314E2B143064B3BE73C0C
+completed_alias.csv SHA256 identical: F89DF527519155DF8460B00E6805D9AD613CE42D4FD1E746A652B73E2271FB4E
+prediction_errors.csv SHA256 identical: E2EF84F7C822B53B4CFCDD7BE7F66AE1648274E9AB0AD51FC5ECA9DDED4472C5
+prediction_summary.json SHA256 identical: 6C688147B101A0543262F6210353D92154DC49AC60DE31F1C66FFF43D2363455
+port_summary.json SHA256 identical: 1A4D1F2C341F0F50431FA0AE51BF0F831A39E0040FE8CB5B7706F2A80CF17711
+mechanism.json SHA256 identical: 2497E14120E70C9FB1ED388B1D172B66578761D8FD8E23DAD06F2E28D1281C02
+figure1_factorial.pdf SHA256 identical: True
+figure1_factorial.png SHA256 identical: True
+figure1_factorial.svg SHA256 identical: True
+figure2_schedule.pdf SHA256 identical: True
+figure2_schedule.png SHA256 identical: True
+figure2_schedule.svg SHA256 identical: True
+figure3_ports.pdf SHA256 identical: True
+figure3_ports.png SHA256 identical: True
+figure3_ports.svg SHA256 identical: True
+figure4_prediction.pdf SHA256 identical: True
+figure4_prediction.png SHA256 identical: True
+figure4_prediction.svg SHA256 identical: True
+Frozen input files: 645 and both remote archives verified.
+M2_SW verified both workers, source manifests, and run exits
+H1_PE8 verified both workers, source manifests, and run exits
+H3_PE8 verified both workers, source manifests, and run exits
+M1_PE8 verified both workers, source manifests, and run exits
+M2_PE8 verified both workers, source manifests, and run exits
+M2_SW_PE8 verified both workers, source manifests, and run exits
+28 bitwise rows, historical port distributions and all 12 figures verified.
+PASS
+1ae03164efa21fd76793c531ad4086394053de4580e4dfe10fcc3a3c2fcd18cf  完整复现包.zip

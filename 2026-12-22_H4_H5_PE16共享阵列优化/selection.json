@@ -1,0 +1,23 @@
+{
+  "fastest_PV_all": "H4-D",
+  "fastest_phase_all": "H4-D",
+  "measured": 7,
+  "eligible": [
+    "H3",
+    "H4-A",
+    "H4-B",
+    "H4-C",
+    "H5-B",
+    "H5-F"
+  ],
+  "PV_fastest": "H5-F",
+  "phase_fastest": "H5-F",
+  "pareto": [
+    "H3",
+    "H4-A",
+    "H4-B",
+    "H4-C",
+    "H5-B",
+    "H5-F"
+  ]
+}

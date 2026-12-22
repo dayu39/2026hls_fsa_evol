@@ -1,0 +1,3 @@
+vitis-run --mode hls --tcl hls/fsa_stream_split_d/run_regression.tcl
+vitis-run --mode hls --tcl hls/fsa_stream_split_d/run_multi.tcl
+vitis-run --mode hls --tcl hls/fsa_stream_split_d/run_hls.tcl

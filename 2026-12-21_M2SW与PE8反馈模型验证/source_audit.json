@@ -1,0 +1,54 @@
+{
+  "M2_SW": {
+    "base": "M2",
+    "PE_DIM": 16,
+    "K": 2,
+    "changes": [
+      "src/stream/split_d/split_d_controller.cpp"
+    ],
+    "controller_sha": "b65e2273007cd438fb47f0a3b441b7fa78276b7fb04c8f1d0060098d36292ee0",
+    "tb_sha": "ddc84b407004dd1e75c8eb716192cc58788747ea08a8bd80b42908c61f662b3e"
+  },
+  "H1_PE8": {
+    "base": "H1",
+    "PE_DIM": 8,
+    "K": 1,
+    "changes": [],
+    "controller_sha": "e93b33c3f42417d9c29ce3959ae942d494f62eccf2dfb084ff43945f0031e53e",
+    "tb_sha": "99cecc91052aaf2e561dcdfae419f4cafa4e71e688ed53c836ed734ba15b68cb"
+  },
+  "H3_PE8": {
+    "base": "direct",
+    "PE_DIM": 8,
+    "K": 2,
+    "changes": [],
+    "controller_sha": "a39316e775f02a270e8538bdd2309f0f56b186e034a91b0d90cd6cd8fea343d9",
+    "tb_sha": "99cecc91052aaf2e561dcdfae419f4cafa4e71e688ed53c836ed734ba15b68cb"
+  },
+  "M1_PE8": {
+    "base": "M1",
+    "PE_DIM": 8,
+    "K": 1,
+    "changes": [],
+    "controller_sha": "ce387c6c7a395634f40b9add1d16f548dc342208583398ad9632a7872f999229",
+    "tb_sha": "99cecc91052aaf2e561dcdfae419f4cafa4e71e688ed53c836ed734ba15b68cb"
+  },
+  "M2_PE8": {
+    "base": "M2",
+    "PE_DIM": 8,
+    "K": 2,
+    "changes": [],
+    "controller_sha": "6894881c2ff9a902d1109085c5776831010e7c185a3770a6632e1eca92126db8",
+    "tb_sha": "99cecc91052aaf2e561dcdfae419f4cafa4e71e688ed53c836ed734ba15b68cb"
+  },
+  "M2_SW_PE8": {
+    "base": "M2",
+    "PE_DIM": 8,
+    "K": 2,
+    "changes": [
+      "src/stream/split_d/split_d_controller.cpp"
+    ],
+    "controller_sha": "b65e2273007cd438fb47f0a3b441b7fa78276b7fb04c8f1d0060098d36292ee0",
+    "tb_sha": "99cecc91052aaf2e561dcdfae419f4cafa4e71e688ed53c836ed734ba15b68cb"
+  }
+}

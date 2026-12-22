@@ -1,0 +1,10 @@
+{
+  "evidence_remote.tgz": {
+    "original_sha256": "ff25cf22893b03c3cac597ef437d86f37acb9128f70d5d4817cf75300323b8fb",
+    "bytes": 45424741
+  },
+  "input.tgz": {
+    "original_sha256": "12095995b2c828a574b1949defd22338f51b686421a586e725cb7472cb26f270",
+    "bytes": 721025
+  }
+}

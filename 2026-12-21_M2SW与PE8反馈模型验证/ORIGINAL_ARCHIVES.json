@@ -1,0 +1,14 @@
+{
+  "evidence_pe8.tgz": {
+    "original_sha256": "35d7030155ceeb65cee2f3f171144c1110694afa8c8fd24f4b7664f463a23f23",
+    "bytes": 16323472
+  },
+  "evidence_remote.tgz": {
+    "original_sha256": "887f13641d0b1fabaa604c83e9d15d05ecc9e4161c554ef06fd55beb3379d2d0",
+    "bytes": 27762423
+  },
+  "input.tgz": {
+    "original_sha256": "6f99a135be17e42dbb8d6250e07cac539048d6500c435e5eb44e8f90eb4163bd",
+    "bytes": 1029910
+  }
+}
